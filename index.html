@@ -1,0 +1,3038 @@
+<!DOCTYPE html>
+
+<html lang="it">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>Piano degli Indicatori 2026–2028 - Versione HTML di consultazione</title>
+<meta content="Versione HTML di consultazione della Deliberazione di Giunta regionale n. 141 del 16/04/2026 e degli allegati 1-a, 1-b e 1-c." name="description"/>
+<style>
+    :root {
+      --bg: #f5f7fb;
+      --panel: #ffffff;
+      --ink: #17212b;
+      --muted: #52606d;
+      --line: #d7dee7;
+      --border: #d7dee7;
+      --brand: #0b4f8a;
+      --brand-2: #0e6bb8;
+      --soft: #eaf3fb;
+      --soft-2: #f0f6fc;
+      --warn: #fff6df;
+      --accent: #dfeeff;
+      --shadow: 0 10px 24px rgba(22, 31, 44, .08);
+      --radius: 18px;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      color: var(--ink);
+      background: linear-gradient(180deg, #f8fbff 0%, var(--bg) 180px);
+      line-height: 1.5;
+    }
+    a { color: var(--brand); }
+    a:hover { color: var(--brand-2); }
+    .skip-link {
+      position: absolute;
+      left: -9999px;
+      top: 0;
+      background: #fff;
+      color: var(--brand);
+      padding: .8rem 1rem;
+      z-index: 9999;
+    }
+    .skip-link:focus { left: 1rem; top: 1rem; }
+    header.hero {
+      background: linear-gradient(135deg, #0b4f8a 0%, #0e6bb8 100%);
+      color: white;
+      padding: 2.2rem 1rem 2.4rem;
+    }
+    .wrap {
+      width: min(1280px, calc(100% - 2rem));
+      margin: 0 auto;
+    }
+    .eyebrow {
+      font-size: .95rem;
+      opacity: .9;
+      letter-spacing: .02em;
+      margin-bottom: .6rem;
+    }
+    h1 {
+      margin: 0 0 .8rem;
+      font-size: clamp(1.8rem, 2.5vw, 3rem);
+      line-height: 1.15;
+    }
+    .hero p {
+      max-width: 86ch;
+      margin: 0 0 .8rem;
+      font-size: 1.06rem;
+      opacity: .96;
+    }
+    .hero-actions {
+      display: flex;
+      gap: .75rem;
+      flex-wrap: wrap;
+      margin-top: 1rem;
+    }
+    .button {
+      display: inline-flex;
+      align-items: center;
+      gap: .5rem;
+      text-decoration: none;
+      border-radius: 999px;
+      padding: .78rem 1rem;
+      border: 1px solid rgba(255,255,255,.35);
+      background: rgba(255,255,255,.12);
+      color: white;
+      font-weight: 600;
+    }
+    .button.light {
+      background: white;
+      color: var(--brand);
+      border-color: white;
+    }
+    .meta-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: .85rem;
+      margin-top: 1.4rem;
+    }
+    .meta-card {
+      background: rgba(255,255,255,.12);
+      border: 1px solid rgba(255,255,255,.22);
+      border-radius: 16px;
+      padding: .9rem 1rem;
+    }
+    .meta-card strong {
+      display: block;
+      font-size: .84rem;
+      opacity: .88;
+      font-weight: 600;
+      margin-bottom: .2rem;
+    }
+    .meta-card span {
+      font-size: 1.02rem;
+      font-weight: 700;
+    }
+    .topnav {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: rgba(255,255,255,.95);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--line);
+    }
+    .topnav .inner {
+      display: flex;
+      gap: .6rem;
+      flex-wrap: wrap;
+      padding: .75rem 0;
+    }
+    .topnav a {
+      text-decoration: none;
+      color: var(--ink);
+      font-weight: 600;
+      font-size: .95rem;
+      padding: .45rem .8rem;
+      border-radius: 999px;
+      background: var(--soft-2);
+    }
+    main {
+      padding: 1.25rem 0 3rem;
+    }
+    .notice {
+      background: var(--warn);
+      border: 1px solid #eed68a;
+      border-radius: 16px;
+      padding: 1rem 1.1rem;
+      margin-bottom: 1rem;
+    }
+    .grid-2 {
+      display: grid;
+      grid-template-columns: 1.1fr .9fr;
+      gap: 1rem;
+    }
+    .panel {
+      background: var(--panel);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      padding: 1.2rem 1.2rem 1.3rem;
+      margin-bottom: 1rem;
+    }
+    .panel h2 {
+      margin: 0 0 .7rem;
+      font-size: 1.45rem;
+      line-height: 1.2;
+    }
+    .panel h3 {
+      margin: 1rem 0 .45rem;
+      font-size: 1.08rem;
+      line-height: 1.25;
+    }
+    .panel p {
+      margin: .4rem 0 .7rem;
+      color: var(--ink);
+    }
+    .muted { color: var(--muted); }
+    .chips {
+      display: flex;
+      gap: .5rem;
+      flex-wrap: wrap;
+      margin-top: .5rem;
+    }
+    .chip {
+      background: var(--soft);
+      color: var(--brand);
+      border: 1px solid #c8dff4;
+      border-radius: 999px;
+      padding: .28rem .65rem;
+      font-size: .9rem;
+      font-weight: 600;
+    }
+    .links-list {
+      display: grid;
+      gap: .6rem;
+    }
+    .file-link {
+      display: block;
+      text-decoration: none;
+      color: var(--ink);
+      background: var(--soft-2);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      padding: .85rem .95rem;
+    }
+    .file-link strong {
+      display: block;
+      color: var(--brand);
+      margin-bottom: .1rem;
+    }
+    .search-row {
+      display: flex;
+      gap: .75rem;
+      flex-wrap: wrap;
+      align-items: center;
+      margin: .6rem 0 1rem;
+    }
+    .search-row label {
+      font-weight: 700;
+      min-width: 170px;
+    }
+    .search-row input {
+      flex: 1 1 320px;
+      min-height: 44px;
+      border-radius: 12px;
+      border: 1px solid var(--line);
+      padding: .75rem .9rem;
+      font: inherit;
+      background: white;
+    }
+    .table-wrap {
+      overflow: auto;
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      background: white;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      min-width: 980px;
+      background: white;
+    }
+    caption {
+      text-align: left;
+      font-weight: 700;
+      padding: .95rem 1rem .2rem;
+      color: var(--ink);
+    }
+    th, td {
+      border: 1px solid var(--line);
+      padding: .62rem .7rem;
+      vertical-align: top;
+      text-align: left;
+      font-size: .94rem;
+    }
+    thead th {
+      position: sticky;
+      top: 0;
+      z-index: 2;
+      background: #eef5fb;
+      color: #15324d;
+    }
+    tbody th {
+      background: #fafcff;
+      font-weight: 700;
+    }
+    .section-row th,
+    .title-row th {
+      background: #dcecff;
+      color: #14334f;
+      font-size: .98rem;
+    }
+    .total-row td, .total-row th {
+      background: #f6fbff;
+      font-weight: 700;
+    }
+    .grand-total-row td, .grand-total-row th {
+      background: #eaf4ff;
+      font-weight: 800;
+    }
+    .definition {
+      min-width: 320px;
+    }
+    details.official-text {
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      background: #fbfdff;
+      padding: .2rem .8rem .8rem;
+      margin-top: .8rem;
+    }
+    details summary {
+      cursor: pointer;
+      font-weight: 700;
+      padding: .8rem 0;
+    }
+    .excerpt {
+      white-space: pre-wrap;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: .9rem;
+      line-height: 1.5;
+      background: #fff;
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: .9rem;
+      overflow: auto;
+    }
+    .mission-controls {
+      display: flex;
+      gap: .6rem;
+      flex-wrap: wrap;
+      margin-bottom: .8rem;
+    }
+    .mission-controls button {
+      min-height: 40px;
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      background: white;
+      padding: .55rem .9rem;
+      font: inherit;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .mission-card {
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      background: #fcfdff;
+      margin: 0 0 .8rem;
+      overflow: hidden;
+    }
+    .mission-card summary {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1rem;
+      padding: .95rem 1rem;
+      background: linear-gradient(180deg, #f8fbff 0%, #f1f7fd 100%);
+      margin: 0;
+    }
+    .mission-card .count {
+      color: var(--muted);
+      font-size: .92rem;
+      font-weight: 600;
+    }
+    .foot {
+      color: var(--muted);
+      font-size: .92rem;
+    }
+    .sr-only {
+      position: absolute !important;
+      width: 1px; height: 1px;
+      padding: 0; margin: -1px;
+      overflow: hidden; clip: rect(0,0,0,0);
+      white-space: nowrap; border: 0;
+    }
+    .to-top {
+      position: fixed;
+      right: 1rem;
+      bottom: 1rem;
+      background: var(--brand);
+      color: white;
+      text-decoration: none;
+      width: 46px;
+      height: 46px;
+      display: grid;
+      place-items: center;
+      border-radius: 50%;
+      box-shadow: var(--shadow);
+      font-size: 1.2rem;
+    }
+    @media (max-width: 980px) {
+      .grid-2 { grid-template-columns: 1fr; }
+      .wrap { width: min(100% - 1rem, 1280px); }
+      header.hero { padding-left: .5rem; padding-right: .5rem; }
+      .topnav .inner { padding-left: .25rem; padding-right: .25rem; }
+      .panel { padding: 1rem; }
+    }
+  
+    .explorer-panel {
+      margin: .8rem 0 1rem;
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      background: linear-gradient(180deg, #f9fcff 0%, #f3f8fd 100%);
+      padding: 1rem;
+    }
+    .explorer-panel h3 {
+      margin-top: 0;
+    }
+    .tool-row {
+      display: flex;
+      gap: .65rem;
+      flex-wrap: wrap;
+      align-items: center;
+      margin: .65rem 0 .9rem;
+    }
+    .tool-label {
+      font-weight: 700;
+      color: var(--muted);
+      margin-right: .15rem;
+    }
+    .segmented {
+      display: inline-flex;
+      flex-wrap: wrap;
+      gap: .45rem;
+    }
+    .segmented button, .segmented a, .segmented select {
+      min-height: 38px;
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      background: #fff;
+      padding: .45rem .8rem;
+      font: inherit;
+      color: var(--ink);
+    }
+    .segmented button.active, .title-tabs button.active {
+      background: var(--brand);
+      color: #fff;
+      border-color: var(--brand);
+    }
+    .explorer-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+      gap: .85rem;
+      margin-top: .8rem;
+    }
+    .mini-card {
+      background: #fff;
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      padding: .95rem 1rem;
+      box-shadow: 0 8px 18px rgba(22, 31, 44, .05);
+    }
+    .mini-card h4 {
+      margin: 0 0 .3rem;
+      font-size: 1rem;
+      line-height: 1.3;
+    }
+    .mini-card .meta-top {
+      display: flex;
+      justify-content: space-between;
+      gap: .8rem;
+      align-items: baseline;
+      margin-bottom: .35rem;
+    }
+    .mini-card .code-badge {
+      display: inline-block;
+      border-radius: 999px;
+      background: var(--soft);
+      color: var(--brand);
+      padding: .18rem .55rem;
+      font-size: .82rem;
+      font-weight: 700;
+    }
+    .mini-card .group-badge {
+      display: inline-block;
+      border-radius: 999px;
+      background: #f1f5f9;
+      color: #334155;
+      padding: .2rem .55rem;
+      font-size: .8rem;
+      font-weight: 700;
+    }
+    .big-value {
+      font-size: 1.6rem;
+      font-weight: 800;
+      line-height: 1.1;
+      margin: .3rem 0 .45rem;
+      color: #14334f;
+    }
+    .subline {
+      color: var(--muted);
+      font-size: .92rem;
+      margin-bottom: .55rem;
+    }
+    .series {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: .45rem;
+      margin: .65rem 0;
+    }
+    .series .cell {
+      background: #f8fbff;
+      border: 1px solid #d9e7f5;
+      border-radius: 12px;
+      padding: .45rem .55rem;
+    }
+    .series .year {
+      display: block;
+      font-size: .78rem;
+      color: var(--muted);
+      margin-bottom: .1rem;
+    }
+    .series .value {
+      display: block;
+      font-weight: 700;
+      color: #14334f;
+    }
+    .bars {
+      display: grid;
+      gap: .35rem;
+      margin-top: .45rem;
+    }
+    .bar-row {
+      display: grid;
+      grid-template-columns: 42px 1fr auto;
+      gap: .45rem;
+      align-items: center;
+      font-size: .85rem;
+    }
+    .bar {
+      height: 9px;
+      border-radius: 999px;
+      background: #e7eff7;
+      overflow: hidden;
+    }
+    .fill {
+      height: 100%;
+      background: linear-gradient(90deg, #7bb1e6 0%, #0e6bb8 100%);
+      border-radius: 999px;
+    }
+    .detail-box {
+      margin-top: .6rem;
+      padding-top: .55rem;
+      border-top: 1px dashed var(--line);
+      color: var(--muted);
+      font-size: .9rem;
+    }
+    .legend-line {
+      color: var(--muted);
+      font-size: .9rem;
+      margin-top: .3rem;
+    }
+    .title-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: .5rem;
+      margin-bottom: .85rem;
+    }
+    .title-tabs button {
+      min-height: 40px;
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      background: #fff;
+      padding: .5rem .85rem;
+      font: inherit;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .summary-strip {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: .65rem;
+      margin: .8rem 0 1rem;
+    }
+    .summary-chip {
+      background: #fff;
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      padding: .8rem .9rem;
+    }
+    .summary-chip strong {
+      display: block;
+      font-size: .84rem;
+      color: var(--muted);
+      margin-bottom: .15rem;
+    }
+    .summary-chip span {
+      font-size: 1.15rem;
+      font-weight: 800;
+      color: #14334f;
+    }
+    .mission-index {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: .7rem;
+      margin: .8rem 0 1rem;
+    }
+    .mission-link {
+      display: block;
+      text-decoration: none;
+      color: var(--ink);
+      background: #fff;
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      padding: .8rem .9rem;
+    }
+    .mission-link strong {
+      display: block;
+      color: var(--brand);
+      margin-bottom: .15rem;
+    }
+    .mission-link span {
+      color: var(--muted);
+      font-size: .9rem;
+    }
+    .hidden-row { display: none !important; }
+
+  
+
+.notes-panel{margin-top:1rem;padding:1rem 1.1rem;border:1px solid var(--border);border-radius:14px;background:#fafbfd}
+.note-list{display:grid;grid-template-columns:minmax(3rem,auto) 1fr;gap:.45rem .9rem;margin:0}
+.note-list dt{font-weight:700}
+.note-list dd{margin:0}
+
+    .final-meta {
+      margin-top: 2rem;
+      display: grid;
+      gap: 1rem;
+    }
+    .final-note, .source-box {
+      background: #fff;
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      padding: 1rem 1.1rem;
+      box-shadow: var(--shadow);
+    }
+    .final-note {
+      font-weight: 700;
+    }
+    .source-box strong {
+      display: inline-block;
+      margin-right: .35rem;
+    }
+
+</style>
+</head>
+<body>
+<a class="skip-link" href="#contenuto">Salta al contenuto</a>
+<header class="hero" id="top">
+<div class="wrap">
+<div class="eyebrow">Versione HTML di consultazione</div>
+<h1>Piano degli Indicatori e dei Risultati attesi di bilancio 2026–2028</h1>
+<p>Deliberazione di Giunta regionale n. 141 del 16 aprile 2026, pubblicata sul BURC n. 21 del 20 aprile 2026, con trasposizione accessibile degli allegati 1-a, 1-b e 1-c.</p>
+<div class="hero-actions">
+<a class="button light" href="#provvedimento">Leggi il provvedimento</a>
+<a class="button" href="#allegato-1a">Vai agli allegati</a>
+<a class="button" href="https://burc.regione.campania.it/eBurcWeb/directServlet?DOCUMENT_ID=153741&amp;ATTACH_ID=235450" rel="noopener" target="_blank">Apri il PDF ufficiale</a>
+</div>
+<div aria-label="Estremi principali del provvedimento" class="meta-grid">
+<div class="meta-card"><strong>BURC</strong><span>n. 21 del 20/04/2026</span></div>
+<div class="meta-card"><strong>Deliberazione</strong><span>n. 141 del 16/04/2026</span></div>
+<div class="meta-card"><strong>Oggetto</strong><span>Piano degli Indicatori 2026–2028</span></div>
+<div class="meta-card"><strong>Schemi allegati</strong><span>1-a · 1-b · 1-c</span></div>
+</div>
+</div>
+</header>
+<nav aria-label="Navigazione della pagina" class="topnav">
+<div class="wrap inner">
+<a href="#in-breve">In breve</a>
+<a href="#provvedimento">Provvedimento</a>
+<a href="#allegato-1a">Allegato 1-a</a>
+<a href="#allegato-1b">Allegato 1-b</a>
+<a href="#allegato-1c">Allegato 1-c</a>
+<a href="#file-originali">File originali</a>
+</div>
+</nav>
+<main class="wrap" id="contenuto">
+<div class="notice" role="note">
+<strong>Avvertenza.</strong> Questa pagina è una riorganizzazione HTML realizzata per facilitare la consultazione. In caso di dubbi, errori di resa o necessità di verifica giuridico-formale, fa fede il PDF ufficiale pubblicato sul BURC.
+    </div>
+<section class="grid-2" id="in-breve">
+<div class="panel">
+<h2>Che cos’è questo documento</h2>
+<p>Il Piano degli Indicatori e dei Risultati attesi di bilancio è il documento che affianca il bilancio regionale con indicatori semplici e confrontabili, utili a leggere meglio entrate, spese e capacità di riscossione e pagamento.</p><p>Questa versione HTML è pensata per la consultazione. Mantiene gli estremi ufficiali del provvedimento e trascrive in forma accessibile gli allegati 1-a, 1-b e 1-c. Fa fede il PDF pubblicato sul BURC.</p><p>La pagina separa il testo del provvedimento dai dati tabellari, così da rendere più chiara la lettura sia per chi cerca l'atto sia per chi vuole consultare direttamente indicatori e valori.</p>
+<div aria-label="Parole chiave" class="chips">
+<span class="chip">Bilancio di previsione 2026–2028</span>
+<span class="chip">Indicatori sintetici</span>
+<span class="chip">Entrate</span>
+<span class="chip">Spese</span>
+<span class="chip">Capacità di riscossione e pagamento</span>
+</div>
+</div>
+<div class="panel" id="file-originali">
+<h2>File originali</h2>
+<div class="links-list">
+<a class="file-link" href="https://burc.regione.campania.it/eBurcWeb/directServlet?DOCUMENT_ID=153741&amp;ATTACH_ID=235450" rel="noopener" target="_blank"><strong>Deliberazione n. 141 del 16/04/2026</strong><span>Testo del provvedimento pubblicato sul BURC.</span></a>
+<a class="file-link" href="https://burc.regione.campania.it/eBurcWeb/directServlet?DOCUMENT_ID=153741&amp;ATTACH_ID=235451" rel="noopener" target="_blank"><strong>Allegato 1-a</strong><span>Indicatori sintetici.</span></a>
+<a class="file-link" href="https://burc.regione.campania.it/eBurcWeb/directServlet?DOCUMENT_ID=153741&amp;ATTACH_ID=235453" rel="noopener" target="_blank"><strong>Allegato 1-b</strong><span>Indicatori analitici delle entrate.</span></a>
+<a class="file-link" href="https://burc.regione.campania.it/eBurcWeb/directServlet?DOCUMENT_ID=153741&amp;ATTACH_ID=235452" rel="noopener" target="_blank"><strong>Allegato 1-c</strong><span>Indicatori analitici della spesa per missioni e programmi.</span></a>
+</div>
+<p class="foot">Suggerimento pratico: usa questa versione HTML per orientarti e i PDF originali per la verifica finale o per l’eventuale citazione formale.</p>
+</div>
+</section>
+<section class="panel" id="provvedimento">
+<h2>Provvedimento</h2>
+<p><strong>Oggetto.</strong> Adozione del Piano degli Indicatori e dei Risultati attesi di bilancio per il triennio 2026/2028 ai sensi degli articoli 18-bis e 41 del D.Lgs. n. 118/2011 e s.m.i.</p>
+<p><strong>Cosa dispone.</strong> La deliberazione adotta il Piano per il bilancio di previsione 2026–2028, lo articola negli schemi 1-a, 1-b e 1-c, ne dispone la pubblicazione sul sito istituzionale e demanda alla Direzione Generale per le Risorse Finanziarie la trasmissione alla BDAP.</p>
+<p><strong>Come leggere questa sezione.</strong> Qui sotto trovi prima una sintesi leggibile, poi un estratto testuale del contenuto principale del provvedimento, separato dagli allegati tabellari.</p>
+<h3>Sintesi leggibile</h3>
+<p>Il testo richiama il bilancio di previsione 2026–2028 già approvato e ricorda il quadro normativo che rende obbligatoria l’adozione del Piano degli indicatori. Il Piano viene presentato come strumento di comparazione, monitoraggio e trasparenza del bilancio.</p>
+<p>La parte dispositiva è lineare: adozione del Piano, articolazione nei tre schemi allegati, pubblicazione nella sezione istituzionale dedicata e trasmissione alla banca dati delle amministrazioni pubbliche.</p>
+<details class="official-text">
+<summary>Apri l’estratto testuale del provvedimento</summary>
+<h3>Pagina 2 — Premesse e quadro normativo</h3>
+<div class="excerpt">Alla stregua dell’istruttoria compiuta dalla Direzione Generale e delle risultanze e degli atti tutti
+richiamati nelle premesse che seguono, costituenti istruttoria a tutti gli effetti di legge, nonché
+dell’espressa dichiarazione di regolarità della stessa resa dal Direttore a mezzo di sottoscrizione
+della presente
+
+PREMESSO
+
+     a.     che il Consiglio Regionale, con legge regionale n. 2 del 27 marzo 2026 ha approvato le
+            “Disposizioni per la formazione del bilancio di previsione finanziario per il triennio 2026-2028
+            della Regione Campania – Legge di stabilità regionale per il 2026” e con legge regionale n. 3 del
+            27 marzo 2026 ha approvato il “Bilancio di previsione finanziario per il triennio 2026-2028 della
+            Regione Campania”, in conformità con le disposizioni di cui al decreto legislativo 23 giugno 2011,
+            n. 118, così come modificato ed integrato dal decreto legislativo 10 agosto 2014, n. 126;
+     b.     che la Giunta regionale con Deliberazione n. 108 del 31 marzo 2026 ha approvato il Documento
+            Tecnico di Accompagnamento al Bilancio di previsione 2026/2028, contenente, ai sensi
+            dell’articolo 39, comma 10, del Decreto Legislativo 23 giugno 2011, n. 118 la ripartizione delle
+            Tipologie di Entrata in Categorie e dei Programmi di spesa in Macroaggregati per ciascuno degli
+            anni considerati nel bilancio di previsione;
+     c.     che la Giunta Regionale, con Deliberazione n. 129 del 10 aprile 2026, ha approvato il bilancio
+            gestionale 2026-2028 ripartendo le categorie e i macroaggregati in capitoli ai fini della gestione e
+            della rendicontazione assegnando ai dirigenti titolari dei centri responsabilità amministrativa le
+            risorse necessarie al raggiungimento dei programmi finanziati nell’ambito dello stato di previsione
+            delle spese, raccordando i capitoli di entrata e di spesa almeno al quarto livello del piano dei conti;
+
+
+PREMESSO, altresì, che
+
+a.        ai sensi dell’articolo 18-bis del D. Lgs.vo n. 118/2011 come successivamente modificato ed integrato
+          dal D. lgs.vo n. 126/2014 “1. Al fine di consentire la comparazione dei bilanci, gli enti adottano un
+          sistema di indicatori semplici, denominato «Piano degli indicatori e dei risultati attesi di bilancio»
+          misurabili e riferiti ai programmi e agli altri aggregati del bilancio, costruiti secondo criteri e
+          metodologie comuni. 2. Le regioni e i loro enti ed organismi strumentali, entro 30 giorni
+          dall'approvazione del bilancio di previsione o del budget di esercizio e del bilancio consuntivo o del
+          bilancio di esercizio, presentano il documento di cui al comma 1, il quale è parte integrante dei
+          documenti di programmazione e di bilancio di ciascuna amministrazione pubblica. Esso viene
+          divulgato anche attraverso la pubblicazione sul sito internet istituzionale dell'amministrazione stessa
+          nella sezione «Trasparenza, valutazione e merito», accessibile dalla pagina principale (home page).
+          3. ( … ) 4. Il sistema comune di indicatori di risultato delle Regioni e dei loro enti ed organismi
+          strumentali è definito con decreto del Ministero dell’economia e delle finanze su proposta della
+          Commissione sull’armonizzazione contabile degli enti territoriali. Il sistema comune di indicatori
+          di risultato degli enti locali e dei loro enti ed organismi strumentali è definito con decreto del
+          Ministero dell’interno, su proposta della Commissione sull’armonizzazione contabile degli enti
+          territoriali. L’adozione del Piano di cui al comma 1 è obbligatoria a decorrere dall’esercizio
+          successivo all’emanazione dei rispettivi decreti.”;
+b.        ai sensi dell’articolo 41 del già citato D. Lgs.vo n. 118/2011 come successivamente modificato ed
+          integrato dal D. lgs.vo n. 126/2014 “Al fine di consentire la comparazione dei bilanci, entro 30 giorni
+          dall'approvazione del bilancio di previsione e del rendiconto, la regione presenta un documento
+          denominato “Piano degli indicatori e dei risultati attesi di bilancio” predisposto secondo le modalità
+          previste dall'art. 18-bis”;</div>
+<h3>Pagina 3 — Rilevato e ritenuto</h3>
+<div class="excerpt">RILEVATO
+   a. che il decreto Ministeriale concernente la definizione dei criteri e delle modalità di redazione del
+      piano richiamato al comma 4 dell’articolo 18 bis del D. lgs.vo n. 118/2011 approvato il 9 dicembre
+      2015 ha stabilito che: “1. Le Regioni e le Province autonome di Trento e di Bolzano adottano il
+      «Piano degli indicatori e dei risultati attesi di bilancio» di cui all'art. 18-bis del decreto legislativo
+      23 giugno 2011 n. 118 del 2011, secondo gli schemi di cui all'allegato 1, con riferimento al bilancio
+      di previsione, e secondo gli schemi di cui all'allegato 2, con riferimento al rendiconto della gestione.
+      2. Gli organismi e gli enti strumentali delle Regioni e delle Province autonome di Trento e di
+      Bolzano in contabilità finanziaria adottano il «Piano degli indicatori» di cui all'art. 18-bis, del
+      decreto legislativo 23 giugno 2011 n. 118 del 2011, secondo gli schemi di cui all'allegato 3, con
+      riferimento al bilancio di previsione, e secondo gli schemi di cui all'allegato 4, con riferimento al
+      rendiconto della gestione. 3. Le Regioni, le Province autonome di Trento e di Bolzano, e i loro
+      organismi e enti strumentali in contabilità finanziaria presentano il «Piano» di cui ai commi 1 e 2
+      entro 30 giorni dall'approvazione del bilancio di previsione e del bilancio consuntivo. 4. Il Piano
+      degli indicatori e dei risultati attesi di bilancio è pubblicato sul sito internet istituzionale
+      dell'amministrazione nella sezione «Trasparenza, valutazione e merito», accessibile dalla pagina
+      principale. 5. Le Regioni e le Province autonome di Trento e di Bolzano e i loro organismi e enti
+      strumentali adottano il piano di cui ai commi 1 e 2 a decorrere dall'esercizio 2016. Le prime
+      applicazioni del presente decreto sono da riferirsi al rendiconto della gestione 2016 e al bilancio
+      di previsione 2017-2019.”;
+   b. che, ai sensi del paragrafo n. 11 del principio contabile applicato della programmazione, allegato
+      4/1 al d.lgs.vo n. 118/2011 e ss.mm.ii., il piano è definito come lo “strumento per il monitoraggio
+      degli obiettivi e dei risultati di bilancio ed integra i documenti di programmazione”, ed è trasmesso
+      al Consiglio Regionale;
+
+
+RITENUTO
+   a. di dover adottare il “Piano degli indicatori e dei risultati attesi di bilancio”, per il bilancio di
+      previsione per il triennio 2026/2028 composto dagli schemi di cui all’allegato 1 che è parte
+      integrante e sostanziale della presente deliberazione, suddiviso negli schemi 1-a, 1-b e 1-c,
+      concernenti rispettivamente, gli indicatori sintetici, gli indicatori analitici – parte entrata
+      (composizione delle entrate e capacità di riscossione) e parte spesa (composizione delle spese e
+      capacità di pagamento);
+   b. di dover dare divulgazione attraverso la pubblicazione sul sito istituzionale dell’Ente nella Sezione
+      “Amministrazione Trasparente-Bilanci-Piano degli indicatori e risultati attesi di bilancio”;
+   c. di dover demandare alla Direzione Generale per le Risorse Finanziarie la trasmissione alla BDAP
+      ai sensi del decreto del Ministero dell’economia e delle finanze 12.05.2016;
+
+
+VISTO
+a.  l’articolo 29 del decreto legislativo 14 marzo 2013, n. 33 (Riordino della disciplina riguardante
+    l’accesso civico e gli obblighi di pubblicità, trasparenza e diffusione di informazione da parte delle
+    pubbliche amministrazioni), che detta disposizioni in materia di “obblighi di pubblicazione del
+    bilancio, preventivo e consuntivo, e del piano degli indicatori e risultati attesi di bilancio, nonché dei
+    dati concernenti il monitoraggio degli obiettivi”;
+b.  il decreto del Ministero dell’economia e delle finanze 12 maggio 2016, concernente le modalità di
+    trasmissione dei bilanci e dei dati contabili degli enti territoriali e dei loro organismi ed enti
+    strumentali alla banca dati delle Amministrazioni pubbliche (BDAP) tra cui è indicato anche il piano
+    degli indicatori;
+c.  il decreto 2 agosto 2022 a firma del Ragioniere Generale dello Stato con cui è stato decretato
+    l’Aggiornamento del Piano degli Indicatori di Bilancio delle Regioni e delle Province Autonome di
+    Trento e di Bolzano;</div>
+<h3>Pagina 4 — Parte dispositiva</h3>
+<div class="excerpt">PROPONE, e la Giunta, in conformità, a voto unanime
+
+                                                  DELIBERA
+
+per i motivi espressi in narrativa che qui si intendono integralmente riportati e confermati:
+
+   1. di adottare il “Piano degli indicatori e dei risultati attesi di bilancio”, per il bilancio di previsione
+      per il triennio 2026/2028 composto dagli schemi di cui all’allegato 1 che è parte integrante e
+      sostanziale della presente deliberazione, suddiviso negli schemi 1-a, 1-b e 1-c, concernenti
+      rispettivamente, gli indicatori sintetici, gli indicatori analitici – parte entrata (composizione delle
+      entrate e capacità di riscossione) e parte spesa (composizione delle spese e capacità di pagamento);
+
+   2. di dare divulgazione attraverso la pubblicazione sul sito istituzionale dell’Ente nella Sezione
+      “Amministrazione Trasparente-Bilanci-Piano degli indicatori e risultati attesi di bilancio”;
+
+   3. di demandare alla Direzione Generale per le Risorse Finanziarie la trasmissione alla BDAP ai sensi
+      del decreto del Ministero dell’economia e delle finanze 12.05.2016;
+
+   4. di inviare il presente provvedimento:
+       4.1     al Consiglio Regionale ai sensi del paragrafo 11 del principio contabile applicato della
+               programmazione, allegato 4/1 del D. lgs.vo n. 118/2011;
+
+       4.2     alle Direzioni Generali, agli Uffici Speciali della Giunta Regionale, alle Strutture di
+               Missione, e, per loro tramite, ai Dirigenti delle Unità Operative Dirigenziali;
+       4.3     al BURC per la pubblicazione.</div>
+</details>
+</section>
+<section class="panel" id="allegato-1a">
+<h2>Allegato 1-a — Indicatori sintetici</h2>
+<p class="muted">Questa tabella raccoglie gli indicatori sintetici del Piano. I valori sono riportati come nel PDF ufficiale. Per gli indicatori che nel documento originario non presentano valori in alcune colonne, qui è mostrato un trattino.</p>
+<div class="explorer-panel" id="explorer-1a">
+<h3>Vista guidata dell’allegato 1-a</h3>
+<p class="muted">Qui gli indicatori sono presentati come schede consultabili. Puoi scegliere la prospettiva di lettura, l’anno e filtrare per gruppo tematico. La tabella completa resta disponibile sotto per la verifica puntuale.</p>
+<div class="tool-row">
+<span class="tool-label">Prospettiva</span>
+<div class="segmented" id="view-1a"></div>
+<span class="tool-label">Anno</span>
+<div class="segmented" id="year-1a"></div>
+<label class="tool-label" for="group-1a">Gruppo</label>
+<select id="group-1a"><option value="all">Tutti i gruppi</option></select>
+</div>
+<div class="summary-strip" id="summary-1a"></div>
+<div aria-live="polite" class="explorer-grid" id="cards-1a"></div>
+</div>
+<div class="search-row">
+<label for="search-1a">Cerca nell’allegato 1-a</label>
+<input id="search-1a" placeholder="Esempio: spesa personale, investimenti, FPV, disavanzo" type="search"/>
+</div>
+<div class="table-wrap"><table class="data-table wide-table" id="table-1a">
+<caption>Allegato 1-a — Indicatori sintetici</caption>
+<thead>
+<tr>
+<th rowspan="3" scope="col">Codice</th>
+<th rowspan="3" scope="col">Indicatore</th>
+<th rowspan="3" scope="col">Definizione</th>
+<th colspan="3" scope="colgroup">Totale missioni</th>
+<th colspan="3" scope="colgroup">Solo Missione 13 - Tutela della salute</th>
+<th colspan="3" scope="colgroup">Tutte le spese al netto Missione 13</th>
+</tr>
+<tr>
+<th scope="col">2026</th><th scope="col">2027</th><th scope="col">2028</th>
+<th scope="col">2026</th><th scope="col">2027</th><th scope="col">2028</th>
+<th scope="col">2026</th><th scope="col">2027</th><th scope="col">2028</th>
+</tr>
+<tr class="sr-only"><th colspan="9">Valori ufficiali estratti dal PDF allegato 1-a</th></tr>
+</thead>
+<tbody>
+<tr class="section-row"><th colspan="12" scope="rowgroup">1 Rigidità strutturale di bilancio</th></tr>
+<tr class="filter-row" data-filter='1 rigidità strutturale di bilancio 1.1 incidenza spese rigide (disavanzo, personale e debito)
+su entrate correnti (*) [disavanzo iscritto in spesa + stanziamenti competenza
+(macroaggregati 1.1 "redditi di lavoro dipendente" + 1.7 "interessi
+passivi" + titolo 4 "rimborso prestiti" + "irap" [pdc u.1.02.01.01] – fpv
+entrata concernente il macroaggregato 1.1 + fpv spesa concernente il
+macroaggregato 1.1)] / (stanziamenti di competenza dei primi tre titoli
+delle entrate + utilizzo fondo anticipazioni di liquidità del dl 35/2013)
+(*)'>
+<th scope="row">1.1</th>
+<td>Incidenza spese rigide (disavanzo, personale e debito)<br/>su entrate correnti (*)</td>
+<td class="definition">[Disavanzo iscritto in spesa + Stanziamenti competenza<br/>(Macroaggregati 1.1 "Redditi di lavoro dipendente" + 1.7 "Interessi<br/>passivi" + Titolo 4 "Rimborso prestiti" + "IRAP" [pdc U.1.02.01.01] – FPV<br/>entrata concernente il Macroaggregato 1.1 + FPV spesa concernente il<br/>Macroaggregato 1.1)] / (Stanziamenti di competenza dei primi tre titoli<br/>delle Entrate + Utilizzo Fondo anticipazioni di liquidità del DL 35/2013)<br/>(*)</td>
+<td>6,07%</td><td>4,15%</td><td>4,05%</td><td>0,09%</td><td>0,08%</td><td>0,08%</td><td>5,98%</td><td>4,06%</td><td>3,97%</td>
+</tr>
+<tr class="section-row"><th colspan="12" scope="rowgroup">2 Entrate correnti</th></tr>
+<tr class="filter-row" data-filter='2 entrate correnti 2.1 indicatore di realizzazione delle previsioni di
+competenza concernenti le entrate correnti media accertamenti primi tre titoli di entrata nei tre esercizi precedenti /
+stanziamenti di competenza dei primi tre titoli delle "entrate correnti" (4)'>
+<th scope="row">2.1</th>
+<td>Indicatore di realizzazione delle previsioni di<br/>competenza concernenti le entrate correnti</td>
+<td class="definition">Media accertamenti primi tre titoli di entrata nei tre esercizi precedenti /<br/>Stanziamenti di competenza dei primi tre titoli delle "Entrate correnti" (4)</td>
+<td>94,67%</td><td>98,55%</td><td>99,05%</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td>
+</tr>
+<tr class="filter-row" data-filter='2 entrate correnti 2.2 indicatore di realizzazione delle previsioni di cassa
+corrente media incassi primi tre titoli di entrata nei tre esercizi precedenti /
+stanziamenti di cassa dei primi tre titoli delle "entrate correnti" (4)'>
+<th scope="row">2.2</th>
+<td>Indicatore di realizzazione delle previsioni di cassa<br/>corrente</td>
+<td class="definition">Media incassi primi tre titoli di entrata nei tre esercizi precedenti /<br/>Stanziamenti di cassa dei primi tre titoli delle "Entrate correnti" (4)</td>
+<td>74,73%</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td>
+</tr>
+<tr class="filter-row" data-filter='2 entrate correnti 2.3 indicatore di realizzazione delle previsioni di
+competenza concernenti le entrate proprie media accertamenti nei tre esercizi precedenti (pdc e.1.01.00.00.000
+"tributi" – e.1.01.04.00.000 "compartecipazioni di tributi" +
+e.3.00.00.00.000 "entrate extratributarie") / stanziamenti di competenza
+dei primi tre titoli delle "entrate correnti" (4)'>
+<th scope="row">2.3</th>
+<td>Indicatore di realizzazione delle previsioni di<br/>competenza concernenti le entrate proprie</td>
+<td class="definition">Media accertamenti nei tre esercizi precedenti (pdc E.1.01.00.00.000<br/>"Tributi" – E.1.01.04.00.000 "Compartecipazioni di tributi" +<br/>E.3.00.00.00.000 "Entrate extratributarie") / Stanziamenti di competenza<br/>dei primi tre titoli delle "Entrate correnti" (4)</td>
+<td>49,53%</td><td>51,57%</td><td>51,83%</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td>
+</tr>
+<tr class="filter-row" data-filter='2 entrate correnti 2.4 indicatore di realizzazione delle previsioni di cassa
+concernenti le entrate proprie media incassi nei tre esercizi precedenti (pdc e.1.01.00.00.000 "tributi"
+– "compartecipazioni di tributi" e.1.01.04.00.000 + e.3.00.00.00.000
+"entrate extratributarie") / stanziamenti di cassa dei primi tre titoli delle
+"entrate correnti" (4)'>
+<th scope="row">2.4</th>
+<td>Indicatore di realizzazione delle previsioni di cassa<br/>concernenti le entrate proprie</td>
+<td class="definition">Media incassi nei tre esercizi precedenti (pdc E.1.01.00.00.000 "Tributi"<br/>– "Compartecipazioni di tributi" E.1.01.04.00.000 + E.3.00.00.00.000<br/>"Entrate extratributarie") / Stanziamenti di cassa dei primi tre titoli delle<br/>"Entrate correnti" (4)</td>
+<td>39,75%</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td>
+</tr>
+<tr class="section-row"><th colspan="12" scope="rowgroup">3 Spese di personale</th></tr>
+<tr class="filter-row" data-filter="3 spese di personale 3.1 incidenza spesa personale sulla spesa corrente
+(indicatore di equilibrio economico-finanziario) stanziamenti di competenza (macroaggregato 1.1 + irap [pdc
+u.1.02.01.01] – fpv entrata concernente il macroaggregato 1.1 + fpv
+spesa concernente il macroaggregato 1.1) /
+stanziamenti competenza (spesa corrente – fcde corrente – fpv di
+entrata concernente il macroaggregato 1.1 + fpv spesa concernente il
+macroaggregato 1.1)">
+<th scope="row">3.1</th>
+<td>Incidenza spesa personale sulla spesa corrente<br/>(Indicatore di equilibrio economico-finanziario)</td>
+<td class="definition">Stanziamenti di competenza (Macroaggregato 1.1 + IRAP [pdc<br/>U.1.02.01.01] – FPV entrata concernente il Macroaggregato 1.1 + FPV<br/>spesa concernente il Macroaggregato 1.1) /<br/>Stanziamenti competenza (Spesa corrente – FCDE corrente – FPV di<br/>entrata concernente il Macroaggregato 1.1 + FPV spesa concernente il<br/>Macroaggregato 1.1)</td>
+<td>2,87%</td><td>2,49%</td><td>2,43%</td><td>0,09%</td><td>0,09%</td><td>0,09%</td><td>2,78%</td><td>2,40%</td><td>2,35%</td>
+</tr>
+<tr class="filter-row" data-filter="3 spese di personale 3.2 incidenza del salario accessorio ed incentivante rispetto
+al totale della spesa di personale
+indica il peso delle componenti afferenti la
+contrattazione decentrata dell'ente rispetto al totale dei
+redditi da lavoro stanziamenti di competenza (pdc 1.01.01.004 + 1.01.01.008 &quot;indennità
+e altri compensi al personale a tempo indeterminato e determinato&quot;+
+pdc 1.01.01.003 + 1.01.01.007 &quot;straordinario al personale a tempo
+indeterminato e determinato&quot; + fpv in uscita concernente il
+macroaggregato 1.1 – fpv di entrata concernente il macroaggregato
+1.1) / stanziamenti di competenza (macroaggregato 1.1 + pdc
+1.02.01.01 &quot;irap&quot;– fpv di entrata concernente il macroaggregato 1.1 +
+fpv spesa concernente il macroaggregato 1.1)">
+<th scope="row">3.2</th>
+<td>Incidenza del salario accessorio ed incentivante rispetto<br/>al totale della spesa di personale<br/>Indica il peso delle componenti afferenti la<br/>contrattazione decentrata dell'ente rispetto al totale dei<br/>redditi da lavoro</td>
+<td class="definition">Stanziamenti di competenza (pdc 1.01.01.004 + 1.01.01.008 "indennità<br/>e altri compensi al personale a tempo indeterminato e determinato"+<br/>pdc 1.01.01.003 + 1.01.01.007 "straordinario al personale a tempo<br/>indeterminato e determinato" + FPV in uscita concernente il<br/>Macroaggregato 1.1 – FPV di entrata concernente il Macroaggregato<br/>1.1) / Stanziamenti di competenza (Macroaggregato 1.1 + pdc<br/>1.02.01.01 "IRAP"– FPV di entrata concernente il Macroaggregato 1.1 +<br/>FPV spesa concernente il Macroaggregato 1.1)</td>
+<td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td>
+</tr>
+<tr class="filter-row" data-filter='3 spese di personale 3.3 incidenza della spesa di personale con forme di
+contratto flessibile
+indica come gli enti soddisfano le proprie esigenze di
+risorse umane, mixando le varie alternative contrattuali
+più rigide (personale dipendente) o meno rigide (forme
+di lavoro flessibile) stanziamenti di competenza (pdc u.1.03.02.010 "consulenze" + pdc
+u.1.03.02.12 "lavoro flessibile/lsu/lavoro interinale") /
+stanziamenti di competenza (macroaggregato 1.1 "redditi di lavoro
+dipendente" + pdc u.1.02.01.01 "irap" + fpv in uscita concernente il
+macroaggregato 1.1 – fpv in entrata concernente il macroaggregato
+1.1)'>
+<th scope="row">3.3</th>
+<td>Incidenza della spesa di personale con forme di<br/>contratto flessibile<br/>Indica come gli enti soddisfano le proprie esigenze di<br/>risorse umane, mixando le varie alternative contrattuali<br/>più rigide (personale dipendente) o meno rigide (forme<br/>di lavoro flessibile)</td>
+<td class="definition">Stanziamenti di competenza (pdc U.1.03.02.010 "Consulenze" + pdc<br/>U.1.03.02.12 "lavoro flessibile/LSU/Lavoro interinale") /<br/>Stanziamenti di competenza (Macroaggregato 1.1 "Redditi di lavoro<br/>dipendente" + pdc U.1.02.01.01 "IRAP" + FPV in uscita concernente il<br/>Macroaggregato 1.1 – FPV in entrata concernente il Macroaggregato<br/>1.1)</td>
+<td>4,32%</td><td>3,89%</td><td>3,24%</td><td>0,54%</td><td>0,65%</td><td>0,66%</td><td>3,78%</td><td>3,25%</td><td>2,58%</td>
+</tr>
+<tr class="filter-row" data-filter="3 spese di personale 3.4 spesa di personale procapite
+(indicatore di equilibrio dimensionale in valore assoluto) stanziamenti di competenza (macroaggregato 1.1 + irap [pdc
+1.02.01.01] – fpv entrata concernente il macroaggregato 1.1 + fpv
+spesa concernente il macroaggregato 1.1 ) / popolazione residente
+(popolazione al 1° gennaio dell'esercizio di riferimento o, se non
+disponibile, al 1° gennaio dell'ultimo anno disponibile)">
+<th scope="row">3.4</th>
+<td>Spesa di personale procapite<br/>(Indicatore di equilibrio dimensionale in valore assoluto)</td>
+<td class="definition">Stanziamenti di competenza (Macroaggregato 1.1 + IRAP [pdc<br/>1.02.01.01] – FPV entrata concernente il Macroaggregato 1.1 + FPV<br/>spesa concernente il Macroaggregato 1.1 ) / popolazione residente<br/>(Popolazione al 1° gennaio dell'esercizio di riferimento o, se non<br/>disponibile, al 1° gennaio dell'ultimo anno disponibile)</td>
+<td>€ 83,70</td><td>€ 69,84</td><td>€ 68,27</td><td>€ 2,59</td><td>€ 2,39</td><td>€ 2,39</td><td>€ 81,11</td><td>€ 67,45</td><td>€ 65,88</td>
+</tr>
+<tr class="section-row"><th colspan="12" scope="rowgroup">4 Esternalizzazione dei servizi</th></tr>
+<tr class="filter-row" data-filter='4 esternalizzazione dei servizi 4.1 indicatore di esternalizzazione dei servizi stanziamenti di competenza (pdc u.1.03.02.15.000 "contratti di servizio
+pubblico" + pdc u.1.04.03.01.000 "trasferimenti correnti a imprese
+controllate" + pdc u.1.04.03.02.000 "trasferimenti correnti a altre
+imprese partecipate") al netto del relativo fpv di spesa / totale
+stanziamenti di competenza spese titolo i al netto del fpv'>
+<th scope="row">4.1</th>
+<td>Indicatore di esternalizzazione dei servizi</td>
+<td class="definition">Stanziamenti di competenza (pdc U.1.03.02.15.000 "Contratti di servizio<br/>pubblico" + pdc U.1.04.03.01.000 "Trasferimenti correnti a imprese<br/>controllate" + pdc U.1.04.03.02.000 "Trasferimenti correnti a altre<br/>imprese partecipate") al netto del relativo FPV di spesa / totale<br/>stanziamenti di competenza spese Titolo I al netto del FPV</td>
+<td>5,57%</td><td>5,66%</td><td>5,96%</td><td>0,22%</td><td>0,23%</td><td>0,23%</td><td>5,36%</td><td>5,43%</td><td>5,73%</td>
+</tr>
+<tr class="section-row"><th colspan="12" scope="rowgroup">5 Interessi passivi</th></tr>
+<tr class="filter-row" data-filter='5 interessi passivi 5.1 incidenza degli interessi passivi sulle entrate correnti
+(che ne costituiscono la fonte di copertura) stanziamenti di competenza macroaggregato 1.7 "interessi passivi" /
+stanziamenti di competenza primi tre titoli ("entrate correnti")'>
+<th scope="row">5.1</th>
+<td>Incidenza degli interessi passivi sulle entrate correnti<br/>(che ne costituiscono la fonte di copertura)</td>
+<td class="definition">Stanziamenti di competenza Macroaggregato 1.7 "Interessi passivi" /<br/>Stanziamenti di competenza primi tre titoli ("Entrate correnti")</td>
+<td>0,68%</td><td>0,63%</td><td>0,63%</td><td>0,00%</td><td>0,00%</td><td>0,00%</td><td>0,68%</td><td>0,63%</td><td>0,63%</td>
+</tr>
+<tr class="filter-row" data-filter='5 interessi passivi 5.2 incidenza degli interessi sulle anticipazioni sul totale
+degli interessi passivi stanziamenti di competenza voce del piano dei conti finanziario
+u.1.07.06.04.000 "interessi passivi su anticipazioni di tesoreria" /
+stanziamenti di competenza macroaggregato 1.7 "interessi passivi"'>
+<th scope="row">5.2</th>
+<td>Incidenza degli interessi sulle anticipazioni sul totale<br/>degli interessi passivi</td>
+<td class="definition">Stanziamenti di competenza voce del piano dei conti finanziario<br/>U.1.07.06.04.000 "Interessi passivi su anticipazioni di tesoreria" /<br/>Stanziamenti di competenza Macroaggregato 1.7 "Interessi passivi"</td>
+<td>0,87%</td><td>0,97%</td><td>0,99%</td><td>0,00%</td><td>0,00%</td><td>0,00%</td><td>0,87%</td><td>0,97%</td><td>0,99%</td>
+</tr>
+<tr class="filter-row" data-filter='5 interessi passivi 5.3 incidenza degli interessi di mora sul totale degli interessi
+passivi stanziamenti di competenza voce del piano dei conti finanziario
+u.1.07.06.02.000 "interessi di mora" / stanziamenti di competenza
+macroaggregato 1.7 "interessi passivi"'>
+<th scope="row">5.3</th>
+<td>Incidenza degli interessi di mora sul totale degli interessi<br/>passivi</td>
+<td class="definition">Stanziamenti di competenza voce del piano dei conti finanziario<br/>U.1.07.06.02.000 "Interessi di mora" / Stanziamenti di competenza<br/>Macroaggregato 1.7 "Interessi passivi"</td>
+<td>0,00%</td><td>0,00%</td><td>0,00%</td><td>0,00%</td><td>0,00%</td><td>0,00%</td><td>0,00%</td><td>0,00%</td><td>0,00%</td>
+</tr>
+<tr class="section-row"><th colspan="12" scope="rowgroup">6 Investimenti</th></tr>
+<tr class="filter-row" data-filter="6 investimenti 6.1 incidenza investimenti su spesa corrente e in conto
+capitale totale stanziamento di competenza macroaggregati 2.2 + 2.3 al netto
+dei relativi fpv / totale stanziamento di competenza titolo 1 e 2 della
+spesa al netto del fpv">
+<th scope="row">6.1</th>
+<td>Incidenza investimenti su spesa corrente e in conto<br/>capitale</td>
+<td class="definition">Totale stanziamento di competenza Macroaggregati 2.2 + 2.3 al netto<br/>dei relativi FPV / Totale stanziamento di competenza titolo 1 e 2 della<br/>spesa al netto del FPV</td>
+<td>17,85%</td><td>8,40%</td><td>1,75%</td><td>1,55%</td><td>1,14%</td><td>0,04%</td><td>16,30%</td><td>7,26%</td><td>1,71%</td>
+</tr>
+<tr class="filter-row" data-filter="6 investimenti 6.2 investimenti diretti procapite
+(indicatore di equilibrio dimensionale in valore assoluto) stanziamenti di competenza per macroaggregato 2.2 &quot;investimenti fissi
+lordi e acquisto di terreni&quot; al netto del relativo fpv / popolazione
+residente (al 1° gennaio dell'esercizio di riferimento o, se non
+disponibile, al 1° gennaio dell'ultimo anno disponibile)">
+<th scope="row">6.2</th>
+<td>Investimenti diretti procapite<br/>(Indicatore di equilibrio dimensionale in valore assoluto)</td>
+<td class="definition">Stanziamenti di competenza per Macroaggregato 2.2 "Investimenti fissi<br/>lordi e acquisto di terreni" al netto del relativo FPV / popolazione<br/>residente (al 1° gennaio dell'esercizio di riferimento o, se non<br/>disponibile, al 1° gennaio dell'ultimo anno disponibile)</td>
+<td>€ 168,40</td><td>€ 80,09</td><td>€ 9,66</td><td>€ 3,77</td><td>€ 0,00</td><td>€ 0,00</td><td>€ 164,63</td><td>€ 80,09</td><td>€ 9,66</td>
+</tr>
+<tr class="filter-row" data-filter="6 investimenti 6.3 contributi agli investimenti procapite
+(indicatore di equilibrio dimensionale in valore assoluto) stanziamenti di competenza macroaggregato 2.3 contributi agli
+investimenti al netto del relativo fpv / popolazione residente (al 1°
+gennaio dell'esercizio di riferimento o, se non disponibile, al 1° gennaio
+dell'ultimo anno disponibile)">
+<th scope="row">6.3</th>
+<td>Contributi agli investimenti procapite<br/>(Indicatore di equilibrio dimensionale in valore assoluto)</td>
+<td class="definition">Stanziamenti di competenza Macroaggregato 2.3 Contributi agli<br/>investimenti al netto del relativo FPV / popolazione residente (al 1°<br/>gennaio dell'esercizio di riferimento o, se non disponibile, al 1° gennaio<br/>dell'ultimo anno disponibile)</td>
+<td>€ 472,64</td><td>€ 180,17</td><td>€ 40,93</td><td>€ 52,05</td><td>€ 35,41</td><td>€ 1,25</td><td>€ 420,59</td><td>€ 144,76</td><td>€ 39,69</td>
+</tr>
+<tr class="filter-row" data-filter="6 investimenti 6.4 investimenti complessivi procapite
+(indicatore di equilibrio dimensionale in valore assoluto) totale stanziamenti di competenza per macroaggregati 2.2
+&quot;investimenti fissi lordi e acquisto di terreni&quot; e 2.3 &quot;contributi agli
+investimenti&quot; al netto dei relativi fpv / popolazione residente
+(al 1° gennaio dell'esercizio di riferimento o, se non disponibile, al 1°
+gennaio dell'ultimo anno disponibile)">
+<th scope="row">6.4</th>
+<td>Investimenti complessivi procapite<br/>(Indicatore di equilibrio dimensionale in valore assoluto)</td>
+<td class="definition">Totale stanziamenti di competenza per Macroaggregati 2.2<br/>"Investimenti fissi lordi e acquisto di terreni" e 2.3 "Contributi agli<br/>investimenti" al netto dei relativi FPV / popolazione residente<br/>(al 1° gennaio dell'esercizio di riferimento o, se non disponibile, al 1°<br/>gennaio dell'ultimo anno disponibile)</td>
+<td>€ 641,04</td><td>€ 260,26</td><td>€ 50,60</td><td>€ 55,83</td><td>€ 35,41</td><td>€ 1,25</td><td>€ 585,21</td><td>€ 224,85</td><td>€ 49,35</td>
+</tr>
+<tr class="filter-row" data-filter='6 investimenti 6.5 quota investimenti complessivi finanziati dal risparmio
+corrente margine corrente di competenza / stanziamenti di competenza
+(macroaggregato 2.2 "investimenti fissi lordi e acquisto di terreni" +
+macroaggregato 2.3 "contributi agli investimenti") (10)'>
+<th scope="row">6.5</th>
+<td>Quota investimenti complessivi finanziati dal risparmio<br/>corrente</td>
+<td class="definition">Margine corrente di competenza / Stanziamenti di competenza<br/>(Macroaggregato 2.2 "Investimenti fissi lordi e acquisto di terreni" +<br/>Macroaggregato 2.3 "Contributi agli investimenti") (10)</td>
+<td>18,58%</td><td>42,00%</td><td>187,87%</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td>
+</tr>
+<tr class="filter-row" data-filter='6 investimenti 6.6 quota investimenti complessivi finanziati dal saldo
+positivo delle partite finanziarie saldo positivo di competenza delle partite finanziarie / stanziamenti di
+competenza (macroaggregato 2.2 "investimenti fissi lordi e acquisto di
+terreni" + macroaggregato 2.3 "contributi agli investimenti") (10)'>
+<th scope="row">6.6</th>
+<td>Quota investimenti complessivi finanziati dal saldo<br/>positivo delle partite finanziarie</td>
+<td class="definition">Saldo positivo di competenza delle partite finanziarie / Stanziamenti di<br/>competenza (Macroaggregato 2.2 "Investimenti fissi lordi e acquisto di<br/>terreni" + Macroaggregato 2.3 "Contributi agli investimenti") (10)</td>
+<td>0,00%</td><td>0,01%</td><td>0,03%</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td>
+</tr>
+<tr class="filter-row" data-filter='6 investimenti 6.7 quota investimenti complessivi finanziati da debito stanziamenti di competenza (titolo 6"accensione di prestiti" -
+categoria 6.02.02 "anticipazioni" - categoria 6.03.03 "accensione
+prestiti a seguito di escussione di garanzie" - accensioni di prestiti da
+rinegoziazioni) / stanziamenti di competenza (macroaggregato 2.2
+"investimenti fissi lordi e acquisto di terreni" + macroaggregato 2.3
+"contributi agli investimenti") (10)'>
+<th scope="row">6.7</th>
+<td>Quota investimenti complessivi finanziati da debito</td>
+<td class="definition">Stanziamenti di competenza (Titolo 6"Accensione di prestiti" -<br/>Categoria 6.02.02 "Anticipazioni" - Categoria 6.03.03 "Accensione<br/>prestiti a seguito di escussione di garanzie" - Accensioni di prestiti da<br/>rinegoziazioni) / Stanziamenti di competenza (Macroaggregato 2.2<br/>"Investimenti fissi lordi e acquisto di terreni" + Macroaggregato 2.3<br/>"Contributi agli investimenti") (10)</td>
+<td>3,99%</td><td>0,00%</td><td>0,00%</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td>
+</tr>
+<tr class="section-row"><th colspan="12" scope="rowgroup">7 Debiti non finanziari</th></tr>
+<tr class="filter-row" data-filter='7 debiti non finanziari 7.1 indicatore di smaltimento debiti commerciali stanziamento di cassa (macroaggregati 1.3 "acquisto di beni e servizi"
++ 2.2 "investimenti fissi lordi e acquisto di terreni") / stanziamenti di
+competenza e residui al netto dei relativi fpv (macroaggregati 1.3
+"acquisto di beni e servizi" + 2.2 "investimenti fissi lordi e acquisto di
+terreni")'>
+<th scope="row">7.1</th>
+<td>Indicatore di smaltimento debiti commerciali</td>
+<td class="definition">Stanziamento di cassa (Macroaggregati 1.3 "Acquisto di beni e servizi"<br/>+ 2.2 "Investimenti fissi lordi e acquisto di terreni") / stanziamenti di<br/>competenza e residui al netto dei relativi FPV (Macroaggregati 1.3<br/>"Acquisto di beni e servizi" + 2.2 "Investimenti fissi lordi e acquisto di<br/>terreni")</td>
+<td>161,11%</td><td>—</td><td>—</td><td>47,83%</td><td>—</td><td>—</td><td>113,28%</td><td>—</td><td>—</td>
+</tr>
+<tr class="filter-row" data-filter="7 debiti non finanziari 7.2 indicatore di smaltimento debiti verso altre
+amministrazioni pubbliche stanziamento di cassa [trasferimenti correnti a amministrazioni
+pubbliche (u.1.04.01.00.000) + trasferimenti di tributi
+(u.1.05.00.00.000) + fondi perequativi (u.1.06.00.00.000) + contributi
+agli investimenti a amministrazioni pubbliche (u.2.03.01.00.000) +
+altri trasferimenti in conto capitale (u.2.04.01.00.000 +
+u.2.04.11.00.000 + u.2.04.16.00.000 + u.2.04.21.00.000)]
+/ stanziamenti di competenza e residui, al netto dei relativi fpv, dei
+[trasferimenti correnti a amministrazioni pubbliche (u.1.04.01.00.000)
++ trasferimenti di tributi (u.1.05.00.00.000) + fondi perequativi
+(u.1.06.00.00.000) + contributi agli investimenti a amministrazioni
+pubbliche (u.2.03.01.00.000) +
+altri trasferimenti in conto capitale (u.2.04.01.00.000 +
+u.2.04.11.00.000 + u.2.04.16.00.000 + u.2.04.21.00.000)]">
+<th scope="row">7.2</th>
+<td>Indicatore di smaltimento debiti verso altre<br/>amministrazioni pubbliche</td>
+<td class="definition">Stanziamento di cassa [Trasferimenti correnti a Amministrazioni<br/>Pubbliche (U.1.04.01.00.000) + Trasferimenti di tributi<br/>(U.1.05.00.00.000) + Fondi perequativi (U.1.06.00.00.000) + Contributi<br/>agli investimenti a Amministrazioni pubbliche (U.2.03.01.00.000) +<br/>Altri trasferimenti in conto capitale (U.2.04.01.00.000 +<br/>U.2.04.11.00.000 + U.2.04.16.00.000 + U.2.04.21.00.000)]<br/>/ stanziamenti di competenza e residui, al netto dei relativi FPV, dei<br/>[Trasferimenti correnti a Amministrazioni Pubbliche (U.1.04.01.00.000)<br/>+ Trasferimenti di tributi (U.1.05.00.00.000) + Fondi perequativi<br/>(U.1.06.00.00.000) + Contributi agli investimenti a Amministrazioni<br/>pubbliche (U.2.03.01.00.000) +<br/>Altri trasferimenti in conto capitale (U.2.04.01.00.000 +<br/>U.2.04.11.00.000 + U.2.04.16.00.000 + U.2.04.21.00.000)]</td>
+<td>136,79%</td><td>—</td><td>—</td><td>107,12%</td><td>—</td><td>—</td><td>29,67%</td><td>—</td><td>—</td>
+</tr>
+<tr class="section-row"><th colspan="12" scope="rowgroup">8 Debiti finanziari</th></tr>
+<tr class="filter-row" data-filter="8 debiti finanziari 8.1 incidenza estinzioni debiti finanziari (totale competenza titolo 4 della spesa) / debito da finanziamento al
+31/12 dell'esercizio precedente (2)">
+<th scope="row">8.1</th>
+<td>Incidenza estinzioni debiti finanziari</td>
+<td class="definition">(Totale competenza Titolo 4 della spesa) / Debito da finanziamento al<br/>31/12 dell'esercizio precedente (2)</td>
+<td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td>
+</tr>
+<tr class="filter-row" data-filter="8 debiti finanziari 8.2 sostenibilità debiti finanziari stanziamenti di competenza [1.7 &quot;interessi passivi&quot; – &quot;interessi di mora&quot;
+(u.1.07.06.02.000) – &quot;interessi per anticipazioni prestiti&quot;
+(u.1.07.06.04.000)]+ titolo 4 della spesa – (entrate categoria 4.02.06
+&quot;contributi agli investimenti direttamente destinati al rimborso dei prestiti
+da amministrazioni pubbliche + trasferimenti in conto capitale per
+assunzione di debiti dell'amministrazione da parte di amministrazioni
+pubbliche (e.4.03.01.00.000) + trasferimenti in conto capitale da parte
+di amministrazioni pubbliche per cancellazione di debiti
+dell'amministrazione (e.4.03.04.00.000))] / stanziamenti competenza
+titoli 1, 2 e 3 delle entrate">
+<th scope="row">8.2</th>
+<td>Sostenibilità debiti finanziari</td>
+<td class="definition">Stanziamenti di competenza [1.7 "Interessi passivi" – "Interessi di mora"<br/>(U.1.07.06.02.000) – "Interessi per anticipazioni prestiti"<br/>(U.1.07.06.04.000)]+ Titolo 4 della spesa – (Entrate categoria 4.02.06<br/>"Contributi agli investimenti direttamente destinati al rimborso dei prestiti<br/>da amministrazioni pubbliche + Trasferimenti in conto capitale per<br/>assunzione di debiti dell'amministrazione da parte di amministrazioni<br/>pubbliche (E.4.03.01.00.000) + Trasferimenti in conto capitale da parte<br/>di amministrazioni pubbliche per cancellazione di debiti<br/>dell'amministrazione (E.4.03.04.00.000))] / Stanziamenti competenza<br/>titoli 1, 2 e 3 delle entrate</td>
+<td>2,97%</td><td>1,52%</td><td>1,52%</td><td>0,00%</td><td>0,00%</td><td>0,00%</td><td>2,97%</td><td>1,52%</td><td>1,52%</td>
+</tr>
+<tr class="filter-row" data-filter="8 debiti finanziari 8.3 indebitamento procapite (in valore assoluto) debito di finanziamento al 31/12 (2) / popolazione residente
+(al 1° gennaio dell'esercizio di riferimento o, se non disponibile, al 1°
+gennaio dell'ultimo anno disponibile)">
+<th scope="row">8.3</th>
+<td>Indebitamento procapite (in valore assoluto)</td>
+<td class="definition">Debito di finanziamento al 31/12 (2) / popolazione residente<br/>(al 1° gennaio dell'esercizio di riferimento o, se non disponibile, al 1°<br/>gennaio dell'ultimo anno disponibile)</td>
+<td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td>
+</tr>
+<tr class="section-row"><th colspan="12" scope="rowgroup">9 Composizione avanzo di amministrazione presunto dell'esercizio precedente (5)</th></tr>
+<tr class="filter-row" data-filter="9 composizione avanzo di amministrazione presunto dell'esercizio precedente (5) 9.1 incidenza quota libera di parte corrente nell'avanzo
+presunto quota libera di parte corrente dell'avanzo presunto/avanzo di
+amministrazione presunto (6)">
+<th scope="row">9.1</th>
+<td>Incidenza quota libera di parte corrente nell'avanzo<br/>presunto</td>
+<td class="definition">Quota libera di parte corrente dell'avanzo presunto/Avanzo di<br/>amministrazione presunto (6)</td>
+<td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td>
+</tr>
+<tr class="filter-row" data-filter="9 composizione avanzo di amministrazione presunto dell'esercizio precedente (5) 9.2 incidenza quota libera in c/capitale nell'avanzo presunto quota libera in conto capitale dell'avanzo presunto/avanzo di
+amministrazione presunto (7)">
+<th scope="row">9.2</th>
+<td>Incidenza quota libera in c/capitale nell'avanzo presunto</td>
+<td class="definition">Quota libera in conto capitale dell'avanzo presunto/Avanzo di<br/>amministrazione presunto (7)</td>
+<td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td>
+</tr>
+<tr class="filter-row" data-filter="9 composizione avanzo di amministrazione presunto dell'esercizio precedente (5) 9.3 incidenza quota accantonata nell'avanzo presunto quota accantonata dell'avanzo presunto/avanzo di amministrazione
+presunto (8)">
+<th scope="row">9.3</th>
+<td>Incidenza quota accantonata nell'avanzo presunto</td>
+<td class="definition">Quota accantonata dell'avanzo presunto/Avanzo di amministrazione<br/>presunto (8)</td>
+<td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td>
+</tr>
+<tr class="filter-row" data-filter="9 composizione avanzo di amministrazione presunto dell'esercizio precedente (5) 9.4 incidenza quota vincolata nell'avanzo presunto quota vincolata dell'avanzo presunto/avanzo di amministrazione
+presunto (9)">
+<th scope="row">9.4</th>
+<td>Incidenza quota vincolata nell'avanzo presunto</td>
+<td class="definition">Quota vincolata dell'avanzo presunto/Avanzo di amministrazione<br/>presunto (9)</td>
+<td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td>
+</tr>
+<tr class="section-row"><th colspan="12" scope="rowgroup">10 Disavanzo di amministrazione presunto dell'esercizio precedente</th></tr>
+<tr class="filter-row" data-filter="10 disavanzo di amministrazione presunto dell'esercizio precedente 10.1 quota disavanzo che si prevede di ripianare
+nell'esercizio disavanzo iscritto in spesa del bilancio di previsione / totale disavanzo
+di amministrazione di cui alla lettera e dell'allegato riguardante il
+risultato di amministrazione presunto (3)">
+<th scope="row">10.1</th>
+<td>Quota disavanzo che si prevede di ripianare<br/>nell'esercizio</td>
+<td class="definition">Disavanzo iscritto in spesa del bilancio di previsione / Totale disavanzo<br/>di amministrazione di cui alla lettera E dell'allegato riguardante il<br/>risultato di amministrazione presunto (3)</td>
+<td>1,53%</td><td>0,96%</td><td>0,73%</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td>
+</tr>
+<tr class="filter-row" data-filter="10 disavanzo di amministrazione presunto dell'esercizio precedente 10.2 sostenibilità patrimoniale del disavanzo presunto totale disavanzo di amministrazione di cui alla lettera e dell'allegato
+riguardante il risultato di amministrazione presunto (3) / patrimonio
+netto (1)">
+<th scope="row">10.2</th>
+<td>Sostenibilità patrimoniale del disavanzo presunto</td>
+<td class="definition">Totale disavanzo di amministrazione di cui alla lettera E dell'allegato<br/>riguardante il risultato di amministrazione presunto (3) / Patrimonio<br/>netto (1)</td>
+<td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td>
+</tr>
+<tr class="filter-row" data-filter="10 disavanzo di amministrazione presunto dell'esercizio precedente 10.3 sostenibilità disavanzo a carico dell'esercizio disavanzo iscritto in spesa del bilancio di previsione / competenza dei
+titoli 1, 2 e 3 delle entrate">
+<th scope="row">10.3</th>
+<td>Sostenibilità disavanzo a carico dell'esercizio</td>
+<td class="definition">Disavanzo iscritto in spesa del bilancio di previsione / Competenza dei<br/>titoli 1, 2 e 3 delle entrate</td>
+<td>0,34%</td><td>0,22%</td><td>0,17%</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td>
+</tr>
+<tr class="filter-row" data-filter="10 disavanzo di amministrazione presunto dell'esercizio precedente 10.4 quota disavanzo presunto derivante da debito
+autorizzato e non contratto disavanzo derivante da debito autorizzato e non contratto/disavanzo di
+amministrazione di cui alla lettera e dell'allegato al bilancio di
+previsione riguardante il risultato di amministrazione presunto">
+<th scope="row">10.4</th>
+<td>Quota disavanzo presunto derivante da debito<br/>autorizzato e non contratto</td>
+<td class="definition">Disavanzo derivante da debito autorizzato e non contratto/Disavanzo di<br/>amministrazione di cui alla lettera E dell'allegato al bilancio di<br/>previsione riguardante il risultato di amministrazione presunto</td>
+<td>0,00%</td><td>0,00%</td><td>0,00%</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td>
+</tr>
+<tr class="section-row"><th colspan="12" scope="rowgroup">11 Fondo pluriennale vincolato</th></tr>
+<tr class="filter-row" data-filter="11 fondo pluriennale vincolato 11.1 utilizzo del fpv (fondo pluriennale vincolato corrente e capitale iscritto in entrata del
+bilancio - quota del fondo pluriennale vincolato non destinata ad essere
+utilizzata nel corso dell'esercizio e rinviata agli esercizi successivi) /
+fondo pluriennale vincolato corrente e capitale iscritto in entrata nel
+bilancio
+(per il fpv riferirsi ai valori riportati nell'allegato del bilancio di
+previsione concernente il fpv, totale delle colonne a) e c)">
+<th scope="row">11.1</th>
+<td>Utilizzo del FPV</td>
+<td class="definition">(Fondo pluriennale vincolato corrente e capitale iscritto in entrata del<br/>bilancio - Quota del fondo pluriennale vincolato non destinata ad essere<br/>utilizzata nel corso dell'esercizio e rinviata agli esercizi successivi) /<br/>Fondo pluriennale vincolato corrente e capitale iscritto in entrata nel<br/>bilancio<br/>(Per il FPV riferirsi ai valori riportati nell'allegato del bilancio di<br/>previsione concernente il FPV, totale delle colonne a) e c)</td>
+<td>98,24%</td><td>100,00%</td><td>100,00%</td><td>0,00%</td><td>0,00%</td><td>0,00%</td><td>98,24%</td><td>100,00%</td><td>100,00%</td>
+</tr>
+<tr class="section-row"><th colspan="12" scope="rowgroup">12 Partite di giro e conto terzi</th></tr>
+<tr class="filter-row" data-filter="12 partite di giro e conto terzi 12.1 incidenza partite di giro e conto terzi in entrata totale stanziamenti di competenza per entrate per conto terzi e partite
+di giro / totale stanziamenti primi tre titoli delle entrate
+(al netto dell'anticipazione sanitaria erogata dalla tesoreria dello stato
+e dei movimenti riguardanti la gsa e i conti di tesoreria sanitari e non
+sanitari)">
+<th scope="row">12.1</th>
+<td>Incidenza partite di giro e conto terzi in entrata</td>
+<td class="definition">Totale stanziamenti di competenza per Entrate per conto terzi e partite<br/>di giro / Totale stanziamenti primi tre titoli delle entrate<br/>(al netto dell'anticipazione sanitaria erogata dalla Tesoreria dello Stato<br/>e dei movimenti riguardanti la GSA e i conti di tesoreria sanitari e non<br/>sanitari)</td>
+<td>2,13%</td><td>2,22%</td><td>2,23%</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td>
+</tr>
+<tr class="filter-row" data-filter="12 partite di giro e conto terzi 12.2 incidenza partite di giro e conto terzi in uscita totale stanziamenti di competenza per uscite per conto terzi e partite di
+giro / totale stanziamenti di competenza del titolo i della spesa
+(al netto del rimborso dell'anticipazione sanitaria erogata dalla
+tesoreria dello stato e dei movimenti riguardanti la gsa e i conti di
+tesoreria sanitari e non sanitari)">
+<th scope="row">12.2</th>
+<td>Incidenza partite di giro e conto terzi in uscita</td>
+<td class="definition">Totale stanziamenti di competenza per Uscite per conto terzi e partite di<br/>giro / Totale stanziamenti di competenza del titolo I della spesa<br/>(al netto del rimborso dell'anticipazione sanitaria erogata dalla<br/>Tesoreria dello Stato e dei movimenti riguardanti la GSA e i conti di<br/>tesoreria sanitari e non sanitari)</td>
+<td>2,22%</td><td>2,31%</td><td>2,31%</td><td>0,00%</td><td>0,00%</td><td>0,00%</td><td>2,22%</td><td>2,31%</td><td>2,31%</td>
+</tr>
+</tbody></table></div>
+<div aria-labelledby="note-1a-title" class="notes-panel">
+<h3 id="note-1a-title">Note metodologiche dell’allegato 1-a</h3>
+<p class="muted">Le note seguenti riproducono il contenuto esplicativo presente in chiusura dell’allegato ufficiale.</p>
+<dl class="note-list">
+<dt>(*)</dt><dd>Al netto del disavanzo da debito autorizzato e non contratto.</dd>
+<dt>(1)</dt><dd>Il Patrimonio netto è pari alla Lettera A) dell’ultimo stato patrimoniale passivo disponibile. In caso di Patrimonio netto negativo, l’indicatore non si calcola e si segnala che l’ente ha il patrimonio netto negativo. L’indicatore è elaborato a partire dal 2018, salvo per gli enti che hanno partecipato alla sperimentazione che lo elaborano a decorrere dal 2016. Le Autonomie speciali che adottano il DLgs 118/2011 dal 2016 elaborano l’indicatore a decorrere dal 2019.</dd>
+<dt>(2)</dt><dd>Il debito di finanziamento è pari alla Lettera D1 dell’ultimo stato patrimoniale passivo disponibile. L’indicatore è elaborato a partire dal 2018, salvo che per gli enti che hanno partecipato alla sperimentazione che lo elaborano a decorrere dal 2016. Le Autonomie speciali che adottano il DLgs 118/2011 dal 2016 elaborano l’indicatore a decorrere dal 2019.</dd>
+<dt>(3)</dt><dd>Indicatore da elaborare solo se la voce E dell’allegato a) al bilancio di previsione è negativo. Il disavanzo di amministrazione è pari all’importo della voce E. Ai fini dell’elaborazione dell’indicatore, non si considera il disavanzo tecnico di cui all’articolo 3, comma 13, del DLgs 118/2011 e il disavanzo da debito autorizzato e non contratto.</dd>
+<dt>(4)</dt><dd>La media dei tre esercizi precedenti è riferita agli ultimi tre consuntivi approvati o, in caso di mancata approvazione degli ultimi consuntivi, ai dati di preconsuntivo. In caso di esercizio provvisorio è possibile fare riferimento ai dati di preconsuntivo dell’esercizio precedente. Per gli enti che non hanno partecipato alla sperimentazione, nel 2016 sostituire la media con gli accertamenti del 2015 (dati stimati o, se disponibili, di preconsuntivo). Nel 2017 sostituire la media triennale con quella biennale (per il 2016 fare riferimento a dati stimati o, se disponibili, a dati di preconsuntivo). Le Autonomie speciali che adottano il DLgs 118/2011 a decorrere dal 2016 elaborano l’indicatore a decorrere dal 2017.</dd>
+<dt>(5)</dt><dd>Da compilare solo se la voce E dell’allegato al bilancio concernente il risultato di amministrazione presunto è positivo o pari a 0.</dd>
+<dt>(6)</dt><dd>La quota libera di parte corrente del risultato di amministrazione presunto è pari alla voce E riportata nell’allegato a) al bilancio di previsione. Il risultato di amministrazione presunto è pari alla lettera A riportata nell’allegato a) al bilancio di previsione.</dd>
+<dt>(7)</dt><dd>La quota libera in c/capitale del risultato di amministrazione presunto è pari alla voce D riportata nell’allegato a) al bilancio di previsione. Il risultato di amministrazione presunto è pari alla lettera A riportata nel predetto allegato a).</dd>
+<dt>(8)</dt><dd>La quota accantonata del risultato di amministrazione presunto è pari alla voce B riportata nell’allegato a) al bilancio di previsione. Il risultato di amministrazione presunto è pari alla lettera A riportata nel predetto allegato a).</dd>
+<dt>(9)</dt><dd>La quota vincolata del risultato di amministrazione presunto è pari alla voce C riportata nell’allegato a) al bilancio di previsione. Il risultato di amministrazione presunto è pari alla lettera A riportata nel predetto allegato a).</dd>
+<dt>(10)</dt><dd>Indicare al numeratore solo la quota del finanziamento destinata alla copertura di investimenti, e al denominatore escludere gli investimenti che, nell’esercizio, sono finanziati dal FPV.</dd>
+</dl>
+</div>
+</section>
+<section class="panel" id="allegato-1b">
+<h2>Allegato 1-b — Entrate: composizione e capacità di riscossione</h2>
+<p class="muted">La resa HTML mantiene la struttura per titoli e tipologie. I totali di titolo e il totale complessivo sono evidenziati con righe dedicate.</p>
+<div class="explorer-panel" id="explorer-1b">
+<h3>Vista consultabile dell’allegato 1-b</h3>
+<p class="muted">Le tipologie di entrata sono organizzate per titolo, con schede che evidenziano quota prevista e capacità di riscossione. La vista è pensata per orientarsi rapidamente; la tabella ufficiale completa resta subito sotto.</p>
+<div aria-label="Selettore del titolo di entrata" class="title-tabs" id="title-tabs-1b"></div>
+<div class="summary-strip" id="summary-1b"></div>
+<div aria-live="polite" class="explorer-grid" id="cards-1b"></div>
+</div>
+<div class="search-row">
+<label for="search-1b">Cerca nell’allegato 1-b</label>
+<input id="search-1b" placeholder="Esempio: sanità, trasferimenti, riscossione, partite di giro" type="search"/>
+</div>
+<div class="table-wrap"><table class="data-table" id="table-1b">
+<caption>Allegato 1-b — Composizione delle entrate e capacità di riscossione</caption>
+<thead>
+<tr>
+<th rowspan="2" scope="col">Codice</th>
+<th rowspan="2" scope="col">Denominazione</th>
+<th colspan="4" scope="colgroup">Composizione delle entrate</th>
+<th colspan="2" scope="colgroup">Percentuale riscossione</th>
+</tr>
+<tr>
+<th scope="col">2026</th>
+<th scope="col">2027</th>
+<th scope="col">2028</th>
+<th scope="col">Media accertamenti precedenti</th>
+<th scope="col">Previsioni cassa 2026</th>
+<th scope="col">Media riscossioni / accertamenti</th>
+</tr>
+</thead>
+<tbody>
+<tr class="title-row"><th colspan="8" scope="rowgroup">TITOLO 1: Entrate correnti di natura tributaria, contributiva e perequativa</th></tr>
+<tr class="filter-row" data-filter="titolo 1: entrate correnti di natura tributaria, contributiva e perequativa 10101 tipologia 101: imposte, tasse e proventi assimilati">
+<th scope="row">10101</th>
+<td>Tipologia 101: Imposte, tasse e proventi assimilati</td>
+<td>5,69%</td><td>6,13%</td><td>6,35%</td><td>6,62%</td><td>89,31%</td><td>91,48%</td>
+</tr>
+<tr class="filter-row" data-filter="titolo 1: entrate correnti di natura tributaria, contributiva e perequativa 10102 tipologia 102: tributi destinati al finanziamento della sanità">
+<th scope="row">10102</th>
+<td>Tipologia 102: Tributi destinati al finanziamento della sanità</td>
+<td>15,47%</td><td>16,78%</td><td>17,41%</td><td>19,97%</td><td>91,48%</td><td>100,41%</td>
+</tr>
+<tr class="filter-row" data-filter="titolo 1: entrate correnti di natura tributaria, contributiva e perequativa 10103 tipologia 103: tributi devoluti e regolati alle autonomie speciali">
+<th scope="row">10103</th>
+<td>Tipologia 103: Tributi devoluti e regolati alle autonomie speciali</td>
+<td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td>
+</tr>
+<tr class="filter-row" data-filter="titolo 1: entrate correnti di natura tributaria, contributiva e perequativa 10104 tipologia 104: compartecipazioni di tributi">
+<th scope="row">10104</th>
+<td>Tipologia 104: Compartecipazioni di tributi</td>
+<td>0,08%</td><td>0,08%</td><td>0,09%</td><td>0,10%</td><td>100,00%</td><td>100,00%</td>
+</tr>
+<tr class="filter-row" data-filter="titolo 1: entrate correnti di natura tributaria, contributiva e perequativa 10301 tipologia 301: fondi perequativi da amministrazioni centrali">
+<th scope="row">10301</th>
+<td>Tipologia 301: Fondi perequativi da Amministrazioni Centrali</td>
+<td>15,80%</td><td>17,15%</td><td>17,79%</td><td>19,62%</td><td>89,04%</td><td>94,58%</td>
+</tr>
+<tr class="filter-row total-row" data-filter="titolo 1: entrate correnti di natura tributaria, contributiva e perequativa 10000 totale titolo 1: entrate correnti di natura tributaria, contributiva e
+perequativa">
+<th scope="row">10000</th>
+<td>Totale TITOLO 1: Entrate correnti di natura tributaria, contributiva e<br/>perequativa</td>
+<td>37,04%</td><td>40,14%</td><td>41,64%</td><td>46,32%</td><td>92,46%</td><td>96,62%</td>
+</tr>
+<tr class="title-row"><th colspan="8" scope="rowgroup">TITOLO 2: Trasferimenti correnti</th></tr>
+<tr class="filter-row" data-filter="titolo 2: trasferimenti correnti 20101 tipologia 101: trasferimenti correnti da amministrazioni pubbliche">
+<th scope="row">20101</th>
+<td>Tipologia 101: Trasferimenti correnti da Amministrazioni pubbliche</td>
+<td>4,64%</td><td>4,11%</td><td>4,09%</td><td>5,88%</td><td>85,85%</td><td>87,09%</td>
+</tr>
+<tr class="filter-row" data-filter="titolo 2: trasferimenti correnti 20102 tipologia 102: trasferimenti correnti da famiglie">
+<th scope="row">20102</th>
+<td>Tipologia 102: Trasferimenti correnti da Famiglie</td>
+<td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td>
+</tr>
+<tr class="filter-row" data-filter="titolo 2: trasferimenti correnti 20103 tipologia 103: trasferimenti correnti da imprese">
+<th scope="row">20103</th>
+<td>Tipologia 103: Trasferimenti correnti da Imprese</td>
+<td>1,12%</td><td>0,57%</td><td>0,59%</td><td>0,55%</td><td>100,00%</td><td>100,00%</td>
+</tr>
+<tr class="filter-row" data-filter="titolo 2: trasferimenti correnti 20104 tipologia 104: trasferimenti correnti da istituzioni sociali private">
+<th scope="row">20104</th>
+<td>Tipologia 104: Trasferimenti correnti da Istituzioni Sociali Private</td>
+<td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td>
+</tr>
+<tr class="filter-row" data-filter="titolo 2: trasferimenti correnti 20105 tipologia 105: trasferimenti correnti dall'unione europea e dal resto del
+mondo">
+<th scope="row">20105</th>
+<td>Tipologia 105: Trasferimenti correnti dall'Unione europea e dal Resto del<br/>Mondo</td>
+<td>0,08%</td><td>0,04%</td><td>0,00%</td><td>0,15%</td><td>83,82%</td><td>50,92%</td>
+</tr>
+<tr class="filter-row total-row" data-filter="titolo 2: trasferimenti correnti 20000 totale titolo 2: trasferimenti correnti">
+<th scope="row">20000</th>
+<td>Totale TITOLO 2: Trasferimenti correnti</td>
+<td>5,83%</td><td>4,72%</td><td>4,68%</td><td>6,57%</td><td>89,89%</td><td>79,34%</td>
+</tr>
+<tr class="title-row"><th colspan="8" scope="rowgroup">TITOLO 3: Entrate extratributarie</th></tr>
+<tr class="filter-row" data-filter="titolo 3: entrate extratributarie 30100 tipologia 100: vendita di beni e servizi e proventi derivanti dalla gestione dei
+beni">
+<th scope="row">30100</th>
+<td>Tipologia 100: Vendita di beni e servizi e proventi derivanti dalla gestione dei<br/>beni</td>
+<td>1,20%</td><td>1,30%</td><td>1,35%</td><td>1,60%</td><td>64,96%</td><td>80,66%</td>
+</tr>
+<tr class="filter-row" data-filter="titolo 3: entrate extratributarie 30200 tipologia 200: proventi derivanti dall'attività di controllo e repressione delle
+irregolarità e degli illeciti">
+<th scope="row">30200</th>
+<td>Tipologia 200: Proventi derivanti dall'attività di controllo e repressione delle<br/>irregolarità e degli illeciti</td>
+<td>0,08%</td><td>0,09%</td><td>0,10%</td><td>0,13%</td><td>100,00%</td><td>89,70%</td>
+</tr>
+<tr class="filter-row" data-filter="titolo 3: entrate extratributarie 30300 tipologia 300: interessi attivi">
+<th scope="row">30300</th>
+<td>Tipologia 300: Interessi attivi</td>
+<td>0,05%</td><td>0,02%</td><td>0,02%</td><td>0,06%</td><td>100,00%</td><td>94,23%</td>
+</tr>
+<tr class="filter-row" data-filter="titolo 3: entrate extratributarie 30400 tipologia 400: altre entrate da redditi di capitale">
+<th scope="row">30400</th>
+<td>Tipologia 400: Altre entrate da redditi di capitale</td>
+<td>0,00%</td><td>0,00%</td><td>0,00%</td><td>0,00%</td><td>0,00%</td><td>100,00%</td>
+</tr>
+<tr class="filter-row" data-filter="titolo 3: entrate extratributarie 30500 tipologia 500: rimborsi e altre entrate correnti">
+<th scope="row">30500</th>
+<td>Tipologia 500: Rimborsi e altre entrate correnti</td>
+<td>0,30%</td><td>0,11%</td><td>0,09%</td><td>0,47%</td><td>100,00%</td><td>97,04%</td>
+</tr>
+<tr class="filter-row total-row" data-filter="titolo 3: entrate extratributarie 30000 totale titolo 3 : entrate extratributarie">
+<th scope="row">30000</th>
+<td>Totale titolo 3 : Entrate extratributarie</td>
+<td>1,63%</td><td>1,52%</td><td>1,56%</td><td>2,27%</td><td>72,99%</td><td>92,33%</td>
+</tr>
+<tr class="filter-row" data-filter="titolo 3: entrate extratributarie tittolo 4 : entrate in conto capitale">
+<th scope="row">TITTOLO 4 :</th>
+<td>Entrate in conto capitale</td>
+<td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td>
+</tr>
+<tr class="filter-row" data-filter="titolo 3: entrate extratributarie 40100 tipologia 100: tributi in conto capitale">
+<th scope="row">40100</th>
+<td>Tipologia 100: Tributi in conto capitale</td>
+<td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td>
+</tr>
+<tr class="filter-row" data-filter="titolo 3: entrate extratributarie 40200 tipologia 200: contributi agli investimenti">
+<th scope="row">40200</th>
+<td>Tipologia 200: Contributi agli investimenti</td>
+<td>7,89%</td><td>3,60%</td><td>0,23%</td><td>8,42%</td><td>49,14%</td><td>72,14%</td>
+</tr>
+<tr class="filter-row" data-filter="titolo 3: entrate extratributarie 40300 tipologia 300: altri trasferimenti in conto capitale">
+<th scope="row">40300</th>
+<td>Tipologia 300: Altri trasferimenti in conto capitale</td>
+<td>0,00%</td><td>0,00%</td><td>0,00%</td><td>0,03%</td><td>0,00%</td><td>100,00%</td>
+</tr>
+<tr class="filter-row" data-filter="titolo 3: entrate extratributarie 40400 tipologia 400: entrate da alienazione di beni materiali e immateriali">
+<th scope="row">40400</th>
+<td>Tipologia 400: Entrate da alienazione di beni materiali e immateriali</td>
+<td>0,00%</td><td>0,00%</td><td>0,00%</td><td>0,01%</td><td>100,00%</td><td>100,00%</td>
+</tr>
+<tr class="filter-row" data-filter="titolo 3: entrate extratributarie 40500 tipologia 500: altre entrate in conto capitale">
+<th scope="row">40500</th>
+<td>Tipologia 500: Altre entrate in conto capitale</td>
+<td>0,00%</td><td>0,00%</td><td>0,00%</td><td>0,16%</td><td>100,00%</td><td>67,14%</td>
+</tr>
+<tr class="filter-row total-row" data-filter="titolo 3: entrate extratributarie 40000 totale titolo 4: entrate in conto capitale">
+<th scope="row">40000</th>
+<td>Totale TITOLO 4: Entrate in conto capitale</td>
+<td>7,89%</td><td>3,60%</td><td>0,23%</td><td>8,61%</td><td>62,29%</td><td>84,82%</td>
+</tr>
+<tr class="title-row"><th colspan="8" scope="rowgroup">TITOLO 5: Entrate da riduzione di attività finanziarie</th></tr>
+<tr class="filter-row" data-filter="titolo 5: entrate da riduzione di attività finanziarie 50100 tipologia 100: alienazione di attività finanziarie">
+<th scope="row">50100</th>
+<td>Tipologia 100: Alienazione di attività finanziarie</td>
+<td>0,00%</td><td>0,00%</td><td>0,00%</td><td>0,01%</td><td>0,00%</td><td>100,00%</td>
+</tr>
+<tr class="filter-row" data-filter="titolo 5: entrate da riduzione di attività finanziarie 50200 tipologia 200: riscossione crediti di breve termine">
+<th scope="row">50200</th>
+<td>Tipologia 200: Riscossione crediti di breve termine</td>
+<td>0,00%</td><td>0,00%</td><td>0,00%</td><td>0,00%</td><td>100,00%</td><td>100,00%</td>
+</tr>
+<tr class="filter-row" data-filter="titolo 5: entrate da riduzione di attività finanziarie 50300 tipologia 300: riscossione crediti di medio-lungo termine">
+<th scope="row">50300</th>
+<td>Tipologia 300: Riscossione crediti di medio-lungo termine</td>
+<td>0,00%</td><td>0,00%</td><td>0,00%</td><td>0,00%</td><td>100,00%</td><td>0,00%</td>
+</tr>
+<tr class="filter-row" data-filter="titolo 5: entrate da riduzione di attività finanziarie 50400 tipologia 400: altre entrate per riduzione di attività finanziarie">
+<th scope="row">50400</th>
+<td>Tipologia 400: Altre entrate per riduzione di attività finanziarie</td>
+<td>32,10%</td><td>33,61%</td><td>34,87%</td><td>29,66%</td><td>86,57%</td><td>104,27%</td>
+</tr>
+<tr class="filter-row total-row" data-filter="titolo 5: entrate da riduzione di attività finanziarie 50000 totale titolo 5: entrate da riduzione di attività finanziarie">
+<th scope="row">50000</th>
+<td>Totale TITOLO 5: Entrate da riduzione di attività finanziarie</td>
+<td>32,10%</td><td>33,61%</td><td>34,87%</td><td>29,67%</td><td>71,64%</td><td>76,07%</td>
+</tr>
+<tr class="title-row"><th colspan="8" scope="rowgroup">TITOLO 6: Accensione prestiti</th></tr>
+<tr class="filter-row" data-filter="titolo 6: accensione prestiti 60100 tipologia 100: emissione di titoli obbligazionari">
+<th scope="row">60100</th>
+<td>Tipologia 100: Emissione di titoli obbligazionari</td>
+<td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td>
+</tr>
+<tr class="filter-row" data-filter="titolo 6: accensione prestiti 60200 tipologia 200: accensione prestiti a breve termine">
+<th scope="row">60200</th>
+<td>Tipologia 200: Accensione prestiti a breve termine</td>
+<td>0,00%</td><td>0,00%</td><td>0,00%</td><td>0,00%</td><td>0,00%</td><td>0,00%</td>
+</tr>
+<tr class="filter-row" data-filter="titolo 6: accensione prestiti 60300 tipologia 300: accensione mutui e altri finanziamenti a medio lungo termine">
+<th scope="row">60300</th>
+<td>Tipologia 300: Accensione mutui e altri finanziamenti a medio lungo termine</td>
+<td>0,38%</td><td>0,00%</td><td>0,00%</td><td>0,52%</td><td>100,00%</td><td>0,00%</td>
+</tr>
+<tr class="filter-row" data-filter="titolo 6: accensione prestiti 60400 tipologia 400: altre forme di indebitamento">
+<th scope="row">60400</th>
+<td>Tipologia 400: Altre forme di indebitamento</td>
+<td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td>
+</tr>
+<tr class="filter-row total-row" data-filter="titolo 6: accensione prestiti 60000 totale titolo 6: accensione prestiti">
+<th scope="row">60000</th>
+<td>Totale TITOLO 6: Accensione prestiti</td>
+<td>0,38%</td><td>0,00%</td><td>0,00%</td><td>0,52%</td><td>50,00%</td><td>0,00%</td>
+</tr>
+<tr class="title-row"><th colspan="8" scope="rowgroup">TITOLO 7: Anticipazioni da istituto tesoriere/cassiere</th></tr>
+<tr class="filter-row" data-filter="titolo 7: anticipazioni da istituto tesoriere/cassiere 70100 tipologia 100: anticipazioni da istituto tesoriere/cassiere">
+<th scope="row">70100</th>
+<td>Tipologia 100: Anticipazioni da istituto tesoriere/cassiere</td>
+<td>2,63%</td><td>2,85%</td><td>2,95%</td><td>0,00%</td><td>100,00%</td><td>0,00%</td>
+</tr>
+<tr class="filter-row total-row" data-filter="titolo 7: anticipazioni da istituto tesoriere/cassiere 70000 totale titolo 7: anticipazioni da istituto tesoriere/cassiere">
+<th scope="row">70000</th>
+<td>Totale TITOLO 7: Anticipazioni da istituto tesoriere/cassiere</td>
+<td>2,63%</td><td>2,85%</td><td>2,95%</td><td>0,00%</td><td>100,00%</td><td>0,00%</td>
+</tr>
+<tr class="title-row"><th colspan="8" scope="rowgroup">TITOLO 9: Entrate per conto terzi e partite di giro</th></tr>
+<tr class="filter-row" data-filter="titolo 9: entrate per conto terzi e partite di giro 90100 tipologia 100: entrate per partite di giro">
+<th scope="row">90100</th>
+<td>Tipologia 100: Entrate per partite di giro</td>
+<td>12,49%</td><td>13,55%</td><td>14,06%</td><td>6,05%</td><td>83,16%</td><td>108,14%</td>
+</tr>
+<tr class="filter-row" data-filter="titolo 9: entrate per conto terzi e partite di giro 90200 tipologia 200: entrate per conto terzi">
+<th scope="row">90200</th>
+<td>Tipologia 200: Entrate per conto terzi</td>
+<td>0,01%</td><td>0,01%</td><td>0,01%</td><td>0,01%</td><td>100,00%</td><td>100,10%</td>
+</tr>
+<tr class="filter-row total-row" data-filter="titolo 9: entrate per conto terzi e partite di giro 90000 totale titolo 9: entrate per conto terzi e partite di giro">
+<th scope="row">90000</th>
+<td>Totale TITOLO 9: Entrate per conto terzi e partite di giro</td>
+<td>12,50%</td><td>13,56%</td><td>14,07%</td><td>6,06%</td><td>91,58%</td><td>104,12%</td>
+</tr>
+<tr class="filter-row grand-total-row" data-filter="titolo 9: entrate per conto terzi e partite di giro totale entrate totale entrate">
+<th scope="row">TOTALE ENTRATE</th>
+<td>Totale entrate</td>
+<td>100,00%</td><td>100,00%</td><td>100,00%</td><td>100,00%</td><td>78,86%</td><td>66,66%</td>
+</tr>
+</tbody></table></div>
+</section>
+<section class="panel" id="allegato-1c">
+<h2>Allegato 1-c — Spese per missioni e programmi</h2>
+<p class="muted">Per rendere più leggibile l’allegato più esteso, i dati sono organizzati per missione. Ogni riquadro contiene i programmi di spesa e la relativa riga di totale missione.</p>
+<div class="explorer-panel" id="explorer-1c">
+<h3>Indice rapido dell’allegato 1-c</h3>
+<p class="muted">L’allegato delle spese è il più esteso. Qui trovi un indice per missione e una sintesi dei totali missione 2026, così da entrare subito nella sezione rilevante senza scorrere l’intero allegato.</p>
+<div class="summary-strip" id="summary-1c"></div>
+<div class="mission-index" id="mission-index"></div>
+</div>
+<div class="search-row">
+<label for="search-1c">Cerca missione o programma</label>
+<input id="search-1c" placeholder="Esempio: tutela della salute, trasporti, entrate tributarie, turismo" type="search"/>
+</div>
+<div aria-label="Controlli delle missioni" class="mission-controls">
+<button id="open-all" type="button">Apri tutte le missioni</button>
+<button id="close-all" type="button">Chiudi tutte le missioni</button>
+</div>
+<details class="mission-card filter-card" data-filter="missione 01 servizi istituzionali, generali e di gestione 12 programmi 01 organi istituzionali 0,24% 0,00% 100,00% 0,25% 0,00% 0,26% 0,00% 0,30% 0,73% 94,53% 02 segreteria generale 0,01% 0,00% 100,00% 0,01% 0,00% 0,01% 0,00% 0,01% 0,10% 99,88% 03 gestione economica, finanziaria, programmazione, provveditorato 5,54% 0,00% 55,08% 6,05% 0,00% 6,28% 0,00% 3,23% 0,56% 97,54% 04 gestione delle entrate tributarie e servizi fiscali 0,11% 0,00% 100,00% 0,12% 0,00% 0,12% 0,00% 0,31% 3,85% 58,94% 05 gestione dei beni demaniali e patrimoniali 0,08% 0,00% 100,00% 0,09% 0,00% 0,09% 0,00% 0,11% 1,15% 88,40% 06 ufficio tecnico 0,05% 0,00% 100,00% 0,05% 0,00% 0,05% 0,00% 0,06% 1,03% 77,68% 07 elezioni e consultazioni popolari - anagrafe e stato civile 0,02% 0,00% 100,00% 0,00% 0,00% 0,00% 0,00% 0,00% 0,00% 17,45% 08 statistica e sistemi informativi 0,10% 7,59% 100,00% 0,13% 0,00% 0,08% 0,00% 0,10% 2,01% 84,49% 09 assistenza tecnico-amministrativa agli enti locali 0,01% 0,00% 100,00% 0,01% 0,00% 0,01% 0,00% 0,01% 0,26% 89,14% 10 risorse umane 0,22% 0,00% 100,00% 0,17% 0,00% 0,15% 0,00% 0,18% 0,69% 86,13% 11 altri servizi generali 0,04% 0,00% 100,00% 0,04% 0,00% 0,04% 0,00% 0,05% 0,36% 83,67% 12 politica regionale unitaria per i servizi istituzionali, generali e di gestione 0,18% 0,00% 100,00% 0,07% 0,00% 0,00% 0,00% 0,17% 0,46% 47,97% tot totale missione 01 servizi istituzionali, generali e di gestione 6,62% 7,59% 96,26% 6,99% 0,00% 7,09% 0,00% 4,53% 11,21% 77,15%" open="">
+<summary><span>Missione 01 Servizi istituzionali, generali e di gestione</span><span class="count">12 programmi</span></summary>
+<div class="table-wrap"><table class="data-table mission-table">
+<caption>Missione 01 Servizi istituzionali, generali e di gestione</caption>
+<thead>
+<tr>
+<th rowspan="2" scope="col">Codice</th>
+<th rowspan="2" scope="col">Programma</th>
+<th colspan="3" scope="colgroup">Esercizio 2026</th>
+<th colspan="2" scope="colgroup">Esercizio 2027</th>
+<th colspan="2" scope="colgroup">Esercizio 2028</th>
+<th colspan="3" scope="colgroup">Media rendiconti precedenti</th>
+</tr>
+<tr>
+<th scope="col">Incidenza</th>
+<th scope="col">FPV</th>
+<th scope="col">Capacità pagamento</th>
+<th scope="col">Incidenza</th>
+<th scope="col">FPV</th>
+<th scope="col">Incidenza</th>
+<th scope="col">FPV</th>
+<th scope="col">Incidenza</th>
+<th scope="col">FPV</th>
+<th scope="col">Capacità pagamento</th>
+</tr>
+</thead>
+<tbody>
+<tr class="">
+<th scope="row">01</th>
+<td>Organi istituzionali</td>
+<td>0,24%</td><td>0,00%</td><td>100,00%</td><td>0,25%</td><td>0,00%</td><td>0,26%</td><td>0,00%</td><td>0,30%</td><td>0,73%</td><td>94,53%</td>
+</tr>
+<tr class="">
+<th scope="row">02</th>
+<td>Segreteria generale</td>
+<td>0,01%</td><td>0,00%</td><td>100,00%</td><td>0,01%</td><td>0,00%</td><td>0,01%</td><td>0,00%</td><td>0,01%</td><td>0,10%</td><td>99,88%</td>
+</tr>
+<tr class="">
+<th scope="row">03</th>
+<td>Gestione economica, finanziaria,<br/>programmazione, provveditorato</td>
+<td>5,54%</td><td>0,00%</td><td>55,08%</td><td>6,05%</td><td>0,00%</td><td>6,28%</td><td>0,00%</td><td>3,23%</td><td>0,56%</td><td>97,54%</td>
+</tr>
+<tr class="">
+<th scope="row">04</th>
+<td>Gestione delle entrate tributarie e<br/>servizi fiscali</td>
+<td>0,11%</td><td>0,00%</td><td>100,00%</td><td>0,12%</td><td>0,00%</td><td>0,12%</td><td>0,00%</td><td>0,31%</td><td>3,85%</td><td>58,94%</td>
+</tr>
+<tr class="">
+<th scope="row">05</th>
+<td>Gestione dei beni demaniali e<br/>patrimoniali</td>
+<td>0,08%</td><td>0,00%</td><td>100,00%</td><td>0,09%</td><td>0,00%</td><td>0,09%</td><td>0,00%</td><td>0,11%</td><td>1,15%</td><td>88,40%</td>
+</tr>
+<tr class="">
+<th scope="row">06</th>
+<td>Ufficio tecnico</td>
+<td>0,05%</td><td>0,00%</td><td>100,00%</td><td>0,05%</td><td>0,00%</td><td>0,05%</td><td>0,00%</td><td>0,06%</td><td>1,03%</td><td>77,68%</td>
+</tr>
+<tr class="">
+<th scope="row">07</th>
+<td>Elezioni e consultazioni popolari -<br/>Anagrafe e stato civile</td>
+<td>0,02%</td><td>0,00%</td><td>100,00%</td><td>0,00%</td><td>0,00%</td><td>0,00%</td><td>0,00%</td><td>0,00%</td><td>0,00%</td><td>17,45%</td>
+</tr>
+<tr class="">
+<th scope="row">08</th>
+<td>Statistica e sistemi informativi</td>
+<td>0,10%</td><td>7,59%</td><td>100,00%</td><td>0,13%</td><td>0,00%</td><td>0,08%</td><td>0,00%</td><td>0,10%</td><td>2,01%</td><td>84,49%</td>
+</tr>
+<tr class="">
+<th scope="row">09</th>
+<td>Assistenza tecnico-amministrativa<br/>agli enti locali</td>
+<td>0,01%</td><td>0,00%</td><td>100,00%</td><td>0,01%</td><td>0,00%</td><td>0,01%</td><td>0,00%</td><td>0,01%</td><td>0,26%</td><td>89,14%</td>
+</tr>
+<tr class="">
+<th scope="row">10</th>
+<td>Risorse umane</td>
+<td>0,22%</td><td>0,00%</td><td>100,00%</td><td>0,17%</td><td>0,00%</td><td>0,15%</td><td>0,00%</td><td>0,18%</td><td>0,69%</td><td>86,13%</td>
+</tr>
+<tr class="">
+<th scope="row">11</th>
+<td>Altri servizi generali</td>
+<td>0,04%</td><td>0,00%</td><td>100,00%</td><td>0,04%</td><td>0,00%</td><td>0,04%</td><td>0,00%</td><td>0,05%</td><td>0,36%</td><td>83,67%</td>
+</tr>
+<tr class="">
+<th scope="row">12</th>
+<td>Politica regionale unitaria per i<br/>servizi istituzionali, generali e di<br/>gestione</td>
+<td>0,18%</td><td>0,00%</td><td>100,00%</td><td>0,07%</td><td>0,00%</td><td>0,00%</td><td>0,00%</td><td>0,17%</td><td>0,46%</td><td>47,97%</td>
+</tr><tr class="total-row"><th scope="row">TOT</th><td>Totale Missione 01 Servizi istituzionali, generali e di gestione</td><td>6,62%</td><td>7,59%</td><td>96,26%</td><td>6,99%</td><td>0,00%</td><td>7,09%</td><td>0,00%</td><td>4,53%</td><td>11,21%</td><td>77,15%</td></tr>
+</tbody></table></div></details>
+<details class="mission-card filter-card" data-filter="missione 02 giustizia 3 programmi 01 uffici giudiziari 0,00% 0,00% 100,00% 0,00% 0,00% 0,00% 0,00% 0,00% 0,00% 95,99% 02 casa circondariale e altri servizi 0,00% 0,00% 0,00% 0,00% 0,00% 0,00% 0,00% 0,00% 0,00% 0,00% 03 politica regionale unitaria per la giustizia 0,00% 0,00% 0,00% 0,00% 0,00% 0,00% 0,00% 0,00% 0,00% 0,00% tot totale missione 02 giustizia 0,00% 0,00% 33,33% 0,00% 0,00% 0,00% 0,00% 0,00% 0,00% 32,00%">
+<summary><span>Missione 02 Giustizia</span><span class="count">3 programmi</span></summary>
+<div class="table-wrap"><table class="data-table mission-table">
+<caption>Missione 02 Giustizia</caption>
+<thead>
+<tr>
+<th rowspan="2" scope="col">Codice</th>
+<th rowspan="2" scope="col">Programma</th>
+<th colspan="3" scope="colgroup">Esercizio 2026</th>
+<th colspan="2" scope="colgroup">Esercizio 2027</th>
+<th colspan="2" scope="colgroup">Esercizio 2028</th>
+<th colspan="3" scope="colgroup">Media rendiconti precedenti</th>
+</tr>
+<tr>
+<th scope="col">Incidenza</th>
+<th scope="col">FPV</th>
+<th scope="col">Capacità pagamento</th>
+<th scope="col">Incidenza</th>
+<th scope="col">FPV</th>
+<th scope="col">Incidenza</th>
+<th scope="col">FPV</th>
+<th scope="col">Incidenza</th>
+<th scope="col">FPV</th>
+<th scope="col">Capacità pagamento</th>
+</tr>
+</thead>
+<tbody>
+<tr class="">
+<th scope="row">01</th>
+<td>Uffici giudiziari</td>
+<td>0,00%</td><td>0,00%</td><td>100,00%</td><td>0,00%</td><td>0,00%</td><td>0,00%</td><td>0,00%</td><td>0,00%</td><td>0,00%</td><td>95,99%</td>
+</tr>
+<tr class="">
+<th scope="row">02</th>
+<td>Casa circondariale e altri servizi</td>
+<td>0,00%</td><td>0,00%</td><td>0,00%</td><td>0,00%</td><td>0,00%</td><td>0,00%</td><td>0,00%</td><td>0,00%</td><td>0,00%</td><td>0,00%</td>
+</tr>
+<tr class="">
+<th scope="row">03</th>
+<td>Politica regionale unitaria per la<br/>giustizia</td>
+<td>0,00%</td><td>0,00%</td><td>0,00%</td><td>0,00%</td><td>0,00%</td><td>0,00%</td><td>0,00%</td><td>0,00%</td><td>0,00%</td><td>0,00%</td>
+</tr><tr class="total-row"><th scope="row">TOT</th><td>Totale Missione 02 Giustizia</td><td>0,00%</td><td>0,00%</td><td>33,33%</td><td>0,00%</td><td>0,00%</td><td>0,00%</td><td>0,00%</td><td>0,00%</td><td>0,00%</td><td>32,00%</td></tr>
+</tbody></table></div></details>
+<details class="mission-card filter-card" data-filter="missione 03 ordine pubblico e sicurezza 3 programmi 01 polizia locale e amministrativa 0,00% 0,00% 100,00% 0,00% 0,00% 0,00% 0,00% 0,00% 0,03% 81,64% 02 sistema integrato di sicurezza urbana 0,01% 0,00% 100,00% 0,01% 0,00% 0,00% 0,00% 0,02% 0,58% 66,28% 03 politica regionale unitaria per la giustizia 0,03% 7,24% 100,00% 0,02% 0,00% 0,00% 0,00% 0,01% 0,15% 54,20% tot totale missione 03 ordine pubblico e sicurezza 0,04% 7,24% 100,00% 0,04% 0,00% 0,01% 0,00% 0,04% 0,76% 67,37%">
+<summary><span>Missione 03 Ordine pubblico e sicurezza</span><span class="count">3 programmi</span></summary>
+<div class="table-wrap"><table class="data-table mission-table">
+<caption>Missione 03 Ordine pubblico e sicurezza</caption>
+<thead>
+<tr>
+<th rowspan="2" scope="col">Codice</th>
+<th rowspan="2" scope="col">Programma</th>
+<th colspan="3" scope="colgroup">Esercizio 2026</th>
+<th colspan="2" scope="colgroup">Esercizio 2027</th>
+<th colspan="2" scope="colgroup">Esercizio 2028</th>
+<th colspan="3" scope="colgroup">Media rendiconti precedenti</th>
+</tr>
+<tr>
+<th scope="col">Incidenza</th>
+<th scope="col">FPV</th>
+<th scope="col">Capacità pagamento</th>
+<th scope="col">Incidenza</th>
+<th scope="col">FPV</th>
+<th scope="col">Incidenza</th>
+<th scope="col">FPV</th>
+<th scope="col">Incidenza</th>
+<th scope="col">FPV</th>
+<th scope="col">Capacità pagamento</th>
+</tr>
+</thead>
+<tbody>
+<tr class="">
+<th scope="row">01</th>
+<td>Polizia locale e amministrativa</td>
+<td>0,00%</td><td>0,00%</td><td>100,00%</td><td>0,00%</td><td>0,00%</td><td>0,00%</td><td>0,00%</td><td>0,00%</td><td>0,03%</td><td>81,64%</td>
+</tr>
+<tr class="">
+<th scope="row">02</th>
+<td>Sistema integrato di sicurezza<br/>urbana</td>
+<td>0,01%</td><td>0,00%</td><td>100,00%</td><td>0,01%</td><td>0,00%</td><td>0,00%</td><td>0,00%</td><td>0,02%</td><td>0,58%</td><td>66,28%</td>
+</tr>
+<tr class="">
+<th scope="row">03</th>
+<td>Politica regionale unitaria per la<br/>giustizia</td>
+<td>0,03%</td><td>7,24%</td><td>100,00%</td><td>0,02%</td><td>0,00%</td><td>0,00%</td><td>0,00%</td><td>0,01%</td><td>0,15%</td><td>54,20%</td>
+</tr>
+<tr class="total-row">
+<th scope="row">TOT</th>
+<td>TOTALE MISSIONE 03 Ordine pubblico e sicurezza</td>
+<td>0,04%</td><td>7,24%</td><td>100,00%</td><td>0,04%</td><td>0,00%</td><td>0,01%</td><td>0,00%</td><td>0,04%</td><td>0,76%</td><td>67,37%</td>
+</tr>
+</tbody></table></div></details>
+<details class="mission-card filter-card" data-filter="missione 04 istruzione e diritto allo studio 8 programmi 01 istruzione prescolastica 0,00% 0,00% 100,00% 0,00% 0,00% 0,00% 0,00% 0,00% 0,00% 0,00% 02 altri ordini di istruzione non universitaria 0,09% 0,00% 100,00% 0,09% 0,00% 0,09% 0,00% 0,10% 0,05% 63,21% 03 edilizia scolastica 0,01% 0,00% 100,00% 0,01% 0,00% 0,01% 0,00% 0,01% 0,11% 18,24% 04 istruzione universitaria 0,12% 0,00% 100,00% 0,13% 0,00% 0,16% 0,00% 0,19% 0,02% 66,84% 05 istruzione tecnica superiore 0,00% 0,00% 100,00% 0,00% 0,00% 0,00% 0,00% 0,01% 0,36% 55,82% 06 servizi ausiliari all’istruzione 0,07% 0,00% 100,00% 0,03% 0,00% 0,03% 0,00% 0,10% 1,78% 68,21% 07 diritto allo studio 0,01% 0,00% 100,00% 0,00% 0,00% 0,00% 0,00% 0,01% 0,13% 77,09% 08 politica regionale unitaria per l'istruzione e il diritto allo studio 0,24% 0,00% 84,10% 0,12% 0,00% 0,00% 0,00% 0,04% 0,00% 35,73% tot totale missione 04 istruzione e diritto allo studio 0,54% 0,00% 98,01% 0,39% 0,00% 0,30% 0,00% 0,46% 2,45% 48,14%">
+<summary><span>Missione 04 Istruzione e diritto allo studio</span><span class="count">8 programmi</span></summary>
+<div class="table-wrap"><table class="data-table mission-table">
+<caption>Missione 04 Istruzione e diritto allo studio</caption>
+<thead>
+<tr>
+<th rowspan="2" scope="col">Codice</th>
+<th rowspan="2" scope="col">Programma</th>
+<th colspan="3" scope="colgroup">Esercizio 2026</th>
+<th colspan="2" scope="colgroup">Esercizio 2027</th>
+<th colspan="2" scope="colgroup">Esercizio 2028</th>
+<th colspan="3" scope="colgroup">Media rendiconti precedenti</th>
+</tr>
+<tr>
+<th scope="col">Incidenza</th>
+<th scope="col">FPV</th>
+<th scope="col">Capacità pagamento</th>
+<th scope="col">Incidenza</th>
+<th scope="col">FPV</th>
+<th scope="col">Incidenza</th>
+<th scope="col">FPV</th>
+<th scope="col">Incidenza</th>
+<th scope="col">FPV</th>
+<th scope="col">Capacità pagamento</th>
+</tr>
+</thead>
+<tbody>
+<tr><th scope="row">01</th><td>Istruzione prescolastica</td><td>0,00%</td><td>0,00%</td><td>100,00%</td><td>0,00%</td><td>0,00%</td><td>0,00%</td><td>0,00%</td><td>0,00%</td><td>0,00%</td><td>0,00%</td></tr><tr class="">
+<th scope="row">02</th>
+<td>Altri ordini di istruzione non<br/>universitaria</td>
+<td>0,09%</td><td>0,00%</td><td>100,00%</td><td>0,09%</td><td>0,00%</td><td>0,09%</td><td>0,00%</td><td>0,10%</td><td>0,05%</td><td>63,21%</td>
+</tr>
+<tr class="">
+<th scope="row">03</th>
+<td>Edilizia scolastica</td>
+<td>0,01%</td><td>0,00%</td><td>100,00%</td><td>0,01%</td><td>0,00%</td><td>0,01%</td><td>0,00%</td><td>0,01%</td><td>0,11%</td><td>18,24%</td>
+</tr>
+<tr class="">
+<th scope="row">04</th>
+<td>Istruzione universitaria</td>
+<td>0,12%</td><td>0,00%</td><td>100,00%</td><td>0,13%</td><td>0,00%</td><td>0,16%</td><td>0,00%</td><td>0,19%</td><td>0,02%</td><td>66,84%</td>
+</tr>
+<tr class="">
+<th scope="row">05</th>
+<td>Istruzione tecnica superiore</td>
+<td>0,00%</td><td>0,00%</td><td>100,00%</td><td>0,00%</td><td>0,00%</td><td>0,00%</td><td>0,00%</td><td>0,01%</td><td>0,36%</td><td>55,82%</td>
+</tr>
+<tr class="">
+<th scope="row">06</th>
+<td>Servizi ausiliari all’istruzione</td>
+<td>0,07%</td><td>0,00%</td><td>100,00%</td><td>0,03%</td><td>0,00%</td><td>0,03%</td><td>0,00%</td><td>0,10%</td><td>1,78%</td><td>68,21%</td>
+</tr>
+<tr class="">
+<th scope="row">07</th>
+<td>Diritto allo studio</td>
+<td>0,01%</td><td>0,00%</td><td>100,00%</td><td>0,00%</td><td>0,00%</td><td>0,00%</td><td>0,00%</td><td>0,01%</td><td>0,13%</td><td>77,09%</td>
+</tr>
+<tr class="">
+<th scope="row">08</th>
+<td>Politica regionale unitaria per<br/>l'istruzione e il diritto allo studio</td>
+<td>0,24%</td><td>0,00%</td><td>84,10%</td><td>0,12%</td><td>0,00%</td><td>0,00%</td><td>0,00%</td><td>0,04%</td><td>0,00%</td><td>35,73%</td>
+</tr>
+<tr class="total-row">
+<th scope="row">TOT</th>
+<td>TOTALE MISSIONE 04 Istruzione e diritto allo studio</td>
+<td>0,54%</td><td>0,00%</td><td>98,01%</td><td>0,39%</td><td>0,00%</td><td>0,30%</td><td>0,00%</td><td>0,46%</td><td>2,45%</td><td>48,14%</td>
+</tr>
+</tbody></table></div></details>
+<details class="mission-card filter-card" data-filter="missione 05 tutela e valorizzazione dei beni e delle attività culturali 3 programmi 01 valorizzazione dei beni di interesse storico 0,02% 0,00% 100,00% 0,00% 0,00% 0,00% 0,00% 0,02% 0,12% 11,15% 02 attività culturali e interventi diversi nel settore culturale 0,16% 0,00% 100,00% 0,05% 0,00% 0,05% 0,00% 0,26% 3,96% 78,01% 03 politica regionale unitaria per la tutela dei beni e delle attività culturali 0,26% 0,00% 100,00% 0,08% 0,00% 0,00% 0,00% 0,14% 0,03% 53,51% tot totale missione 05 tutela e valorizzazione deibeni e attività culturali 0,43% 0,00% 100,00% 0,14% 0,00% 0,05% 0,00% 0,42% 4,12% 47,56%">
+<summary><span>Missione 05 Tutela e valorizzazione dei beni e delle attività culturali</span><span class="count">3 programmi</span></summary>
+<div class="table-wrap"><table class="data-table mission-table">
+<caption>Missione 05 Tutela e valorizzazione dei beni e delle attività culturali</caption>
+<thead>
+<tr>
+<th rowspan="2" scope="col">Codice</th>
+<th rowspan="2" scope="col">Programma</th>
+<th colspan="3" scope="colgroup">Esercizio 2026</th>
+<th colspan="2" scope="colgroup">Esercizio 2027</th>
+<th colspan="2" scope="colgroup">Esercizio 2028</th>
+<th colspan="3" scope="colgroup">Media rendiconti precedenti</th>
+</tr>
+<tr>
+<th scope="col">Incidenza</th>
+<th scope="col">FPV</th>
+<th scope="col">Capacità pagamento</th>
+<th scope="col">Incidenza</th>
+<th scope="col">FPV</th>
+<th scope="col">Incidenza</th>
+<th scope="col">FPV</th>
+<th scope="col">Incidenza</th>
+<th scope="col">FPV</th>
+<th scope="col">Capacità pagamento</th>
+</tr>
+</thead>
+<tbody>
+<tr class="">
+<th scope="row">01</th>
+<td>Valorizzazione dei beni di interesse<br/>storico</td>
+<td>0,02%</td><td>0,00%</td><td>100,00%</td><td>0,00%</td><td>0,00%</td><td>0,00%</td><td>0,00%</td><td>0,02%</td><td>0,12%</td><td>11,15%</td>
+</tr>
+<tr class="">
+<th scope="row">02</th>
+<td>Attività culturali e interventi diversi<br/>nel settore culturale</td>
+<td>0,16%</td><td>0,00%</td><td>100,00%</td><td>0,05%</td><td>0,00%</td><td>0,05%</td><td>0,00%</td><td>0,26%</td><td>3,96%</td><td>78,01%</td>
+</tr>
+<tr class="">
+<th scope="row">03</th>
+<td>Politica regionale unitaria per la<br/>tutela dei beni e delle attività<br/>culturali</td>
+<td>0,26%</td><td>0,00%</td><td>100,00%</td><td>0,08%</td><td>0,00%</td><td>0,00%</td><td>0,00%</td><td>0,14%</td><td>0,03%</td><td>53,51%</td>
+</tr>
+<tr class="total-row">
+<th scope="row">TOT</th>
+<td>Totale Missione 05 Tutela e valorizzazione deibeni e attività culturali</td>
+<td>0,43%</td><td>0,00%</td><td>100,00%</td><td>0,14%</td><td>0,00%</td><td>0,05%</td><td>0,00%</td><td>0,42%</td><td>4,12%</td><td>47,56%</td>
+</tr>
+</tbody></table></div></details>
+<details class="mission-card filter-card" data-filter="missione 06 politiche giovanili sport e tempo libero 3 programmi 01 sport e tempo libero 0,37% 0,00% 100,00% 0,01% 0,00% 0,01% 0,00% 0,02% 0,14% 59,24% 02 giovani 0,02% 0,00% 100,00% 0,01% 0,00% 0,01% 0,00% 0,03% 0,74% 50,02% 03 politica regionale unitaria per i giovani, lo sport e il tempo libero 0,16% 0,00% 100,00% 0,20% 0,00% 0,00% 0,00% 0,08% 0,00% 44,58% tot totale missione 06 politiche giovanili sport e tempo libero 0,56% 0,00% 100,00% 0,22% 0,00% 0,02% 0,00% 0,13% 0,88% 51,28%">
+<summary><span>Missione 06 Politiche giovanili sport e tempo libero</span><span class="count">3 programmi</span></summary>
+<div class="table-wrap"><table class="data-table mission-table">
+<caption>Missione 06 Politiche giovanili sport e tempo libero</caption>
+<thead>
+<tr>
+<th rowspan="2" scope="col">Codice</th>
+<th rowspan="2" scope="col">Programma</th>
+<th colspan="3" scope="colgroup">Esercizio 2026</th>
+<th colspan="2" scope="colgroup">Esercizio 2027</th>
+<th colspan="2" scope="colgroup">Esercizio 2028</th>
+<th colspan="3" scope="colgroup">Media rendiconti precedenti</th>
+</tr>
+<tr>
+<th scope="col">Incidenza</th>
+<th scope="col">FPV</th>
+<th scope="col">Capacità pagamento</th>
+<th scope="col">Incidenza</th>
+<th scope="col">FPV</th>
+<th scope="col">Incidenza</th>
+<th scope="col">FPV</th>
+<th scope="col">Incidenza</th>
+<th scope="col">FPV</th>
+<th scope="col">Capacità pagamento</th>
+</tr>
+</thead>
+<tbody>
+<tr class="">
+<th scope="row">01</th>
+<td>Sport e tempo libero</td>
+<td>0,37%</td><td>0,00%</td><td>100,00%</td><td>0,01%</td><td>0,00%</td><td>0,01%</td><td>0,00%</td><td>0,02%</td><td>0,14%</td><td>59,24%</td>
+</tr>
+<tr class="">
+<th scope="row">02</th>
+<td>Giovani</td>
+<td>0,02%</td><td>0,00%</td><td>100,00%</td><td>0,01%</td><td>0,00%</td><td>0,01%</td><td>0,00%</td><td>0,03%</td><td>0,74%</td><td>50,02%</td>
+</tr>
+<tr class="">
+<th scope="row">03</th>
+<td>Politica regionale unitaria per i<br/>giovani, lo sport e il tempo libero</td>
+<td>0,16%</td><td>0,00%</td><td>100,00%</td><td>0,20%</td><td>0,00%</td><td>0,00%</td><td>0,00%</td><td>0,08%</td><td>0,00%</td><td>44,58%</td>
+</tr>
+<tr class="total-row">
+<th scope="row">TOT</th>
+<td>Totale Missione 06 Politiche giovanili sport e tempo libero</td>
+<td>0,56%</td><td>0,00%</td><td>100,00%</td><td>0,22%</td><td>0,00%</td><td>0,02%</td><td>0,00%</td><td>0,13%</td><td>0,88%</td><td>51,28%</td>
+</tr>
+</tbody></table></div></details>
+<details class="mission-card filter-card" data-filter="missione 07 turismo 2 programmi 01 sviluppo e la valorizzazione del turismo 0,03% 0,00% 100,00% 0,04% 0,00% 0,04% 0,00% 0,08% 1,51% 43,18% 02 politica regionale unitaria per il turismo 0,04% 0,00% 100,00% 0,03% 0,00% 0,00% 0,00% 0,08% 0,04% 28,55% tot totale missione 07 turismo 0,07% 0,00% 100,00% 0,07% 0,00% 0,04% 0,00% 0,16% 1,55% 35,86%">
+<summary><span>Missione 07 Turismo</span><span class="count">2 programmi</span></summary>
+<div class="table-wrap"><table class="data-table mission-table">
+<caption>Missione 07 Turismo</caption>
+<thead>
+<tr>
+<th rowspan="2" scope="col">Codice</th>
+<th rowspan="2" scope="col">Programma</th>
+<th colspan="3" scope="colgroup">Esercizio 2026</th>
+<th colspan="2" scope="colgroup">Esercizio 2027</th>
+<th colspan="2" scope="colgroup">Esercizio 2028</th>
+<th colspan="3" scope="colgroup">Media rendiconti precedenti</th>
+</tr>
+<tr>
+<th scope="col">Incidenza</th>
+<th scope="col">FPV</th>
+<th scope="col">Capacità pagamento</th>
+<th scope="col">Incidenza</th>
+<th scope="col">FPV</th>
+<th scope="col">Incidenza</th>
+<th scope="col">FPV</th>
+<th scope="col">Incidenza</th>
+<th scope="col">FPV</th>
+<th scope="col">Capacità pagamento</th>
+</tr>
+</thead>
+<tbody>
+<tr class="">
+<th scope="row">01</th>
+<td>Sviluppo e la valorizzazione del<br/>turismo</td>
+<td>0,03%</td><td>0,00%</td><td>100,00%</td><td>0,04%</td><td>0,00%</td><td>0,04%</td><td>0,00%</td><td>0,08%</td><td>1,51%</td><td>43,18%</td>
+</tr>
+<tr class="">
+<th scope="row">02</th>
+<td>Politica regionale unitaria per il<br/>turismo</td>
+<td>0,04%</td><td>0,00%</td><td>100,00%</td><td>0,03%</td><td>0,00%</td><td>0,00%</td><td>0,00%</td><td>0,08%</td><td>0,04%</td><td>28,55%</td>
+</tr>
+<tr class="total-row">
+<th scope="row">TOT</th>
+<td>Totale Missione 07 Turismo</td>
+<td>0,07%</td><td>0,00%</td><td>100,00%</td><td>0,07%</td><td>0,00%</td><td>0,04%</td><td>0,00%</td><td>0,16%</td><td>1,55%</td><td>35,86%</td>
+</tr>
+</tbody></table></div></details>
+<details class="mission-card filter-card" data-filter="missione 08 assetto del territorio ed edilizia abitativa 3 programmi 01 urbanistica e assetto del territorio 0,32% 0,00% 95,88% 0,11% 0,00% 0,11% 0,00% 0,34% 8,64% 49,32% 02 edilizia residenziale pubblica e locale e piani di edilizia economico- popolare 0,28% 0,00% 83,64% 0,09% 0,00% 0,07% 0,00% 0,32% 4,18% 55,35% 03 politica regionale unitaria per l'assetto del territorio e l'edilizia abitativa 1,24% 0,00% 72,35% 0,86% 0,00% 0,00% 0,00% 0,20% 0,57% 26,81% tot totale missione 08 assetto del territorio ed edilizia abitativa 1,83% 0,00% 83,96% 1,06% 0,00% 0,18% 0,00% 0,87% 13,39% 43,82%">
+<summary><span>Missione 08 Assetto del territorio ed edilizia abitativa</span><span class="count">3 programmi</span></summary>
+<div class="table-wrap"><table class="data-table mission-table">
+<caption>Missione 08 Assetto del territorio ed edilizia abitativa</caption>
+<thead>
+<tr>
+<th rowspan="2" scope="col">Codice</th>
+<th rowspan="2" scope="col">Programma</th>
+<th colspan="3" scope="colgroup">Esercizio 2026</th>
+<th colspan="2" scope="colgroup">Esercizio 2027</th>
+<th colspan="2" scope="colgroup">Esercizio 2028</th>
+<th colspan="3" scope="colgroup">Media rendiconti precedenti</th>
+</tr>
+<tr>
+<th scope="col">Incidenza</th>
+<th scope="col">FPV</th>
+<th scope="col">Capacità pagamento</th>
+<th scope="col">Incidenza</th>
+<th scope="col">FPV</th>
+<th scope="col">Incidenza</th>
+<th scope="col">FPV</th>
+<th scope="col">Incidenza</th>
+<th scope="col">FPV</th>
+<th scope="col">Capacità pagamento</th>
+</tr>
+</thead>
+<tbody>
+<tr class="">
+<th scope="row">01</th>
+<td>Urbanistica e assetto del territorio</td>
+<td>0,32%</td><td>0,00%</td><td>95,88%</td><td>0,11%</td><td>0,00%</td><td>0,11%</td><td>0,00%</td><td>0,34%</td><td>8,64%</td><td>49,32%</td>
+</tr>
+<tr class="">
+<th scope="row">02</th>
+<td>Edilizia residenziale pubblica e<br/>locale e piani di edilizia economico-<br/>popolare</td>
+<td>0,28%</td><td>0,00%</td><td>83,64%</td><td>0,09%</td><td>0,00%</td><td>0,07%</td><td>0,00%</td><td>0,32%</td><td>4,18%</td><td>55,35%</td>
+</tr>
+<tr class="">
+<th scope="row">03</th>
+<td>Politica regionale unitaria per<br/>l'assetto del territorio e l'edilizia<br/>abitativa</td>
+<td>1,24%</td><td>0,00%</td><td>72,35%</td><td>0,86%</td><td>0,00%</td><td>0,00%</td><td>0,00%</td><td>0,20%</td><td>0,57%</td><td>26,81%</td>
+</tr>
+<tr class="total-row">
+<th scope="row">TOT</th>
+<td>Totale Missione 08 Assetto del territorio ed edilizia abitativa</td>
+<td>1,83%</td><td>0,00%</td><td>83,96%</td><td>1,06%</td><td>0,00%</td><td>0,18%</td><td>0,00%</td><td>0,87%</td><td>13,39%</td><td>43,82%</td>
+</tr>
+</tbody></table></div></details>
+<details class="mission-card filter-card" data-filter="missione 09 sviluppo sostenibile e tutela del territorio e dell'ambiente 9 programmi 01 difesa del suolo 0,17% 58,17% 100,00% 0,06% 0,00% 0,05% 0,00% 0,17% 3,83% 20,60% 02 tutela, valorizzazione e recupero ambientale 0,05% 9,05% 100,00% 0,04% 0,00% 0,04% 0,00% 0,04% 0,22% 53,13% 03 rifiuti 0,38% 0,00% 87,44% 0,34% 0,00% 0,34% 0,00% 0,64% 3,12% 86,08% 04 servizio idrico integrato 1,33% 0,00% 81,20% 0,89% 0,00% 0,67% 0,00% 1,56% 8,27% 75,62% 05 aree protette, parchi naturali, protezione naturalistica e forestazione 0,17% 0,00% 100,00% 0,12% 0,00% 0,12% 0,00% 0,17% 2,58% 87,72% 06 tutela e valorizzazione delle risorse idriche 0,04% 8,08% 100,00% 0,04% 0,00% 0,03% 0,00% 0,07% 1,03% 57,60% 07 sviluppo sostenibile territorio montano piccoli comuni 0,00% 0,00% 100,00% 0,00% 0,00% 0,00% 0,00% 0,00% 0,01% 74,14% 08 qualità dell'aria e riduzione dell'inquinamento 0,06% 0,00% 100,00% 0,03% 0,00% 0,03% 0,00% 0,02% 0,29% 57,74% 09 politica regionale unitaria per lo sviluppo sostenibile e la tutela del territorio e l'ambiente 1,14% 0,00% 94,20% 0,48% 0,00% 0,00% 0,00% 0,97% 0,91% 43,47% tot totale missione 09 sviluppo sostenibile e tutela del territorio e dell'ambiente 3,34% 75,30% 95,87% 2,00% 0,00% 1,28% 0,00% 3,64% 20,26% 61,79%">
+<summary><span>Missione 09 Sviluppo sostenibile e tutela del territorio e dell'ambiente</span><span class="count">9 programmi</span></summary>
+<div class="table-wrap"><table class="data-table mission-table">
+<caption>Missione 09 Sviluppo sostenibile e tutela del territorio e dell'ambiente</caption>
+<thead>
+<tr>
+<th rowspan="2" scope="col">Codice</th>
+<th rowspan="2" scope="col">Programma</th>
+<th colspan="3" scope="colgroup">Esercizio 2026</th>
+<th colspan="2" scope="colgroup">Esercizio 2027</th>
+<th colspan="2" scope="colgroup">Esercizio 2028</th>
+<th colspan="3" scope="colgroup">Media rendiconti precedenti</th>
+</tr>
+<tr>
+<th scope="col">Incidenza</th>
+<th scope="col">FPV</th>
+<th scope="col">Capacità pagamento</th>
+<th scope="col">Incidenza</th>
+<th scope="col">FPV</th>
+<th scope="col">Incidenza</th>
+<th scope="col">FPV</th>
+<th scope="col">Incidenza</th>
+<th scope="col">FPV</th>
+<th scope="col">Capacità pagamento</th>
+</tr>
+</thead>
+<tbody>
+<tr class="">
+<th scope="row">01</th>
+<td>Difesa del suolo</td>
+<td>0,17%</td><td>58,17%</td><td>100,00%</td><td>0,06%</td><td>0,00%</td><td>0,05%</td><td>0,00%</td><td>0,17%</td><td>3,83%</td><td>20,60%</td>
+</tr>
+<tr class="">
+<th scope="row">02</th>
+<td>Tutela, valorizzazione e recupero<br/>ambientale</td>
+<td>0,05%</td><td>9,05%</td><td>100,00%</td><td>0,04%</td><td>0,00%</td><td>0,04%</td><td>0,00%</td><td>0,04%</td><td>0,22%</td><td>53,13%</td>
+</tr>
+<tr class="">
+<th scope="row">03</th>
+<td>Rifiuti</td>
+<td>0,38%</td><td>0,00%</td><td>87,44%</td><td>0,34%</td><td>0,00%</td><td>0,34%</td><td>0,00%</td><td>0,64%</td><td>3,12%</td><td>86,08%</td>
+</tr>
+<tr class="">
+<th scope="row">04</th>
+<td>Servizio idrico integrato</td>
+<td>1,33%</td><td>0,00%</td><td>81,20%</td><td>0,89%</td><td>0,00%</td><td>0,67%</td><td>0,00%</td><td>1,56%</td><td>8,27%</td><td>75,62%</td>
+</tr>
+<tr class="">
+<th scope="row">05</th>
+<td>Aree protette, parchi naturali,<br/>protezione naturalistica e<br/>forestazione</td>
+<td>0,17%</td><td>0,00%</td><td>100,00%</td><td>0,12%</td><td>0,00%</td><td>0,12%</td><td>0,00%</td><td>0,17%</td><td>2,58%</td><td>87,72%</td>
+</tr>
+<tr class="">
+<th scope="row">06</th>
+<td>Tutela e valorizzazione delle risorse<br/>idriche</td>
+<td>0,04%</td><td>8,08%</td><td>100,00%</td><td>0,04%</td><td>0,00%</td><td>0,03%</td><td>0,00%</td><td>0,07%</td><td>1,03%</td><td>57,60%</td>
+</tr>
+<tr class="">
+<th scope="row">07</th>
+<td>Sviluppo sostenibile territorio<br/>montano piccoli Comuni</td>
+<td>0,00%</td><td>0,00%</td><td>100,00%</td><td>0,00%</td><td>0,00%</td><td>0,00%</td><td>0,00%</td><td>0,00%</td><td>0,01%</td><td>74,14%</td>
+</tr>
+<tr class="">
+<th scope="row">08</th>
+<td>Qualità dell'aria e riduzione<br/>dell'inquinamento</td>
+<td>0,06%</td><td>0,00%</td><td>100,00%</td><td>0,03%</td><td>0,00%</td><td>0,03%</td><td>0,00%</td><td>0,02%</td><td>0,29%</td><td>57,74%</td>
+</tr>
+<tr class="">
+<th scope="row">09</th>
+<td>Politica regionale unitaria per lo<br/>sviluppo sostenibile e la tutela del<br/>territorio e l'ambiente</td>
+<td>1,14%</td><td>0,00%</td><td>94,20%</td><td>0,48%</td><td>0,00%</td><td>0,00%</td><td>0,00%</td><td>0,97%</td><td>0,91%</td><td>43,47%</td>
+</tr>
+<tr class="total-row">
+<th scope="row">TOT</th>
+<td>Totale Missione 09 Sviluppo sostenibile e tutela del territorio e dell'ambiente</td>
+<td>3,34%</td><td>75,30%</td><td>95,87%</td><td>2,00%</td><td>0,00%</td><td>1,28%</td><td>0,00%</td><td>3,64%</td><td>20,26%</td><td>61,79%</td>
+</tr>
+</tbody></table></div></details>
+<details class="mission-card filter-card" data-filter="missione 10 trasporti e diritto alla mobilità 6 programmi 01 trasporto ferroviario 1,88% 0,00% 87,15% 1,20% 0,00% 1,18% 0,00% 1,81% 5,01% 72,27% 02 trasporto pubblico locale 1,02% 0,00% 88,91% 1,09% 0,00% 1,17% 0,00% 1,33% 4,50% 78,52% 03 trasporto per vie d'acqua 0,04% 0,00% 100,00% 0,05% 0,00% 0,07% 0,00% 0,05% 0,55% 67,79% 04 altre modalità di trasporto 0,02% 0,00% 100,00% 0,02% 0,00% 0,02% 0,00% 0,24% 3,43% 74,94% 05 viabilità e infrastrutture stradali 0,04% 0,00% 100,00% 0,03% 0,00% 0,00% 0,00% 0,02% 0,24% 7,89% 06 politica regionale unitaria per i trasporti e il diritto alla mobilità 0,73% 0,00% 93,85% 0,42% 0,00% 0,03% 0,00% 2,06% 4,09% 48,90% tot totale missione 10 trasporti e diritto alla mobilità 3,73% 0,00% 94,98% 2,80% 0,00% 2,47% 0,00% 5,50% 17,82% 58,39%" open="">
+<summary><span>Missione 10 Trasporti e diritto alla mobilità</span><span class="count">6 programmi</span></summary>
+<div class="table-wrap"><table class="data-table mission-table">
+<caption>Missione 10 Trasporti e diritto alla mobilità</caption>
+<thead>
+<tr>
+<th rowspan="2" scope="col">Codice</th>
+<th rowspan="2" scope="col">Programma</th>
+<th colspan="3" scope="colgroup">Esercizio 2026</th>
+<th colspan="2" scope="colgroup">Esercizio 2027</th>
+<th colspan="2" scope="colgroup">Esercizio 2028</th>
+<th colspan="3" scope="colgroup">Media rendiconti precedenti</th>
+</tr>
+<tr>
+<th scope="col">Incidenza</th>
+<th scope="col">FPV</th>
+<th scope="col">Capacità pagamento</th>
+<th scope="col">Incidenza</th>
+<th scope="col">FPV</th>
+<th scope="col">Incidenza</th>
+<th scope="col">FPV</th>
+<th scope="col">Incidenza</th>
+<th scope="col">FPV</th>
+<th scope="col">Capacità pagamento</th>
+</tr>
+</thead>
+<tbody>
+<tr class="">
+<th scope="row">01</th>
+<td>Trasporto ferroviario</td>
+<td>1,88%</td><td>0,00%</td><td>87,15%</td><td>1,20%</td><td>0,00%</td><td>1,18%</td><td>0,00%</td><td>1,81%</td><td>5,01%</td><td>72,27%</td>
+</tr>
+<tr class="">
+<th scope="row">02</th>
+<td>Trasporto pubblico locale</td>
+<td>1,02%</td><td>0,00%</td><td>88,91%</td><td>1,09%</td><td>0,00%</td><td>1,17%</td><td>0,00%</td><td>1,33%</td><td>4,50%</td><td>78,52%</td>
+</tr>
+<tr class="">
+<th scope="row">03</th>
+<td>Trasporto per vie d'acqua</td>
+<td>0,04%</td><td>0,00%</td><td>100,00%</td><td>0,05%</td><td>0,00%</td><td>0,07%</td><td>0,00%</td><td>0,05%</td><td>0,55%</td><td>67,79%</td>
+</tr>
+<tr class="">
+<th scope="row">04</th>
+<td>Altre modalità di trasporto</td>
+<td>0,02%</td><td>0,00%</td><td>100,00%</td><td>0,02%</td><td>0,00%</td><td>0,02%</td><td>0,00%</td><td>0,24%</td><td>3,43%</td><td>74,94%</td>
+</tr>
+<tr class="">
+<th scope="row">05</th>
+<td>Viabilità e infrastrutture stradali</td>
+<td>0,04%</td><td>0,00%</td><td>100,00%</td><td>0,03%</td><td>0,00%</td><td>0,00%</td><td>0,00%</td><td>0,02%</td><td>0,24%</td><td>7,89%</td>
+</tr>
+<tr class="">
+<th scope="row">06</th>
+<td>Politica regionale unitaria per i<br/>trasporti e il diritto alla mobilità</td>
+<td>0,73%</td><td>0,00%</td><td>93,85%</td><td>0,42%</td><td>0,00%</td><td>0,03%</td><td>0,00%</td><td>2,06%</td><td>4,09%</td><td>48,90%</td>
+</tr>
+<tr class="total-row">
+<th scope="row">TOT</th>
+<td>Totale Missione 10 Trasporti e diritto alla mobilità</td>
+<td>3,73%</td><td>0,00%</td><td>94,98%</td><td>2,80%</td><td>0,00%</td><td>2,47%</td><td>0,00%</td><td>5,50%</td><td>17,82%</td><td>58,39%</td>
+</tr>
+</tbody></table></div></details>
+<details class="mission-card filter-card" data-filter="missione 11 soccorso civile 3 programmi 01 sistema di protezione civile 0,13% 0,00% 100,00% 0,10% 0,00% 0,11% 0,00% 0,21% 2,90% 50,35% 02 interventi a seguito di calamità naturali 0,21% 0,00% 100,00% 0,00% 0,00% 0,00% 0,00% 0,09% 2,10% 49,32% 03 politica regionale unitaria per il soccorso e la protezione civile 0,07% 0,00% 100,00% 0,03% 0,00% 0,03% 0,00% 0,10% 0,81% 31,79% tot totale missione 11 soccorso civile 0,41% 0,00% 100,00% 0,13% 0,00% 0,14% 0,00% 0,40% 5,81% 43,82%">
+<summary><span>Missione 11 Soccorso civile</span><span class="count">3 programmi</span></summary>
+<div class="table-wrap"><table class="data-table mission-table">
+<caption>Missione 11 Soccorso civile</caption>
+<thead>
+<tr>
+<th rowspan="2" scope="col">Codice</th>
+<th rowspan="2" scope="col">Programma</th>
+<th colspan="3" scope="colgroup">Esercizio 2026</th>
+<th colspan="2" scope="colgroup">Esercizio 2027</th>
+<th colspan="2" scope="colgroup">Esercizio 2028</th>
+<th colspan="3" scope="colgroup">Media rendiconti precedenti</th>
+</tr>
+<tr>
+<th scope="col">Incidenza</th>
+<th scope="col">FPV</th>
+<th scope="col">Capacità pagamento</th>
+<th scope="col">Incidenza</th>
+<th scope="col">FPV</th>
+<th scope="col">Incidenza</th>
+<th scope="col">FPV</th>
+<th scope="col">Incidenza</th>
+<th scope="col">FPV</th>
+<th scope="col">Capacità pagamento</th>
+</tr>
+</thead>
+<tbody>
+<tr class="">
+<th scope="row">01</th>
+<td>Sistema di protezione civile</td>
+<td>0,13%</td><td>0,00%</td><td>100,00%</td><td>0,10%</td><td>0,00%</td><td>0,11%</td><td>0,00%</td><td>0,21%</td><td>2,90%</td><td>50,35%</td>
+</tr>
+<tr class="">
+<th scope="row">02</th>
+<td>Interventi a seguito di calamità<br/>naturali</td>
+<td>0,21%</td><td>0,00%</td><td>100,00%</td><td>0,00%</td><td>0,00%</td><td>0,00%</td><td>0,00%</td><td>0,09%</td><td>2,10%</td><td>49,32%</td>
+</tr>
+<tr class="">
+<th scope="row">03</th>
+<td>Politica regionale unitaria per il<br/>soccorso e la protezione civile</td>
+<td>0,07%</td><td>0,00%</td><td>100,00%</td><td>0,03%</td><td>0,00%</td><td>0,03%</td><td>0,00%</td><td>0,10%</td><td>0,81%</td><td>31,79%</td>
+</tr>
+<tr class="total-row">
+<th scope="row">TOT</th>
+<td>Totale Missione 11 Soccorso civile</td>
+<td>0,41%</td><td>0,00%</td><td>100,00%</td><td>0,13%</td><td>0,00%</td><td>0,14%</td><td>0,00%</td><td>0,40%</td><td>5,81%</td><td>43,82%</td>
+</tr>
+</tbody></table></div></details>
+<details class="mission-card filter-card" data-filter="missione 12 diritti sociali, politiche sociali e famiglia 11 programmi 01 interventi per l'infanzia e i minori 0,01% 0,00% 100,00% 0,01% 0,00% 0,00% 0,00% 0,02% 0,14% 49,26% 02 interventi per la disabilità 0,11% 0,00% 100,00% 0,12% 0,00% 0,12% 0,00% 0,15% 0,60% 88,92% 03 interventi per gli anziani 0,00% 0,00% 100,00% 0,00% 0,00% 0,00% 0,00% 0,00% 0,00% 9,45% 04 interventi per i soggetti a rischio di esclusione sociale 0,02% 0,00% 100,00% 0,02% 0,00% 0,01% 0,00% 0,03% 0,31% 70,78% 05 interventi per le famiglie 0,01% 0,00% 100,00% 0,01% 0,00% 0,01% 0,00% 0,04% 0,34% 62,21% 06 interventi per il diritto alla casa 0,00% 0,00% 100,00% 0,00% 0,00% 0,00% 0,00% 0,07% 0,11% 63,62% 07 programmazione e governo della rete dei servizi sociosanitari e sociali 0,45% 0,00% 92,31% 0,19% 0,00% 0,19% 0,00% 0,85% 2,51% 51,47% 08 cooperazione e associazionismo 0,01% 0,00% 100,00% 0,01% 0,00% 0,01% 0,00% 0,03% 0,25% 52,67% 09 servizio necroscopico e cimiteriale 0,00% 0,00% 0,00% 0,00% 0,00% 0,00% 0,00% 0,00% 0,00% 0,00% 10 politica regionale unitaria per i diritti sociali e la famiglia 0,14% 0,00% 100,00% 0,12% 0,00% 0,00% 0,00% 0,15% 0,00% 46,17% 11 interventi per asili nido 0,01% 0,00% 100,00% 0,03% 0,00% 0,03% 0,00% 0,00% 0,00% 0,00% tot totale missione 12 diritti sociali, politiche sociali e famiglia 0,76% 0,00% 89,23% 0,48% 0,00% 0,35% 0,00% 1,34% 4,26% 49,46%">
+<summary><span>Missione 12 Diritti sociali, politiche sociali e famiglia</span><span class="count">11 programmi</span></summary>
+<div class="table-wrap"><table class="data-table mission-table">
+<caption>Missione 12 Diritti sociali, politiche sociali e famiglia</caption>
+<thead>
+<tr>
+<th rowspan="2" scope="col">Codice</th>
+<th rowspan="2" scope="col">Programma</th>
+<th colspan="3" scope="colgroup">Esercizio 2026</th>
+<th colspan="2" scope="colgroup">Esercizio 2027</th>
+<th colspan="2" scope="colgroup">Esercizio 2028</th>
+<th colspan="3" scope="colgroup">Media rendiconti precedenti</th>
+</tr>
+<tr>
+<th scope="col">Incidenza</th>
+<th scope="col">FPV</th>
+<th scope="col">Capacità pagamento</th>
+<th scope="col">Incidenza</th>
+<th scope="col">FPV</th>
+<th scope="col">Incidenza</th>
+<th scope="col">FPV</th>
+<th scope="col">Incidenza</th>
+<th scope="col">FPV</th>
+<th scope="col">Capacità pagamento</th>
+</tr>
+</thead>
+<tbody>
+<tr class="">
+<th scope="row">01</th>
+<td>Interventi per l'infanzia e i minori</td>
+<td>0,01%</td><td>0,00%</td><td>100,00%</td><td>0,01%</td><td>0,00%</td><td>0,00%</td><td>0,00%</td><td>0,02%</td><td>0,14%</td><td>49,26%</td>
+</tr>
+<tr class="">
+<th scope="row">02</th>
+<td>Interventi per la disabilità</td>
+<td>0,11%</td><td>0,00%</td><td>100,00%</td><td>0,12%</td><td>0,00%</td><td>0,12%</td><td>0,00%</td><td>0,15%</td><td>0,60%</td><td>88,92%</td>
+</tr>
+<tr class="">
+<th scope="row">03</th>
+<td>Interventi per gli anziani</td>
+<td>0,00%</td><td>0,00%</td><td>100,00%</td><td>0,00%</td><td>0,00%</td><td>0,00%</td><td>0,00%</td><td>0,00%</td><td>0,00%</td><td>9,45%</td>
+</tr>
+<tr class="">
+<th scope="row">04</th>
+<td>Interventi per i soggetti a rischio di<br/>esclusione sociale</td>
+<td>0,02%</td><td>0,00%</td><td>100,00%</td><td>0,02%</td><td>0,00%</td><td>0,01%</td><td>0,00%</td><td>0,03%</td><td>0,31%</td><td>70,78%</td>
+</tr>
+<tr class="">
+<th scope="row">05</th>
+<td>Interventi per le famiglie</td>
+<td>0,01%</td><td>0,00%</td><td>100,00%</td><td>0,01%</td><td>0,00%</td><td>0,01%</td><td>0,00%</td><td>0,04%</td><td>0,34%</td><td>62,21%</td>
+</tr>
+<tr class="">
+<th scope="row">06</th>
+<td>Interventi per il diritto alla casa</td>
+<td>0,00%</td><td>0,00%</td><td>100,00%</td><td>0,00%</td><td>0,00%</td><td>0,00%</td><td>0,00%</td><td>0,07%</td><td>0,11%</td><td>63,62%</td>
+</tr>
+<tr class="">
+<th scope="row">07</th>
+<td>Programmazione e governo della<br/>rete dei servizi sociosanitari e<br/>sociali</td>
+<td>0,45%</td><td>0,00%</td><td>92,31%</td><td>0,19%</td><td>0,00%</td><td>0,19%</td><td>0,00%</td><td>0,85%</td><td>2,51%</td><td>51,47%</td>
+</tr>
+<tr class="">
+<th scope="row">08</th>
+<td>Cooperazione e associazionismo</td>
+<td>0,01%</td><td>0,00%</td><td>100,00%</td><td>0,01%</td><td>0,00%</td><td>0,01%</td><td>0,00%</td><td>0,03%</td><td>0,25%</td><td>52,67%</td>
+</tr>
+<tr class="">
+<th scope="row">09</th>
+<td>Servizio necroscopico e cimiteriale</td>
+<td>0,00%</td><td>0,00%</td><td>0,00%</td><td>0,00%</td><td>0,00%</td><td>0,00%</td><td>0,00%</td><td>0,00%</td><td>0,00%</td><td>0,00%</td>
+</tr>
+<tr class="">
+<th scope="row">10</th>
+<td>Politica regionale unitaria per i<br/>diritti sociali e la famiglia</td>
+<td>0,14%</td><td>0,00%</td><td>100,00%</td><td>0,12%</td><td>0,00%</td><td>0,00%</td><td>0,00%</td><td>0,15%</td><td>0,00%</td><td>46,17%</td>
+</tr>
+<tr class="">
+<th scope="row">11</th>
+<td>Interventi per asili nido</td>
+<td>0,01%</td><td>0,00%</td><td>100,00%</td><td>0,03%</td><td>0,00%</td><td>0,03%</td><td>0,00%</td><td>0,00%</td><td>0,00%</td><td>0,00%</td>
+</tr>
+<tr class="total-row">
+<th scope="row">TOT</th>
+<td>Totale Missione 12 Diritti sociali, politiche sociali e famiglia</td>
+<td>0,76%</td><td>0,00%</td><td>89,23%</td><td>0,48%</td><td>0,00%</td><td>0,35%</td><td>0,00%</td><td>1,34%</td><td>4,26%</td><td>49,46%</td>
+</tr>
+</tbody></table></div></details>
+<details class="mission-card filter-card" data-filter="missione 13 tutela della salute 8 programmi 01 servizio sanitario regionale - finanziamento ordinario corrente per la garanzia dei lea 33,43% 0,00% 80,90% 36,54% 0,00% 37,88% 0,00% 41,51% 0,00% 75,78% 02 servizio sanitario regionale - finanziamento aggiuntivo corrente per livelli di assistenza superiori ai lea 0,00% 0,00% 100,00% 0,00% 0,00% 0,00% 0,00% 0,01% 0,16% 11,39% 03 servizio sanitario regionale - finanziamento aggiuntivo corrente per la copertura dello squilibrio di bilancio corrente 0,00% 0,00% 0,00% 0,00% 0,00% 0,00% 0,00% 0,00% 0,00% 0,00% 04 servizio sanitario regionale - ripiano di disavanzi sanitari relativi ad esercizi pregressi 0,38% 0,00% 100,00% 0,42% 0,00% 0,43% 0,00% 0,49% 0,00% 100,00% 05 servizio sanitario regionale - investimenti sanitari 0,43% 0,00% 71,59% 0,11% 0,00% 0,00% 0,00% 1,77% 0,00% 5,30% 06 servizio sanitario regionale - restituzione maggiori gettiti ssn 0,00% 0,00% 0,00% 0,00% 0,00% 0,00% 0,00% 0,00% 0,00% 0,00% 07 ulteriori spese in materia sanitaria 27,00% 0,00% 87,90% 28,00% 0,00% 29,04% 0,00% 26,88% 0,27% 97,87% 08 politica regionale unitaria per la tutela della salute 0,38% 0,00% 94,12% 0,45% 0,00% 0,02% 0,00% 0,21% 0,00% 28,33% tot totale missione 13 tutela della salute 61,62% 0,00% 66,81% 65,52% 0,00% 67,38% 0,00% 70,86% 0,44% 39,83%" open="">
+<summary><span>Missione 13 Tutela della salute</span><span class="count">8 programmi</span></summary>
+<div class="table-wrap"><table class="data-table mission-table">
+<caption>Missione 13 Tutela della salute</caption>
+<thead>
+<tr>
+<th rowspan="2" scope="col">Codice</th>
+<th rowspan="2" scope="col">Programma</th>
+<th colspan="3" scope="colgroup">Esercizio 2026</th>
+<th colspan="2" scope="colgroup">Esercizio 2027</th>
+<th colspan="2" scope="colgroup">Esercizio 2028</th>
+<th colspan="3" scope="colgroup">Media rendiconti precedenti</th>
+</tr>
+<tr>
+<th scope="col">Incidenza</th>
+<th scope="col">FPV</th>
+<th scope="col">Capacità pagamento</th>
+<th scope="col">Incidenza</th>
+<th scope="col">FPV</th>
+<th scope="col">Incidenza</th>
+<th scope="col">FPV</th>
+<th scope="col">Incidenza</th>
+<th scope="col">FPV</th>
+<th scope="col">Capacità pagamento</th>
+</tr>
+</thead>
+<tbody>
+<tr><th scope="row">01</th><td>Servizio sanitario regionale -<br/>finanziamento ordinario corrente<br/>per la garanzia dei LEA</td><td>33,43%</td><td>0,00%</td><td>80,90%</td><td>36,54%</td><td>0,00%</td><td>37,88%</td><td>0,00%</td><td>41,51%</td><td>0,00%</td><td>75,78%</td></tr><tr class="">
+<th scope="row">02</th>
+<td>Servizio sanitario regionale -<br/>finanziamento aggiuntivo corrente<br/>per livelli di assistenza superiori ai<br/>LEA</td>
+<td>0,00%</td><td>0,00%</td><td>100,00%</td><td>0,00%</td><td>0,00%</td><td>0,00%</td><td>0,00%</td><td>0,01%</td><td>0,16%</td><td>11,39%</td>
+</tr>
+<tr class="">
+<th scope="row">03</th>
+<td>Servizio sanitario regionale -<br/>finanziamento aggiuntivo corrente<br/>per la copertura dello squilibrio di<br/>bilancio corrente</td>
+<td>0,00%</td><td>0,00%</td><td>0,00%</td><td>0,00%</td><td>0,00%</td><td>0,00%</td><td>0,00%</td><td>0,00%</td><td>0,00%</td><td>0,00%</td>
+</tr>
+<tr class="">
+<th scope="row">04</th>
+<td>Servizio sanitario regionale -<br/>ripiano di disavanzi sanitari relativi<br/>ad esercizi pregressi</td>
+<td>0,38%</td><td>0,00%</td><td>100,00%</td><td>0,42%</td><td>0,00%</td><td>0,43%</td><td>0,00%</td><td>0,49%</td><td>0,00%</td><td>100,00%</td>
+</tr>
+<tr class="">
+<th scope="row">05</th>
+<td>Servizio sanitario regionale -<br/>investimenti sanitari</td>
+<td>0,43%</td><td>0,00%</td><td>71,59%</td><td>0,11%</td><td>0,00%</td><td>0,00%</td><td>0,00%</td><td>1,77%</td><td>0,00%</td><td>5,30%</td>
+</tr>
+<tr class="">
+<th scope="row">06</th>
+<td>Servizio sanitario regionale -<br/>restituzione maggiori gettiti SSN</td>
+<td>0,00%</td><td>0,00%</td><td>0,00%</td><td>0,00%</td><td>0,00%</td><td>0,00%</td><td>0,00%</td><td>0,00%</td><td>0,00%</td><td>0,00%</td>
+</tr>
+<tr class="">
+<th scope="row">07</th>
+<td>Ulteriori spese in materia sanitaria</td>
+<td>27,00%</td><td>0,00%</td><td>87,90%</td><td>28,00%</td><td>0,00%</td><td>29,04%</td><td>0,00%</td><td>26,88%</td><td>0,27%</td><td>97,87%</td>
+</tr>
+<tr class="">
+<th scope="row">08</th>
+<td>Politica regionale unitaria per la<br/>tutela della salute</td>
+<td>0,38%</td><td>0,00%</td><td>94,12%</td><td>0,45%</td><td>0,00%</td><td>0,02%</td><td>0,00%</td><td>0,21%</td><td>0,00%</td><td>28,33%</td>
+</tr>
+<tr class="total-row">
+<th scope="row">TOT</th>
+<td>Totale Missione 13 Tutela della salute</td>
+<td>61,62%</td><td>0,00%</td><td>66,81%</td><td>65,52%</td><td>0,00%</td><td>67,38%</td><td>0,00%</td><td>70,86%</td><td>0,44%</td><td>39,83%</td>
+</tr>
+</tbody></table></div></details>
+<details class="mission-card filter-card" data-filter="missione 14 sviluppo economico e competitività 5 programmi 01 industria, pmi e artigianato 0,02% 0,00% 100,00% 0,01% 0,00% 0,01% 0,00% 0,12% 1,74% 17,24% 02 commercio - reti distributive - tutela dei consumatori 0,01% 0,00% 100,00% 0,00% 0,00% 0,00% 0,00% 0,00% 0,08% 14,92% 03 ricerca e innovazione 0,03% 0,00% 100,00% 0,03% 0,00% 0,00% 0,00% 0,05% 0,16% 87,01% 04 reti e altri servizi di pubblica utilità 0,02% 0,00% 100,00% 0,02% 0,00% 0,02% 0,00% 0,02% 0,15% 99,82% 05 politica regionale unitaria per lo sviluppo economico e la competitività 1,03% 0,00% 87,49% 0,32% 0,00% 0,00% 0,00% 1,07% 2,32% 63,79% tot totale missione 14 sviluppo economico e competitività 1,10% 0,00% 97,50% 0,38% 0,00% 0,04% 0,00% 1,26% 4,45% 56,56%">
+<summary><span>Missione 14 Sviluppo economico e competitività</span><span class="count">5 programmi</span></summary>
+<div class="table-wrap"><table class="data-table mission-table">
+<caption>Missione 14 Sviluppo economico e competitività</caption>
+<thead>
+<tr>
+<th rowspan="2" scope="col">Codice</th>
+<th rowspan="2" scope="col">Programma</th>
+<th colspan="3" scope="colgroup">Esercizio 2026</th>
+<th colspan="2" scope="colgroup">Esercizio 2027</th>
+<th colspan="2" scope="colgroup">Esercizio 2028</th>
+<th colspan="3" scope="colgroup">Media rendiconti precedenti</th>
+</tr>
+<tr>
+<th scope="col">Incidenza</th>
+<th scope="col">FPV</th>
+<th scope="col">Capacità pagamento</th>
+<th scope="col">Incidenza</th>
+<th scope="col">FPV</th>
+<th scope="col">Incidenza</th>
+<th scope="col">FPV</th>
+<th scope="col">Incidenza</th>
+<th scope="col">FPV</th>
+<th scope="col">Capacità pagamento</th>
+</tr>
+</thead>
+<tbody>
+<tr class="">
+<th scope="row">01</th>
+<td>Industria, PMI e Artigianato</td>
+<td>0,02%</td><td>0,00%</td><td>100,00%</td><td>0,01%</td><td>0,00%</td><td>0,01%</td><td>0,00%</td><td>0,12%</td><td>1,74%</td><td>17,24%</td>
+</tr>
+<tr class="">
+<th scope="row">02</th>
+<td>Commercio - reti distributive -<br/>tutela dei consumatori</td>
+<td>0,01%</td><td>0,00%</td><td>100,00%</td><td>0,00%</td><td>0,00%</td><td>0,00%</td><td>0,00%</td><td>0,00%</td><td>0,08%</td><td>14,92%</td>
+</tr>
+<tr class="">
+<th scope="row">03</th>
+<td>Ricerca e innovazione</td>
+<td>0,03%</td><td>0,00%</td><td>100,00%</td><td>0,03%</td><td>0,00%</td><td>0,00%</td><td>0,00%</td><td>0,05%</td><td>0,16%</td><td>87,01%</td>
+</tr>
+<tr class="">
+<th scope="row">04</th>
+<td>Reti e altri servizi di pubblica utilità</td>
+<td>0,02%</td><td>0,00%</td><td>100,00%</td><td>0,02%</td><td>0,00%</td><td>0,02%</td><td>0,00%</td><td>0,02%</td><td>0,15%</td><td>99,82%</td>
+</tr>
+<tr class="">
+<th scope="row">05</th>
+<td>Politica regionale unitaria per lo<br/>sviluppo economico e la<br/>competitività</td>
+<td>1,03%</td><td>0,00%</td><td>87,49%</td><td>0,32%</td><td>0,00%</td><td>0,00%</td><td>0,00%</td><td>1,07%</td><td>2,32%</td><td>63,79%</td>
+</tr>
+<tr class="total-row">
+<th scope="row">TOT</th>
+<td>Totale Missione 14 Sviluppo economico e competitività</td>
+<td>1,10%</td><td>0,00%</td><td>97,50%</td><td>0,38%</td><td>0,00%</td><td>0,04%</td><td>0,00%</td><td>1,26%</td><td>4,45%</td><td>56,56%</td>
+</tr>
+</tbody></table></div></details>
+<details class="mission-card filter-card" data-filter="missione 15 politiche per il lavoro e la formazione professionale 4 programmi 01 servizi per lo sviluppo del mercato del lavoro 0,02% 0,00% 100,00% 0,00% 0,00% 0,00% 0,00% 0,09% 0,44% 39,86% 02 formazione professionale 0,02% 0,00% 100,00% 0,02% 0,00% 0,02% 0,00% 0,01% 0,09% 8,64% 03 sostegno all'occupazione 0,48% 0,00% 100,00% 0,39% 0,00% 0,40% 0,00% 0,19% 2,67% 37,81% 04 politica regionale unitaria per il lavoro e la formazione professionale 0,22% 0,00% 100,00% 0,10% 0,00% 0,10% 0,00% 0,67% 0,90% 47,82% tot totale missione 15 politiche per il lavoro e la formazione professionale 0,73% 0,00% 100,00% 0,51% 0,00% 0,52% 0,00% 0,96% 4,10% 33,53%">
+<summary><span>Missione 15 Politiche per il lavoro e la formazione professionale</span><span class="count">4 programmi</span></summary>
+<div class="table-wrap"><table class="data-table mission-table">
+<caption>Missione 15 Politiche per il lavoro e la formazione professionale</caption>
+<thead>
+<tr>
+<th rowspan="2" scope="col">Codice</th>
+<th rowspan="2" scope="col">Programma</th>
+<th colspan="3" scope="colgroup">Esercizio 2026</th>
+<th colspan="2" scope="colgroup">Esercizio 2027</th>
+<th colspan="2" scope="colgroup">Esercizio 2028</th>
+<th colspan="3" scope="colgroup">Media rendiconti precedenti</th>
+</tr>
+<tr>
+<th scope="col">Incidenza</th>
+<th scope="col">FPV</th>
+<th scope="col">Capacità pagamento</th>
+<th scope="col">Incidenza</th>
+<th scope="col">FPV</th>
+<th scope="col">Incidenza</th>
+<th scope="col">FPV</th>
+<th scope="col">Incidenza</th>
+<th scope="col">FPV</th>
+<th scope="col">Capacità pagamento</th>
+</tr>
+</thead>
+<tbody>
+
+
+<tr><th scope="row">01</th><td>Servizi per lo sviluppo del mercato<br/>del lavoro</td><td>0,02%</td><td>0,00%</td><td>100,00%</td><td>0,00%</td><td>0,00%</td><td>0,00%</td><td>0,00%</td><td>0,09%</td><td>0,44%</td><td>39,86%</td></tr><tr><th scope="row">02</th><td>Formazione professionale</td><td>0,02%</td><td>0,00%</td><td>100,00%</td><td>0,02%</td><td>0,00%</td><td>0,02%</td><td>0,00%</td><td>0,01%</td><td>0,09%</td><td>8,64%</td></tr><tr><th scope="row">03</th><td>Sostegno all'occupazione</td><td>0,48%</td><td>0,00%</td><td>100,00%</td><td>0,39%</td><td>0,00%</td><td>0,40%</td><td>0,00%</td><td>0,19%</td><td>2,67%</td><td>37,81%</td></tr><tr class="">
+<th scope="row">04</th>
+<td>Politica regionale unitaria per il<br/>lavoro e la formazione<br/>professionale</td>
+<td>0,22%</td><td>0,00%</td><td>100,00%</td><td>0,10%</td><td>0,00%</td><td>0,10%</td><td>0,00%</td><td>0,67%</td><td>0,90%</td><td>47,82%</td>
+</tr><tr class="total-row">
+<th scope="row">TOT</th>
+<td>Totale Missione 15 Politiche per il lavoro e la formazione professionale</td>
+<td>0,73%</td><td>0,00%</td><td>100,00%</td><td>0,51%</td><td>0,00%</td><td>0,52%</td><td>0,00%</td><td>0,96%</td><td>4,10%</td><td>33,53%</td>
+</tr></tbody></table></div></details>
+<details class="mission-card filter-card" data-filter="missione 16 agricoltura, politiche agroalimentari e pesca 3 programmi 01 sviluppo del settore agricolo e del sistema agroalimentare 0,27% 0,20% 100,00% 0,28% 0,00% 0,27% 0,00% 0,26% 1,87% 81,32% 02 caccia e pesca 0,02% 0,00% 93,82% 0,02% 0,00% 0,02% 0,00% 0,02% 0,27% 66,64% 03 politica regionale unitaria per l'agricoltura, i sistemi agroalimentari, la caccia e la pesca 0,17% 0,00% 100,00% 0,16% 0,00% 0,19% 0,00% 0,22% 0,00% 71,59% tot totale missione 16 agricoltura, politiche agroalimentari e pesca 0,47% 0,20% 97,94% 0,46% 0,00% 0,49% 0,00% 0,49% 2,14% 73,18%">
+<summary><span>Missione 16 Agricoltura, politiche agroalimentari e pesca</span><span class="count">3 programmi</span></summary>
+<div class="table-wrap"><table class="data-table mission-table">
+<caption>Missione 16 Agricoltura, politiche agroalimentari e pesca</caption>
+<thead>
+<tr>
+<th rowspan="2" scope="col">Codice</th>
+<th rowspan="2" scope="col">Programma</th>
+<th colspan="3" scope="colgroup">Esercizio 2026</th>
+<th colspan="2" scope="colgroup">Esercizio 2027</th>
+<th colspan="2" scope="colgroup">Esercizio 2028</th>
+<th colspan="3" scope="colgroup">Media rendiconti precedenti</th>
+</tr>
+<tr>
+<th scope="col">Incidenza</th>
+<th scope="col">FPV</th>
+<th scope="col">Capacità pagamento</th>
+<th scope="col">Incidenza</th>
+<th scope="col">FPV</th>
+<th scope="col">Incidenza</th>
+<th scope="col">FPV</th>
+<th scope="col">Incidenza</th>
+<th scope="col">FPV</th>
+<th scope="col">Capacità pagamento</th>
+</tr>
+</thead>
+<tbody>
+<tr class="">
+<th scope="row">01</th>
+<td>Sviluppo del settore agricolo e del<br/>sistema agroalimentare</td>
+<td>0,27%</td><td>0,20%</td><td>100,00%</td><td>0,28%</td><td>0,00%</td><td>0,27%</td><td>0,00%</td><td>0,26%</td><td>1,87%</td><td>81,32%</td>
+</tr>
+<tr class="">
+<th scope="row">02</th>
+<td>Caccia e pesca</td>
+<td>0,02%</td><td>0,00%</td><td>93,82%</td><td>0,02%</td><td>0,00%</td><td>0,02%</td><td>0,00%</td><td>0,02%</td><td>0,27%</td><td>66,64%</td>
+</tr>
+<tr class="">
+<th scope="row">03</th>
+<td>Politica regionale unitaria per<br/>l'agricoltura, i sistemi<br/>agroalimentari, la caccia e la pesca</td>
+<td>0,17%</td><td>0,00%</td><td>100,00%</td><td>0,16%</td><td>0,00%</td><td>0,19%</td><td>0,00%</td><td>0,22%</td><td>0,00%</td><td>71,59%</td>
+</tr>
+<tr class="total-row">
+<th scope="row">TOT</th>
+<td>Totale Missione 16 Agricoltura, politiche agroalimentari e pesca</td>
+<td>0,47%</td><td>0,20%</td><td>97,94%</td><td>0,46%</td><td>0,00%</td><td>0,49%</td><td>0,00%</td><td>0,49%</td><td>2,14%</td><td>73,18%</td>
+</tr>
+</tbody></table></div></details>
+<details class="mission-card filter-card" data-filter="missione 17 energia e diversificazione delle fonti energetiche 2 programmi 01 fonti energetiche 0,02% 9,67% 100,00% 0,01% 0,00% 0,01% 0,00% 0,07% 0,90% 63,63% 02 politica regionale unitaria per l'energia e la diversificazione delle fonti energetiche 0,04% 0,00% 100,00% 0,02% 0,00% 0,00% 0,00% 0,19% 0,00% 50,09% tot totale missione 017 energia e diversificazione delle fonti energetiche 0,06% 9,67% 100,00% 0,03% 0,00% 0,01% 0,00% 0,26% 0,90% 56,86%">
+<summary><span>Missione 17 Energia e diversificazione delle fonti energetiche</span><span class="count">2 programmi</span></summary>
+<div class="table-wrap"><table class="data-table mission-table">
+<caption>Missione 17 Energia e diversificazione delle fonti energetiche</caption>
+<thead>
+<tr>
+<th rowspan="2" scope="col">Codice</th>
+<th rowspan="2" scope="col">Programma</th>
+<th colspan="3" scope="colgroup">Esercizio 2026</th>
+<th colspan="2" scope="colgroup">Esercizio 2027</th>
+<th colspan="2" scope="colgroup">Esercizio 2028</th>
+<th colspan="3" scope="colgroup">Media rendiconti precedenti</th>
+</tr>
+<tr>
+<th scope="col">Incidenza</th>
+<th scope="col">FPV</th>
+<th scope="col">Capacità pagamento</th>
+<th scope="col">Incidenza</th>
+<th scope="col">FPV</th>
+<th scope="col">Incidenza</th>
+<th scope="col">FPV</th>
+<th scope="col">Incidenza</th>
+<th scope="col">FPV</th>
+<th scope="col">Capacità pagamento</th>
+</tr>
+</thead>
+<tbody>
+<tr class="">
+<th scope="row">01</th>
+<td>Fonti energetiche</td>
+<td>0,02%</td><td>9,67%</td><td>100,00%</td><td>0,01%</td><td>0,00%</td><td>0,01%</td><td>0,00%</td><td>0,07%</td><td>0,90%</td><td>63,63%</td>
+</tr>
+<tr class="">
+<th scope="row">02</th>
+<td>Politica regionale unitaria per<br/>l'energia e la diversificazione delle<br/>fonti energetiche</td>
+<td>0,04%</td><td>0,00%</td><td>100,00%</td><td>0,02%</td><td>0,00%</td><td>0,00%</td><td>0,00%</td><td>0,19%</td><td>0,00%</td><td>50,09%</td>
+</tr>
+<tr class="total-row">
+<th scope="row">TOT</th>
+<td>Totale Missione 017 Energia e diversificazione delle fonti energetiche</td>
+<td>0,06%</td><td>9,67%</td><td>100,00%</td><td>0,03%</td><td>0,00%</td><td>0,01%</td><td>0,00%</td><td>0,26%</td><td>0,90%</td><td>56,86%</td>
+</tr>
+</tbody></table></div></details>
+<details class="mission-card filter-card" data-filter="missione 18 relazioni con le altre autonomie territoriali e locali 2 programmi 01 relazioni finanziarie con le altre autonomie territoriali 0,65% 0,00% 99,50% 0,71% 0,00% 0,74% 0,00% 0,70% 5,31% 69,80% 02 politica regionale unitaria per le relazioni finanziarie con le altre autonomie territoriali 0,00% 0,00% 0,00% 0,00% 0,00% 0,00% 0,00% 0,00% 0,00% 0,00% tot totale missione 018 relazioni con le altre autonomie territoriali e locali 0,65% 0,00% 49,75% 0,71% 0,00% 0,74% 0,00% 0,70% 5,31% 34,90%">
+<summary><span>Missione 18 Relazioni con le altre autonomie territoriali e locali</span><span class="count">2 programmi</span></summary>
+<div class="table-wrap"><table class="data-table mission-table">
+<caption>Missione 18 Relazioni con le altre autonomie territoriali e locali</caption>
+<thead>
+<tr>
+<th rowspan="2" scope="col">Codice</th>
+<th rowspan="2" scope="col">Programma</th>
+<th colspan="3" scope="colgroup">Esercizio 2026</th>
+<th colspan="2" scope="colgroup">Esercizio 2027</th>
+<th colspan="2" scope="colgroup">Esercizio 2028</th>
+<th colspan="3" scope="colgroup">Media rendiconti precedenti</th>
+</tr>
+<tr>
+<th scope="col">Incidenza</th>
+<th scope="col">FPV</th>
+<th scope="col">Capacità pagamento</th>
+<th scope="col">Incidenza</th>
+<th scope="col">FPV</th>
+<th scope="col">Incidenza</th>
+<th scope="col">FPV</th>
+<th scope="col">Incidenza</th>
+<th scope="col">FPV</th>
+<th scope="col">Capacità pagamento</th>
+</tr>
+</thead>
+<tbody>
+<tr class="">
+<th scope="row">01</th>
+<td>Relazioni finanziarie con le altre<br/>autonomie territoriali</td>
+<td>0,65%</td><td>0,00%</td><td>99,50%</td><td>0,71%</td><td>0,00%</td><td>0,74%</td><td>0,00%</td><td>0,70%</td><td>5,31%</td><td>69,80%</td>
+</tr>
+<tr class="">
+<th scope="row">02</th>
+<td>Politica regionale unitaria per le<br/>relazioni finanziarie con le altre<br/>autonomie territoriali</td>
+<td>0,00%</td><td>0,00%</td><td>0,00%</td><td>0,00%</td><td>0,00%</td><td>0,00%</td><td>0,00%</td><td>0,00%</td><td>0,00%</td><td>0,00%</td>
+</tr>
+<tr class="total-row">
+<th scope="row">TOT</th>
+<td>Totale Missione 018 Relazioni con le altre autonomie territoriali e locali</td>
+<td>0,65%</td><td>0,00%</td><td>49,75%</td><td>0,71%</td><td>0,00%</td><td>0,74%</td><td>0,00%</td><td>0,70%</td><td>5,31%</td><td>34,90%</td>
+</tr>
+</tbody></table></div></details>
+<details class="mission-card filter-card" data-filter="missione 19 relazioni internazionali 2 programmi 01 relazioni internazionali e cooperazione allo sviluppo 0,00% 0,00% 100,00% 0,00% 0,00% 0,00% 0,00% 0,00% 0,00% 97,99% 02 cooperazione territoriale 0,03% 0,00% 100,00% 0,03% 0,00% 0,03% 0,00% 0,02% 0,16% 99,66% tot totale missione 19 relazioni internazionali 0,04% 0,00% 100,00% 0,04% 0,00% 0,04% 0,00% 0,03% 0,16% 98,83%">
+<summary><span>Missione 19 Relazioni internazionali</span><span class="count">2 programmi</span></summary>
+<div class="table-wrap"><table class="data-table mission-table">
+<caption>Missione 19 Relazioni internazionali</caption>
+<thead>
+<tr>
+<th rowspan="2" scope="col">Codice</th>
+<th rowspan="2" scope="col">Programma</th>
+<th colspan="3" scope="colgroup">Esercizio 2026</th>
+<th colspan="2" scope="colgroup">Esercizio 2027</th>
+<th colspan="2" scope="colgroup">Esercizio 2028</th>
+<th colspan="3" scope="colgroup">Media rendiconti precedenti</th>
+</tr>
+<tr>
+<th scope="col">Incidenza</th>
+<th scope="col">FPV</th>
+<th scope="col">Capacità pagamento</th>
+<th scope="col">Incidenza</th>
+<th scope="col">FPV</th>
+<th scope="col">Incidenza</th>
+<th scope="col">FPV</th>
+<th scope="col">Incidenza</th>
+<th scope="col">FPV</th>
+<th scope="col">Capacità pagamento</th>
+</tr>
+</thead>
+<tbody>
+<tr class="">
+<th scope="row">01</th>
+<td>Relazioni internazionali e<br/>Cooperazione allo sviluppo</td>
+<td>0,00%</td><td>0,00%</td><td>100,00%</td><td>0,00%</td><td>0,00%</td><td>0,00%</td><td>0,00%</td><td>0,00%</td><td>0,00%</td><td>97,99%</td>
+</tr>
+<tr class="">
+<th scope="row">02</th>
+<td>Cooperazione territoriale</td>
+<td>0,03%</td><td>0,00%</td><td>100,00%</td><td>0,03%</td><td>0,00%</td><td>0,03%</td><td>0,00%</td><td>0,02%</td><td>0,16%</td><td>99,66%</td>
+</tr>
+<tr class="total-row">
+<th scope="row">TOT</th>
+<td>Totale Missione 19 Relazioni internazionali</td>
+<td>0,04%</td><td>0,00%</td><td>100,00%</td><td>0,04%</td><td>0,00%</td><td>0,04%</td><td>0,00%</td><td>0,03%</td><td>0,16%</td><td>98,83%</td>
+</tr>
+</tbody></table></div></details>
+<details class="mission-card filter-card" data-filter="missione 20 fondi e accantonamenti 3 programmi 01 fondo di riserva 0,35% 0,00% 819,85% 0,48% 0,00% 0,59% 0,00% 0,00% 0,00% 0,00% 02 fondo crediti di dubbia esigibilità 0,03% 0,00% 0,00% 0,04% 0,00% 0,04% 0,00% 0,00% 0,00% 0,00% 03 altri fondi 0,30% 0,00% 18,19% 0,37% 0,00% 0,44% 0,00% 0,00% 0,00% 0,00% tot totale missione 20 fondi e accantonamenti 0,69% 0,00% 279,35% 0,89% 0,00% 1,07% 0,00% 0,00% 0,00% 0,00%">
+<summary><span>Missione 20 Fondi e accantonamenti</span><span class="count">3 programmi</span></summary>
+<div class="table-wrap"><table class="data-table mission-table">
+<caption>Missione 20 Fondi e accantonamenti</caption>
+<thead>
+<tr>
+<th rowspan="2" scope="col">Codice</th>
+<th rowspan="2" scope="col">Programma</th>
+<th colspan="3" scope="colgroup">Esercizio 2026</th>
+<th colspan="2" scope="colgroup">Esercizio 2027</th>
+<th colspan="2" scope="colgroup">Esercizio 2028</th>
+<th colspan="3" scope="colgroup">Media rendiconti precedenti</th>
+</tr>
+<tr>
+<th scope="col">Incidenza</th>
+<th scope="col">FPV</th>
+<th scope="col">Capacità pagamento</th>
+<th scope="col">Incidenza</th>
+<th scope="col">FPV</th>
+<th scope="col">Incidenza</th>
+<th scope="col">FPV</th>
+<th scope="col">Incidenza</th>
+<th scope="col">FPV</th>
+<th scope="col">Capacità pagamento</th>
+</tr>
+</thead>
+<tbody>
+<tr class="">
+<th scope="row">01</th>
+<td>Fondo di riserva</td>
+<td>0,35%</td><td>0,00%</td><td>819,85%</td><td>0,48%</td><td>0,00%</td><td>0,59%</td><td>0,00%</td><td>0,00%</td><td>0,00%</td><td>0,00%</td>
+</tr>
+<tr class="">
+<th scope="row">02</th>
+<td>Fondo crediti di dubbia esigibilità</td>
+<td>0,03%</td><td>0,00%</td><td>0,00%</td><td>0,04%</td><td>0,00%</td><td>0,04%</td><td>0,00%</td><td>0,00%</td><td>0,00%</td><td>0,00%</td>
+</tr>
+<tr class="">
+<th scope="row">03</th>
+<td>Altri fondi</td>
+<td>0,30%</td><td>0,00%</td><td>18,19%</td><td>0,37%</td><td>0,00%</td><td>0,44%</td><td>0,00%</td><td>0,00%</td><td>0,00%</td><td>0,00%</td>
+</tr>
+<tr class="total-row">
+<th scope="row">TOT</th>
+<td>Totale Missione 20 Fondi e accantonamenti</td>
+<td>0,69%</td><td>0,00%</td><td>279,35%</td><td>0,89%</td><td>0,00%</td><td>1,07%</td><td>0,00%</td><td>0,00%</td><td>0,00%</td><td>0,00%</td>
+</tr>
+</tbody></table></div></details>
+<details class="mission-card filter-card" data-filter="missione 50 debito pubblico 2 programmi 01 quota interessi ammortamento mutui e prestiti obbligazionari 0,29% 0,00% 100,00% 0,28% 0,00% 0,29% 0,00% 0,55% 0,00% 100,00% 02 quota capitale ammortamento mutui e prestiti obbligazionari 1,01% 0,00% 100,00% 0,42% 0,00% 0,43% 0,00% 1,41% 0,00% 100,00% tot totale missione 50 debito pubblico 1,30% 0,00% 100,00% 0,70% 0,00% 0,72% 0,00% 1,96% 0,00% 100,00%">
+<summary><span>Missione 50 Debito pubblico</span><span class="count">2 programmi</span></summary>
+<div class="table-wrap"><table class="data-table mission-table">
+<caption>Missione 50 Debito pubblico</caption>
+<thead>
+<tr>
+<th rowspan="2" scope="col">Codice</th>
+<th rowspan="2" scope="col">Programma</th>
+<th colspan="3" scope="colgroup">Esercizio 2026</th>
+<th colspan="2" scope="colgroup">Esercizio 2027</th>
+<th colspan="2" scope="colgroup">Esercizio 2028</th>
+<th colspan="3" scope="colgroup">Media rendiconti precedenti</th>
+</tr>
+<tr>
+<th scope="col">Incidenza</th>
+<th scope="col">FPV</th>
+<th scope="col">Capacità pagamento</th>
+<th scope="col">Incidenza</th>
+<th scope="col">FPV</th>
+<th scope="col">Incidenza</th>
+<th scope="col">FPV</th>
+<th scope="col">Incidenza</th>
+<th scope="col">FPV</th>
+<th scope="col">Capacità pagamento</th>
+</tr>
+</thead>
+<tbody>
+<tr class="">
+<th scope="row">01</th>
+<td>Quota interessi ammortamento<br/>mutui e prestiti obbligazionari</td>
+<td>0,29%</td><td>0,00%</td><td>100,00%</td><td>0,28%</td><td>0,00%</td><td>0,29%</td><td>0,00%</td><td>0,55%</td><td>0,00%</td><td>100,00%</td>
+</tr>
+<tr class="">
+<th scope="row">02</th>
+<td>Quota capitale ammortamento<br/>mutui e prestiti obbligazionari</td>
+<td>1,01%</td><td>0,00%</td><td>100,00%</td><td>0,42%</td><td>0,00%</td><td>0,43%</td><td>0,00%</td><td>1,41%</td><td>0,00%</td><td>100,00%</td>
+</tr>
+<tr class="total-row">
+<th scope="row">TOT</th>
+<td>Totale Missione 50 Debito pubblico</td>
+<td>1,30%</td><td>0,00%</td><td>100,00%</td><td>0,70%</td><td>0,00%</td><td>0,72%</td><td>0,00%</td><td>1,96%</td><td>0,00%</td><td>100,00%</td>
+</tr>
+</tbody></table></div></details>
+<details class="mission-card filter-card" data-filter="missione 60 anticipazioni finanziarie 1 programmi 01 restituzione anticipazioni di tesoreria 2,60% 0,00% 100,00% 2,85% 0,00% 2,96% 0,00% 0,00% 0,00% 0,00% tot totale missione 60 anticipazioni finanziarie 2,60% 0,00% 100,00% 2,85% 0,00% 2,96% 0,00% 0,00% 0,00% 0,00%">
+<summary><span>Missione 60 Anticipazioni finanziarie</span><span class="count">1 programmi</span></summary>
+<div class="table-wrap"><table class="data-table mission-table">
+<caption>Missione 60 Anticipazioni finanziarie</caption>
+<thead>
+<tr>
+<th rowspan="2" scope="col">Codice</th>
+<th rowspan="2" scope="col">Programma</th>
+<th colspan="3" scope="colgroup">Esercizio 2026</th>
+<th colspan="2" scope="colgroup">Esercizio 2027</th>
+<th colspan="2" scope="colgroup">Esercizio 2028</th>
+<th colspan="3" scope="colgroup">Media rendiconti precedenti</th>
+</tr>
+<tr>
+<th scope="col">Incidenza</th>
+<th scope="col">FPV</th>
+<th scope="col">Capacità pagamento</th>
+<th scope="col">Incidenza</th>
+<th scope="col">FPV</th>
+<th scope="col">Incidenza</th>
+<th scope="col">FPV</th>
+<th scope="col">Incidenza</th>
+<th scope="col">FPV</th>
+<th scope="col">Capacità pagamento</th>
+</tr>
+</thead>
+<tbody>
+<tr class="">
+<th scope="row">01</th>
+<td>Restituzione anticipazioni di<br/>tesoreria</td>
+<td>2,60%</td><td>0,00%</td><td>100,00%</td><td>2,85%</td><td>0,00%</td><td>2,96%</td><td>0,00%</td><td>0,00%</td><td>0,00%</td><td>0,00%</td>
+</tr>
+<tr class="total-row">
+<th scope="row">TOT</th>
+<td>Totale Missione 60 Anticipazioni finanziarie</td>
+<td>2,60%</td><td>0,00%</td><td>100,00%</td><td>2,85%</td><td>0,00%</td><td>2,96%</td><td>0,00%</td><td>0,00%</td><td>0,00%</td><td>0,00%</td>
+</tr>
+</tbody></table></div></details>
+<details class="mission-card filter-card" data-filter="missione 99 servizi per conto terzi 2 programmi 01 servizi per conto terzi - partite di giro 12,39% 0,00% 82,69% 13,57% 0,00% 14,08% 0,00% 5,99% 0,00% 77,49% 02 anticipazioni per il finanziamento del sistema sanitario nazionale 0,00% 0,00% 0,00% 0,00% 0,00% 0,00% 0,00% 0,00% 0,00% 0,00% tot totale missione 99 servizi per conto terzi 12,39% 0,00% 41,35% 13,57% 0,00% 14,08% 0,00% 5,99% 0,00% 38,74%">
+<summary><span>Missione 99 Servizi per conto terzi</span><span class="count">2 programmi</span></summary>
+<div class="table-wrap"><table class="data-table mission-table">
+<caption>Missione 99 Servizi per conto terzi</caption>
+<thead>
+<tr>
+<th rowspan="2" scope="col">Codice</th>
+<th rowspan="2" scope="col">Programma</th>
+<th colspan="3" scope="colgroup">Esercizio 2026</th>
+<th colspan="2" scope="colgroup">Esercizio 2027</th>
+<th colspan="2" scope="colgroup">Esercizio 2028</th>
+<th colspan="3" scope="colgroup">Media rendiconti precedenti</th>
+</tr>
+<tr>
+<th scope="col">Incidenza</th>
+<th scope="col">FPV</th>
+<th scope="col">Capacità pagamento</th>
+<th scope="col">Incidenza</th>
+<th scope="col">FPV</th>
+<th scope="col">Incidenza</th>
+<th scope="col">FPV</th>
+<th scope="col">Incidenza</th>
+<th scope="col">FPV</th>
+<th scope="col">Capacità pagamento</th>
+</tr>
+</thead>
+<tbody>
+<tr class="">
+<th scope="row">01</th>
+<td>Servizi per conto terzi - Partite di<br/>giro</td>
+<td>12,39%</td><td>0,00%</td><td>82,69%</td><td>13,57%</td><td>0,00%</td><td>14,08%</td><td>0,00%</td><td>5,99%</td><td>0,00%</td><td>77,49%</td>
+</tr>
+<tr class="">
+<th scope="row">02</th>
+<td>Anticipazioni per il finanziamento<br/>del sistema sanitario nazionale</td>
+<td>0,00%</td><td>0,00%</td><td>0,00%</td><td>0,00%</td><td>0,00%</td><td>0,00%</td><td>0,00%</td><td>0,00%</td><td>0,00%</td><td>0,00%</td>
+</tr>
+<tr class="total-row">
+<th scope="row">TOT</th>
+<td>Totale Missione 99 Servizi per conto terzi</td>
+<td>12,39%</td><td>0,00%</td><td>41,35%</td><td>13,57%</td><td>0,00%</td><td>14,08%</td><td>0,00%</td><td>5,99%</td><td>0,00%</td><td>38,74%</td>
+</tr>
+</tbody></table></div></details>
+</section>
+<section class="panel">
+<h2>Nota finale</h2>
+<p>Questa pagina è stata costruita per migliorare consultabilità, leggibilità e accessibilità del provvedimento e dei suoi allegati. Non sostituisce il documento ufficiale, ma lo rende più agevole da leggere, navigare e riutilizzare in contesti informativi e redazionali.</p>
+</section>
+</main>
+<a aria-label="Torna all'inizio" class="to-top" href="#top">↑</a>
+<script>
+
+    function parseMaybeNumber(value) {
+      const t = (value || '').replace(/\s+/g, ' ').trim();
+      if (!t || t === '—') return null;
+      const n = Number(t.replace(/€/g, '').replace(/%/g, '').replace(/\./g, '').replace(',', '.').trim());
+      return Number.isFinite(n) ? n : null;
+    }
+    function escapeHtml(text) {
+      return (text || '').replace(/[&<>\"]/g, ch => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[ch]));
+    }
+    function buildBars(values, maxValue) {
+      return values.map((item) => {
+        const width = item.num == null || !maxValue ? 0 : Math.max(0, Math.min(100, item.num / maxValue * 100));
+        return `<div class="bar-row"><span>${item.label}</span><div class="bar"><div class="fill" style="width:${width}%"></div></div><strong>${escapeHtml(item.value || '—')}</strong></div>`;
+      }).join('');
+    }
+    function buildExplorer1A() {
+      const table = document.getElementById('table-1a');
+      if (!table) return;
+      const rows = Array.from(table.querySelectorAll('tbody tr'));
+      let currentGroup = '';
+      const groups = [];
+      const data = [];
+      rows.forEach(row => {
+        if (row.classList.contains('section-row')) {
+          currentGroup = row.textContent.trim();
+          groups.push(currentGroup);
+          return;
+        }
+        if (!row.classList.contains('filter-row')) return;
+        const cells = row.querySelectorAll('th, td');
+        if (cells.length < 12) return;
+        data.push({
+          group: currentGroup,
+          code: cells[0].textContent.trim(),
+          name: cells[1].innerText.replace(/\s+/g, ' ').trim(),
+          definition: cells[2].innerText.replace(/\s+/g, ' ').trim(),
+          values: {
+            total: [cells[3].textContent.trim(), cells[4].textContent.trim(), cells[5].textContent.trim()],
+            m13: [cells[6].textContent.trim(), cells[7].textContent.trim(), cells[8].textContent.trim()],
+            net13: [cells[9].textContent.trim(), cells[10].textContent.trim(), cells[11].textContent.trim()]
+          },
+          filter: row.getAttribute('data-filter') || ''
+        });
+      });
+      const views = [
+        {key:'total', label:'Totale missioni'},
+        {key:'m13', label:'Solo Missione 13'},
+        {key:'net13', label:'Al netto Missione 13'}
+      ];
+      const years = ['2026','2027','2028'];
+      let activeView = 'total';
+      let activeYear = 0;
+      let activeGroup = 'all';
+      const viewBox = document.getElementById('view-1a');
+      const yearBox = document.getElementById('year-1a');
+      const groupSelect = document.getElementById('group-1a');
+      const cards = document.getElementById('cards-1a');
+      const summary = document.getElementById('summary-1a');
+      viewBox.innerHTML = views.map(v => `<button type="button" data-view="${v.key}"${v.key===activeView?' class="active"':''}>${v.label}</button>`).join('');
+      yearBox.innerHTML = years.map((y, i) => `<button type="button" data-year="${i}"${i===activeYear?' class="active"':''}>${y}</button>`).join('');
+      Array.from(new Set(groups)).forEach(g => {
+        const opt = document.createElement('option');
+        opt.value = g;
+        opt.textContent = g;
+        groupSelect.appendChild(opt);
+      });
+      function render() {
+        let filtered = data.filter(item => activeGroup === 'all' || item.group === activeGroup);
+        const q = normalize(document.getElementById('search-1a').value || '');
+        if (q) filtered = filtered.filter(item => normalize(`${item.group} ${item.code} ${item.name} ${item.definition} ${item.filter}`).includes(q));
+        filtered = filtered.sort((a, b) => (parseMaybeNumber(b.values[activeView][activeYear]) ?? -Infinity) - (parseMaybeNumber(a.values[activeView][activeYear]) ?? -Infinity));
+        const nums = filtered.map(x => parseMaybeNumber(x.values[activeView][activeYear])).filter(v => v != null);
+        const max = nums.length ? Math.max(...nums) : 0;
+        const avg = nums.length ? (nums.reduce((s,v)=>s+v,0) / nums.length) : null;
+        const available = filtered.filter(x => x.values[activeView][activeYear] !== '—').length;
+        summary.innerHTML = `
+          <div class="summary-chip"><strong>Prospettiva attiva</strong><span>${views.find(v=>v.key===activeView).label}</span></div>
+          <div class="summary-chip"><strong>Anno attivo</strong><span>${years[activeYear]}</span></div>
+          <div class="summary-chip"><strong>Indicatori visibili</strong><span>${filtered.length}</span></div>
+          <div class="summary-chip"><strong>Valore medio disponibile</strong><span>${avg == null ? 'n.d.' : avg.toFixed(2).replace('.', ',') + (String(filtered.find(x => parseMaybeNumber(x.values[activeView][activeYear]))?.values[activeView][activeYear] || '').includes('€') ? '' : '%')}</span></div>`;
+        cards.innerHTML = filtered.map(item => {
+          const vals = item.values[activeView];
+          const current = vals[activeYear];
+          const isEuro = vals.some(v => (v || '').includes('€'));
+          const series = vals.map((v, i) => ({label: years[i], value: v, num: parseMaybeNumber(v)}));
+          const localMax = Math.max(...series.map(s => s.num || 0), 0);
+          return `<article class="mini-card">
+            <div class="meta-top"><span class="code-badge">${escapeHtml(item.code)}</span><span class="group-badge">${escapeHtml(item.group)}</span></div>
+            <h4>${escapeHtml(item.name)}</h4>
+            <div class="big-value">${escapeHtml(current || '—')}</div>
+            <div class="subline">${escapeHtml(views.find(v=>v.key===activeView).label)} · ${years[activeYear]}${isEuro ? ' · valore monetario' : ''}</div>
+            <div class="series">
+              ${series.map(s => `<div class="cell"><span class="year">${s.label}</span><span class="value">${escapeHtml(s.value || '—')}</span></div>`).join('')}
+            </div>
+            <div class="bars">${buildBars(series, localMax || max)}</div>
+            <details class="detail-box"><summary>Definizione e formula</summary><div>${escapeHtml(item.definition)}</div></details>
+          </article>`;
+        }).join('');
+      }
+      viewBox.addEventListener('click', (e) => {
+        const btn = e.target.closest('button[data-view]'); if (!btn) return;
+        activeView = btn.dataset.view;
+        viewBox.querySelectorAll('button').forEach(b => b.classList.toggle('active', b === btn));
+        render();
+      });
+      yearBox.addEventListener('click', (e) => {
+        const btn = e.target.closest('button[data-year]'); if (!btn) return;
+        activeYear = Number(btn.dataset.year);
+        yearBox.querySelectorAll('button').forEach(b => b.classList.toggle('active', b === btn));
+        render();
+      });
+      groupSelect.addEventListener('change', () => { activeGroup = groupSelect.value; render(); });
+      document.getElementById('search-1a').addEventListener('input', render);
+      render();
+    }
+    function buildExplorer1B() {
+      const table = document.getElementById('table-1b');
+      if (!table) return;
+      const rows = Array.from(table.querySelectorAll('tbody tr'));
+      let currentTitle = '';
+      const groups = [];
+      const data = [];
+      rows.forEach(row => {
+        if (row.classList.contains('title-row')) {
+          currentTitle = row.textContent.trim();
+          groups.push(currentTitle);
+          return;
+        }
+        if (!row.classList.contains('filter-row')) return;
+        const cells = row.querySelectorAll('th, td');
+        if (cells.length < 8) return;
+        data.push({
+          title: currentTitle,
+          isTotal: row.classList.contains('total-row') || row.classList.contains('grand-total-row'),
+          code: cells[0].textContent.trim(),
+          name: cells[1].innerText.replace(/\s+/g, ' ').trim(),
+          y2026: cells[2].textContent.trim(),
+          y2027: cells[3].textContent.trim(),
+          y2028: cells[4].textContent.trim(),
+          historical: cells[5].textContent.trim(),
+          cash2026: cells[6].textContent.trim(),
+          ratio: cells[7].textContent.trim(),
+          filter: row.getAttribute('data-filter') || ''
+        });
+      });
+      let activeTitle = groups[0] || 'all';
+      const tabs = document.getElementById('title-tabs-1b');
+      const summary = document.getElementById('summary-1b');
+      const cards = document.getElementById('cards-1b');
+      tabs.innerHTML = groups.map((g, i) => `<button type="button" data-title="${escapeHtml(g)}"${i===0?' class="active"':''}>${escapeHtml(g.replace(/^TITOLO\s+/i,'Titolo '))}</button>`).join('');
+      function render() {
+        let filtered = data.filter(item => item.title === activeTitle);
+        const q = normalize(document.getElementById('search-1b').value || '');
+        if (q) filtered = filtered.filter(item => normalize(`${item.title} ${item.code} ${item.name} ${item.filter}`).includes(q));
+        const visible = filtered.filter(item => !item.isTotal);
+        const totalRow = filtered.find(item => item.isTotal);
+        const max2026 = Math.max(...visible.map(item => parseMaybeNumber(item.y2026) || 0), 0);
+        summary.innerHTML = `
+          <div class="summary-chip"><strong>Titolo selezionato</strong><span>${escapeHtml(activeTitle)}</span></div>
+          <div class="summary-chip"><strong>Tipologie visibili</strong><span>${visible.length}</span></div>
+          <div class="summary-chip"><strong>Quota totale 2026</strong><span>${escapeHtml(totalRow?.y2026 || 'n.d.')}</span></div>
+          <div class="summary-chip"><strong>Riscossione media</strong><span>${escapeHtml(totalRow?.ratio || 'n.d.')}</span></div>`;
+        cards.innerHTML = filtered.map(item => {
+          const localMax = Math.max(parseMaybeNumber(item.y2026)||0, parseMaybeNumber(item.y2027)||0, parseMaybeNumber(item.y2028)||0, parseMaybeNumber(item.historical)||0, 0);
+          const bars = buildBars([
+            {label:'2026', value:item.y2026, num:parseMaybeNumber(item.y2026)},
+            {label:'2027', value:item.y2027, num:parseMaybeNumber(item.y2027)},
+            {label:'2028', value:item.y2028, num:parseMaybeNumber(item.y2028)},
+            {label:'Stor.', value:item.historical, num:parseMaybeNumber(item.historical)}
+          ], localMax || max2026);
+          return `<article class="mini-card" style="${item.isTotal ? 'border-color:#9fc4e6;background:#f8fbff;' : ''}">
+            <div class="meta-top"><span class="code-badge">${escapeHtml(item.code)}</span><span class="group-badge">${item.isTotal ? 'Totale titolo' : 'Tipologia'}</span></div>
+            <h4>${escapeHtml(item.name)}</h4>
+            <div class="big-value">${escapeHtml(item.y2026 || '—')}</div>
+            <div class="subline">Quota sulla composizione delle entrate — esercizio 2026</div>
+            <div class="series">
+              <div class="cell"><span class="year">2027</span><span class="value">${escapeHtml(item.y2027 || '—')}</span></div>
+              <div class="cell"><span class="year">2028</span><span class="value">${escapeHtml(item.y2028 || '—')}</span></div>
+              <div class="cell"><span class="year">Media prec.</span><span class="value">${escapeHtml(item.historical || '—')}</span></div>
+            </div>
+            <div class="bars">${bars}</div>
+            <div class="detail-box"><strong>Riscossione</strong><br>Previsioni di cassa 2026: ${escapeHtml(item.cash2026 || '—')}<br>Media riscossioni / accertamenti: ${escapeHtml(item.ratio || '—')}</div>
+          </article>`;
+        }).join('');
+      }
+      tabs.addEventListener('click', (e) => {
+        const btn = e.target.closest('button[data-title]'); if (!btn) return;
+        activeTitle = btn.textContent.replace(/^Titolo\s+/i, 'TITOLO ');
+        // restore exact title from dataset
+        const exact = groups.find(g => g.toLowerCase() === activeTitle.toLowerCase()) || btn.getAttribute('data-title');
+        activeTitle = exact;
+        tabs.querySelectorAll('button').forEach(b => b.classList.toggle('active', b === btn));
+        render();
+      });
+      document.getElementById('search-1b').addEventListener('input', render);
+      render();
+    }
+    function buildExplorer1C() {
+      const cards = Array.from(document.querySelectorAll('#allegato-1c details.mission-card'));
+      const index = document.getElementById('mission-index');
+      const summary = document.getElementById('summary-1c');
+      if (!cards.length || !index || !summary) return;
+      const missions = cards.map((card, idx) => {
+        const summaryText = card.querySelector('summary span')?.textContent?.trim() || `Missione ${idx+1}`;
+        const id = `mission-${String(idx+1).padStart(2,'0')}`;
+        card.id = id;
+        const totalRow = card.querySelector('tr.total-row, tr.grand-total-row');
+        let total2026 = 'n.d.'; let pay='n.d.';
+        if (totalRow) {
+          const cells = totalRow.querySelectorAll('th,td');
+          total2026 = cells[2]?.textContent?.trim() || 'n.d.';
+          pay = cells[11]?.textContent?.trim() || 'n.d.';
+        }
+        const count = card.querySelectorAll('tbody tr').length - (totalRow ? 1 : 0);
+        return {id, summaryText, total2026, pay, count};
+      });
+      const max2026 = Math.max(...missions.map(m => parseMaybeNumber(m.total2026) || 0), 0);
+      const bestPay = missions
+        .filter(m => parseMaybeNumber(m.pay) != null)
+        .sort((a,b) => (parseMaybeNumber(b.pay)||0) - (parseMaybeNumber(a.pay)||0))[0];
+      summary.innerHTML = `
+        <div class="summary-chip"><strong>Missioni consultabili</strong><span>${missions.length}</span></div>
+        <div class="summary-chip"><strong>Missione con maggiore incidenza 2026</strong><span>${escapeHtml((missions.sort((a,b)=>(parseMaybeNumber(b.total2026)||0)-(parseMaybeNumber(a.total2026)||0))[0] || {}).summaryText || 'n.d.')}</span></div>
+        <div class="summary-chip"><strong>Migliore capacità di pagamento storica</strong><span>${escapeHtml(bestPay ? bestPay.summaryText : 'n.d.')}</span></div>
+        <div class="summary-chip"><strong>Nota</strong><span>Usa ricerca + missioni apribili</span></div>`;
+      index.innerHTML = missions.map(m => {
+        return `<a class="mission-link" href="#${m.id}"><strong>${escapeHtml(m.summaryText)}</strong><span>Programmi: ${m.count} · Totale 2026: ${escapeHtml(m.total2026)} · Capacità storica: ${escapeHtml(m.pay)}</span></a>`;
+      }).join('');
+    }
+
+    function normalize(text) {
+      return (text || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+    }
+
+    function filterRows(inputId, scopeSelector) {
+      const input = document.getElementById(inputId);
+      const rows = document.querySelectorAll(scopeSelector + ' .filter-row');
+      if (!input) return;
+      input.addEventListener('input', () => {
+        const q = normalize(input.value);
+        rows.forEach(row => {
+          const hay = normalize(row.getAttribute('data-filter') || row.textContent);
+          row.style.display = !q || hay.includes(q) ? '' : 'none';
+        });
+      });
+    }
+
+    function filterCards(inputId, cardSelector) {
+      const input = document.getElementById(inputId);
+      const cards = document.querySelectorAll(cardSelector);
+      if (!input) return;
+      input.addEventListener('input', () => {
+        const q = normalize(input.value);
+        cards.forEach(card => {
+          const hay = normalize(card.getAttribute('data-filter') || card.textContent);
+          const show = !q || hay.includes(q);
+          card.style.display = show ? '' : 'none';
+          if (show && q) card.open = true;
+        });
+      });
+    }
+
+    filterRows('search-1a', '#allegato-1a');
+    filterRows('search-1b', '#allegato-1b');
+    filterCards('search-1c', '#allegato-1c .filter-card');
+    buildExplorer1A();
+    buildExplorer1B();
+    buildExplorer1C();
+
+    document.getElementById('open-all').addEventListener('click', () => {
+      document.querySelectorAll('#allegato-1c details.mission-card').forEach(d => d.open = true);
+    });
+    document.getElementById('close-all').addEventListener('click', () => {
+      document.querySelectorAll('#allegato-1c details.mission-card').forEach(d => d.open = false);
+    });
+  </script>
+</body>
+</html>
